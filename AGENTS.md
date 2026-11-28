@@ -16,11 +16,16 @@ Stay within the requested scope: improving one note does not authorise reorganis
 
 ## Vault layout
 
-- Most root notes cover statistics, mathematics, machine learning, NLP, deep learning, MLOps, programming, and data engineering.
-- Topic folders include `SQL/`, `GCP/`, `Finance/`, `Vim/`, `Research_Paper/`, `System_Design/`, and `Job Interviews/`.
+- **Vault root** holds dashboards, maps, and agent instructions only: `Home.md`, `Search Engineering.md`, `Action-Plan.md`, `Action-Plan Kanban.md`, `Action Plan.base`, `AGENTS.md`, and `CLAUDE.md`. Place new topic notes in their matching topic folder rather than leaving them at root.
+- **Core engineering and science folders:**
+  - `Science/` — data science, machine learning, deep learning, NLP/LLMs, search & IR theory, statistics, probability, mathematics, experimentation, and MLOps.
+  - `Data Engineering/` — data engineering, distributed systems, databases, messaging, networking/APIs, backend correctness, DevOps/infrastructure, and programming/shell foundations referenced from HLD and LLD notes.
+  - `System_Design - HLD/` — standalone, company-agnostic High-Level Design problems.
+  - `LLD/` — standalone, company-agnostic Low-Level Design problems (class design, database schema, Mermaid `classDiagram` & `erDiagram`, and working code where appropriate).
+- **Additional topic folders:** `LeetCode/`, `SQL/`, `GCP/`, `Finance/`, `Vim/`, `Research_Paper/`, `Job Interviews/`, `Excalidraw/`, and `Attachements/`.
 - Notes range from link-only stubs and `TODO:` items to derivations, command tables, study plans, and long explanations. Match the structure to the note's purpose.
-- Obsidian creates new notes at the vault root and stores new attachments in `Attachements/`; preserve that exact spelling. Older attachments also occur in nested folders.
-- Excalidraw drawings occur in `Excalidraw/` and `System_Design/`. Identify them by `excalidraw-plugin` frontmatter or drawing payload, not by the `.md` extension or folder alone.
+- Obsidian stores new attachments in `Attachements/`; preserve that exact spelling. Older attachments also occur in nested folders.
+- Excalidraw drawings occur in `Excalidraw/` and `System_Design - HLD/`. Identify them by `excalidraw-plugin` frontmatter or drawing payload, not by the `.md` extension or folder alone.
 - Filenames contain abbreviations, inconsistent capitalisation, and occasional misspellings. Search before creating a similarly named note, and link to existing paths as they are.
 - Leave `.obsidian/`, `.idea/`, and other application settings unchanged unless the task concerns them.
 - The working tree may contain uncommitted, in-progress edits. Never discard, revert, or overwrite changes you did not make.
@@ -52,7 +57,7 @@ The owner is a search engineer strengthening fundamentals. `Search Engineering.m
 1. Read the target note and relevant linked or neighbouring notes. Search filenames and content for synonyms, abbreviations, and overlapping topics.
 2. Classify the material: concept note, practical guide, paper summary, interview exercise, study plan, comparison, or drawing.
 3. Note existing frontmatter, tags, aliases, embeds, block identifiers, equations, code, references, and unfinished work. Separate content to preserve from claims to verify.
-4. Prefer updating an existing note over creating a duplicate. Put a new note in an established topic folder when it clearly fits; otherwise use the root. Do not introduce a new taxonomy without a task-specific reason.
+4. Prefer updating an existing note over creating a duplicate. Put every new topic note in its established topic folder (`Science/`, `Data Engineering/`, `System_Design - HLD/`, `LLD/`, `LeetCode/`, `SQL/`, `GCP/`, `Finance/`, `Vim/`, `Research_Paper/`, or `Job Interviews/`); reserve the vault root for dashboards, maps, and instructions. Do not introduce a new taxonomy without a task-specific reason.
 
 ### 2. Refine structure and substance
 
@@ -190,6 +195,28 @@ Adapt the body to the material:
 - **Interview notes:** Question, reasoning, answer, and follow-up questions. Preserve unanswered exercises as such.
 - **Study plans:** Learning goals, sequence, exercises, and completion criteria. Keep resource URLs in the final references section.
 - **Comparison notes:** Shared purpose, meaningful differences, tradeoffs, and when to choose each option.
+
+## System Design & architecture notes
+
+- **Folder placement and framing:**
+  - `System_Design - HLD/` — standalone High-Level Design problem notes with generic, company-agnostic titles and framing. Describe only the problem and never attach an interview company name (keep company attributions in interview-prep index notes under `Job Interviews/`).
+  - `LLD/` — standalone, company-agnostic Low-Level Design problem notes combining object-oriented class design (interfaces, design patterns, concurrency/locking), relational database schema (tables, keys, indexes, constraints), Mermaid `classDiagram` and `erDiagram`, and runnable code where appropriate.
+  - `Data Engineering/` — reusable distributed-systems, database, messaging, networking, backend-correctness, and infrastructure deep dives (such as `Saga Pattern.md`, `Two-Phase Commit.md`, `Kafka.md`, `RabbitMQ.md`, `Transaction Boundaries.md`, `Money and Currency Representation.md`, and `API Authorization Patterns.md`) referenced from `System_Design - HLD/` and `LLD/` notes.
+  - Tag system design notes with `system-design` in YAML `tags` (and `lld` on `LLD/` notes, or `data-engineering` where appropriate).
+- **Recommended structure for `System_Design - HLD/` problem notes:** Organise substantive problem notes with clear sections (omitting sections only when they do not apply):
+  1. **Problem Statement** — company-agnostic scope and goals.
+  2. **Functional & Non-Functional Requirements** — include back-of-the-envelope capacity estimates in `$$...$$` display math where helpful.
+  3. **High-Level Architecture** — core components, boundaries, and read/write paths.
+  4. **Core Workflows & Deep Dives** — end-to-end flows, protocols, and key design tradeoffs.
+  5. **Data Model & Scaling Tradeoffs** — schemas, storage engine choices, indexing, partitioning/sharding, and caching.
+  6. **Failure Modes & Bottlenecks** — single points of failure, retries, backpressure, and degraded behaviour.
+  7. **Worked Example** — trace a concrete request, traffic spike, or failure scenario step by step.
+  8. **Related Notes** and **References & Useful Links** — keep all external citations in the final `## References & Useful Links` section.
+- **Mermaid diagram conventions:** Use Mermaid diagrams liberally to make architectures, request/failure flows, schemas, class structures, and state machines scannable.
+  - Use Obsidian-supported diagram types: `flowchart TD` / `flowchart LR`, `sequenceDiagram`, `stateDiagram-v2`, `classDiagram`, and `erDiagram`.
+  - Quote labels containing special characters such as parentheses, brackets, or colons (for example, `gw["API Gateway (L7)"]`).
+  - Avoid HTML tags (such as `<br/>`) and hard-coded colours or `style ... fill:` rules so diagrams inherit the user's Obsidian theme cleanly.
+  - Keep each diagram focused on one view (topology, one workflow, one class diagram, one ER schema, or one state machine) rather than crowding every detail into a single chart.
 
 ## LeetCode revision layout
 

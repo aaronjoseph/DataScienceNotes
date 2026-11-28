@@ -13,7 +13,7 @@ tags:
 
 ## Goal
 
-Target **Senior Machine Learning Engineer** and selectively **Staff Machine Learning Engineer** positions at companies building and operating their own products. Prioritise search, relevance, ranking, recommendations, and ML infrastructure where they match your experience. Use [[Search Engineering]], [[Learning to Rank]], and [[System_Design/Design a Personalized Search Recommendation System for Rapido|search system design]] as the technical foundation.
+Target **Senior Machine Learning Engineer** and selectively **Staff Machine Learning Engineer** positions at companies building and operating their own products. Prioritise search, relevance, ranking, recommendations, and ML infrastructure where they match your experience. Use [[Search Engineering]], [[Learning to Rank]], and [[System_Design - HLD/Design a Personalized Search Recommendation System for Rapido|search system design]] as the technical foundation.
 
 **Current focus:** the supplied LinkedIn Learning Solutions Staff Applied AI role. Use the LinkedIn track below for the immediate queue; retain Databricks Search Quality as a separate target and reuse shared work. RAG, agent workflows, prompt management, and LLM evaluation are core for LinkedIn.
 
@@ -538,10 +538,10 @@ Reuse these existing notes where they fit; they are supporting material, not sub
 
 - [[System Design]] and [[Primitives - System Design]] — requirements and reusable components.
 - [[Horizontal & Vertical Scaling]] and [[Database Sharding]] — scaling and partitioning discussions.
-- [[System_Design/File Storage System|File Storage System]] — Google Drive and object-storage practice.
-- [[System_Design/Accommodation Booking System|Accommodation Booking System]] — hotel-reservation practice.
+- [[System_Design - HLD/File Storage System|File Storage System]] — Google Drive and object-storage practice.
+- [[System_Design - HLD/Accommodation Booking System|Accommodation Booking System]] — hotel-reservation practice.
 - [[Monitoring - MLOPS]] — monitoring connections, with ML-specific scope kept explicit.
-- [[System_Design/Design a Personalized Search Recommendation System for Rapido|Rapido search design]] — an additional application of retrieval and ranking decisions.
+- [[System_Design - HLD/Design a Personalized Search Recommendation System for Rapido|Rapido search design]] — an additional application of retrieval and ranking decisions.
 
 ## Time budget and milestones
 

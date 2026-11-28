@@ -321,12 +321,12 @@ related:
 
 ## System Design Backlog
 
-- [x] **V1 · Ch 01** — [[System_Design/Web Application Scaling|Scaling from a single server]]
+- [x] **V1 · Ch 01** — [[System_Design - HLD/Web Application Scaling|Scaling from a single server]]
 	Related: [[Horizontal & Vertical Scaling]] @{2026-10-01}
 - [x] **V1 · Ch 02** — Capacity estimation
 - [x] **V1 · Ch 03** — Interview structure
 - [x] **V1 · Ch 04** — Rate limiting
-- [ ] **V1 · Ch 05** — [[System_Design/Consistent Hashing|Consistent hashing]]
+- [ ] **V1 · Ch 05** — [[System_Design - HLD/Consistent Hashing|Consistent hashing]]
 	Related: [[Database Sharding]]
 - [ ] **V1 · Ch 06** — Key-value storage
 - [ ] **V1 · Ch 07** — Distributed unique identifiers
@@ -338,7 +338,7 @@ related:
 - [ ] **V1 · Ch 13** — Search autocomplete
 - [ ] **V1 · Ch 14** — YouTube architecture
 - [ ] **V1 · Ch 15** — Google Drive architecture
-	Related: [[System_Design/File Storage System]]
+	Related: [[System_Design - HLD/File Storage System]]
 - [ ] **V1 · Ch 16** — Further learning
 - [ ] **V2 · Ch 01** — Proximity lookup
 - [ ] **V2 · Ch 02** — Nearby-friend discovery
@@ -348,10 +348,10 @@ related:
 	Related: [[Monitoring - MLOPS]]
 - [ ] **V2 · Ch 06** — Ad-click aggregation
 - [ ] **V2 · Ch 07** — Hotel bookings
-	Related: [[System_Design/Accommodation Booking System]]
+	Related: [[System_Design - HLD/Accommodation Booking System]]
 - [ ] **V2 · Ch 08** — Distributed email
 - [ ] **V2 · Ch 09** — S3-style object storage
-	Related: [[System_Design/File Storage System]]
+	Related: [[System_Design - HLD/File Storage System]]
 - [ ] **V2 · Ch 10** — Live gaming leaderboards
 - [ ] **V2 · Ch 11** — Payments
 - [ ] **V2 · Ch 12** — Digital wallets
