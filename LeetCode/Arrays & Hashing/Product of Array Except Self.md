@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 238
+problem_url: \"https://leetcode.com/problems/product-of-array-except-self/\"
 difficulty: "Medium"
 pattern: "Arrays & Hashing"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 For each position, return the product of every other element without division. Combine a product from the left with one from the right.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc238|LeetCode — LC 238]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Use 1 for an empty product. This handles zeros naturally; fixed-width languages 
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc238|Coding Practice Index — Product of Array Except Self]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -74,7 +74,8 @@ $O(n)$ time and $O(1)$ auxiliary space, excluding the required output. Bounds de
 
 ## References & Useful Links
 
+- [LeetCode — LC 238: Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 238](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0238-product-of-array-except-self.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 846
+problem_url: \"https://leetcode.com/problems/hand-of-straights/\"
 difficulty: "Medium"
 pattern: "Greedy"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Partition cards into groups of consecutive values of a fixed size.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc846|LeetCode — LC 846]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Counts matter when duplicate cards exist. A missing number breaks a group even i
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc846|Coding Practice Index — Hand of Straights]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -85,7 +85,8 @@ $O(n\log(u+1))$ conservative time and $O(u)$ space for `u` distinct values. Boun
 
 ## References & Useful Links
 
+- [LeetCode — LC 846: Hand of Straights](https://leetcode.com/problems/hand-of-straights/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 846](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0846-hand-of-straights.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

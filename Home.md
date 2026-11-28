@@ -8,11 +8,11 @@ Central directory and Map of Content for this knowledge vault. The vault root ho
 
 ## Dashboards & Maps
 
-- [[Action-Plan]] — Senior/Staff ML & Search engineering career plan and execution roadmap.
+- [[Action-Plan]] — Concise Senior/Staff ML & Search engineering career plan and 12-week roadmap.
 - [[Action-Plan Kanban]] — Active interview pipeline, coding backlog, system design backlog, and study checklists.
+- [[Reading List]] — Saved external links, interview write-ups, articles, and papers with concise summaries.
 - [[Action Plan.base]] — Obsidian Base table views for search notes by stage, track, and classification.
 - [[Search Engineering]] — Structured learning map for query understanding, indexing, retrieval, ranking, evaluation, and serving.
-- [[Job Interviews/Backend and AI Engineer Interview Topics|Backend & AI Engineer Interview Topics]] — Consolidated HLD, LLD, backend internals, AI/LLM, and DSA interview preparation tracker.
 
 ## Architecture & Engineering
 
@@ -59,10 +59,10 @@ Core data science, machine learning, deep learning, NLP/LLMs, search & IR, stati
 
 | Folder | Focus | Key Entry Points |
 |---|---|---|
-| `LeetCode/` | Algorithmic patterns & NeetCode/LC revision | [[Job Interviews/Coding Practice Index\|Coding Practice Index]], [[LeetCode/Linked List/LRU Cache\|LRU Cache]], [[LeetCode/Heap and Priority Queue/Design Twitter\|Design Twitter]] |
+| `LeetCode/` | Algorithmic patterns & NeetCode/LC revision | [[Action-Plan Kanban#Coding Backlog\|Coding Backlog]], [[LeetCode/Binary Search/Binary Search\|Binary Search]], [[LeetCode/Linked List/LRU Cache\|LRU Cache]], [[LeetCode/Heap and Priority Queue/Design Twitter\|Design Twitter]] |
 | `SQL/` | Analytical SQL patterns & practice | [[SQL/Ranking\|SQL Ranking]], [[SQL/SQL Best Practices\|SQL Best Practices]], [[SQL/Questions List\|SQL Questions List]] |
 | `GCP/` | Google Cloud architecture & data services | [[GCP/GCP\|GCP Learning Map]], [[GCP/Storage Options\|GCP Storage Options]], [[GCP/BigQuery\|BigQuery]], [[GCP/PubSub\|Pub/Sub]] |
-| `Job Interviews/` | Interview trackers, communication & behavioural prep | [[Job Interviews/Backend and AI Engineer Interview Topics\|Backend & AI Topics]], [[Job Interviews/Preparation\|Preparation]], [[Job Interviews/Behavioural/Behavioral Questions\|Behavioral Questions]], [[Job Interviews/Communication/STAR Answer Format\|STAR Answer Format]] |
+| `Job Interviews/` | Interview preparation, communication & behavioural prep | [[Job Interviews/Preparation\|Preparation]], [[Job Interviews/Behavioural/Behavioral Questions\|Behavioral Questions]], [[Job Interviews/Communication/STAR Answer Format\|STAR Answer Format]] |
 | `Research_Paper/` | Paper summaries & PDFs | [[Research_Paper/Attention is not all you need\|Attention is not all you need]], [[Research_Paper/Deep and confident predictions for Time Series at Uber\|Uber Time Series Paper]] |
 | `Finance/` | Financial accounting, valuation & ratios | [[Finance/Financial Accounting\|Financial Accounting]], [[Finance/Financial Ratios\|Financial Ratios]], [[Finance/Discounted Cash Flow (DCF)\|Discounted Cash Flow (DCF)]] |
 | `Vim/` | Editor motions, modes & macros | [[Vim/Normal Mode Commands\|Normal Mode Commands]], [[Vim/Command Line Mode\|Command Line Mode]], [[Vim/Macros\|Macros]] |

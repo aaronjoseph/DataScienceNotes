@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 76
+problem_url: \"https://leetcode.com/problems/minimum-window-substring/\"
 difficulty: "Hard"
 pattern: "Sliding Window"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Find the shortest substring of s containing all characters of t, including repeated requirements.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc76|LeetCode — LC 76]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Count multiplicities, not just distinct letters. Return an empty string when cov
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc76|Coding Practice Index — Minimum Window Substring]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -88,7 +88,8 @@ $O(n+m)$ expected time and $O(u)$ space for the two string lengths and tracked a
 
 ## References & Useful Links
 
+- [LeetCode — LC 76: Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 76](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0076-minimum-window-substring.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

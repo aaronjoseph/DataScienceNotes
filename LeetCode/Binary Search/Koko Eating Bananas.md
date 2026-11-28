@@ -268,7 +268,6 @@ impl Solution {
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc875|Coding Practice Index — LC 875]] — Problem entry in the complete NeetCode 150 collection.
 - [[Action-Plan Kanban#Coding Backlog|Action-Plan Kanban — Coding Backlog]] — Track practice completion.
 - [[LeetCode/Binary Search/Binary Search|Binary Search]] — Reusable search templates and monotonicity.
 - [[Big O]] — complexity notation used above.
@@ -345,5 +344,5 @@ Each feasibility check visits $n$ piles and uses a constant-size integer accumul
 
 ## References & Useful Links
 
-- [[Job Interviews/Coding Practice Index#^lc875|LeetCode 875 — Koko Eating Bananas]] — Central problem URL and constraints.
+- [LeetCode — LC 875: Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) — Official problem statement.
 - [NeetCode contributors — Koko Eating Bananas Python reference](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0875-koko-eating-bananas.py) — Binary-search approach reviewed on 18 October 2026; the implementations in this note retain integer ceiling division.

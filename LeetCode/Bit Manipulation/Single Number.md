@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 136
+problem_url: \"https://leetcode.com/problems/single-number/\"
 difficulty: "Easy"
 pattern: "Bit Manipulation"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Find the one value appearing once when every other value appears exactly twice.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc136|LeetCode — LC 136]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ The exactly-twice condition is essential. This does not solve the version where 
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc136|Coding Practice Index — Single Number]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -70,7 +70,8 @@ $O(n)$ time and $O(1)$ extra space. Bounds describe the implementation above and
 
 ## References & Useful Links
 
+- [LeetCode — LC 136: Single Number](https://leetcode.com/problems/single-number/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 136](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0136-single-number.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

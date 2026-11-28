@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 746
+problem_url: \"https://leetcode.com/problems/min-cost-climbing-stairs/\"
 difficulty: "Easy"
 pattern: "1-D Dynamic Programming"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Pay each visited stair's cost and reach just beyond the final stair, starting at index zero or one.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc746|LeetCode — LC 746]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ The destination is beyond the final index. This implementation assumes at least 
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc746|Coding Practice Index — Min Cost Climbing Stairs]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -69,7 +69,8 @@ $O(n)$ time and $O(1)$ extra space because this implementation overwrites the in
 
 ## References & Useful Links
 
+- [LeetCode — LC 746: Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 746](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0746-min-cost-climbing-stairs.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

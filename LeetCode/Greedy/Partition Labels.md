@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 763
+problem_url: \"https://leetcode.com/problems/partition-labels/\"
 difficulty: "Medium"
 pattern: "Greedy"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Split a string into as many contiguous parts as possible so each character appears in only one part.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc763|LeetCode — LC 763]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Use last occurrences across the entire string. The objective is the greatest num
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc763|Coding Practice Index — Partition Labels]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -83,7 +83,8 @@ $O(n)$ expected time and $O(u)$ auxiliary space, excluding output. Bounds descri
 
 ## References & Useful Links
 
+- [LeetCode — LC 763: Partition Labels](https://leetcode.com/problems/partition-labels/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 763](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0763-partition-labels.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

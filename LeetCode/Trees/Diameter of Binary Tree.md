@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 543
+problem_url: \"https://leetcode.com/problems/diameter-of-binary-tree/\"
 difficulty: "Easy"
 pattern: "Trees"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Find the greatest number of edges on any path between two tree nodes.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc543|LeetCode — LC 543]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ The diameter counts edges and need not pass through the root. Height and diamete
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc543|Coding Practice Index — Diameter of Binary Tree]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -78,7 +78,8 @@ $O(n)$ time and $O(h)$ recursion space. Bounds describe the implementation above
 
 ## References & Useful Links
 
+- [LeetCode — LC 543: Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 543](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0543-diameter-of-binary-tree.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

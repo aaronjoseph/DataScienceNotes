@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 125
+problem_url: \"https://leetcode.com/problems/valid-palindrome/\"
 difficulty: "Easy"
 pattern: "Two Pointers"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Check whether a string reads the same forward and backward after ignoring non-alphanumeric characters and case.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc125|LeetCode — LC 125]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Python's alphanumeric checks support Unicode; state a normalization policy if ex
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc125|Coding Practice Index — Valid Palindrome]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -75,7 +75,8 @@ $O(n)$ time and $O(1)$ extra space with two pointers. Bounds describe the implem
 
 ## References & Useful Links
 
+- [LeetCode — LC 125: Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 125](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0125-valid-palindrome.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

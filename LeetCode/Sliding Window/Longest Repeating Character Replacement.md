@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 424
+problem_url: \"https://leetcode.com/problems/longest-repeating-character-replacement/\"
 difficulty: "Medium"
 pattern: "Sliding Window"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Find the longest substring that can become one repeated character after at most k replacements.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc424|LeetCode — LC 424]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ A historical maximum supports computing the length, not reporting the current wi
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc424|Coding Practice Index — Longest Repeating Character Replacement]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -75,7 +75,8 @@ $O(n)$ expected time and $O(u)$ space; the uppercase alphabet bounds `u` by 26. 
 
 ## References & Useful Links
 
+- [LeetCode — LC 424: Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 424](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0424-longest-repeating-character-replacement.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

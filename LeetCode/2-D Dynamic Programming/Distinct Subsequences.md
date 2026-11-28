@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 115
+problem_url: \"https://leetcode.com/problems/distinct-subsequences/\"
 difficulty: "Hard"
 pattern: "2-D Dynamic Programming"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Count how many subsequences of s equal t, distinguishing choices of source positions.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc115|LeetCode — LC 115]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Count positional subsequences, not distinct resulting strings. The empty target 
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc115|Coding Practice Index — Distinct Subsequences]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -77,7 +77,8 @@ $O((m+1)(n+1))$ time and space under bounded-size integer arithmetic. Bounds des
 
 ## References & Useful Links
 
+- [LeetCode — LC 115: Distinct Subsequences](https://leetcode.com/problems/distinct-subsequences/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 115](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0115-distinct-subsequences.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

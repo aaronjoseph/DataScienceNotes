@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 49
+problem_url: \"https://leetcode.com/problems/group-anagrams/\"
 difficulty: "Medium"
 pattern: "Arrays & Hashing"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Group strings that are anagrams. Use a character-count tuple as a dictionary key.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc49|LeetCode — LC 49]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ The 26-slot implementation assumes lowercase English letters. Dictionary keys mu
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc49|Coding Practice Index — Group Anagrams]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -74,7 +74,8 @@ $O(L)$ expected time for `L` total characters; $O(g)$ signature storage for `g` 
 
 ## References & Useful Links
 
+- [LeetCode — LC 49: Group Anagrams](https://leetcode.com/problems/group-anagrams/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 49](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0049-group-anagrams.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

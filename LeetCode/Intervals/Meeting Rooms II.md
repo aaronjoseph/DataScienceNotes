@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 253
+problem_url: \"https://leetcode.com/problems/meeting-rooms-ii/\"
 difficulty: "Medium"
 pattern: "Intervals"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Find the minimum number of meeting rooms by measuring maximum simultaneous meetings.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc253|LeetCode — LC 253]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Process ends before equal-time starts so reusable rooms are not overcounted. The
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc253|Coding Practice Index — Meeting Rooms II]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -78,7 +78,8 @@ $O(n\log n)$ time and $O(n)$ extra space. Bounds describe the implementation abo
 
 ## References & Useful Links
 
+- [LeetCode — LC 253: Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 253](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0253-meeting-rooms.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 74
+problem_url: \"https://leetcode.com/problems/search-a-2d-matrix/\"
 difficulty: "Medium"
 pattern: "Binary Search"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Search a matrix whose rows are sorted and whose next row starts after the previous row ends.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc74|LeetCode — LC 74]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ This requires global row-to-row ordering. A matrix sorted independently by row a
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc74|Coding Practice Index — Search a 2D Matrix]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 - [[LeetCode/Binary Search/Binary Search|Binary Search]] — Search templates and boundary invariants.
 
@@ -90,7 +90,8 @@ $O(\log r+\log c)$ time and $O(1)$ extra space for `r` rows and `c` columns. Bou
 
 ## References & Useful Links
 
+- [LeetCode — LC 74: Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 74](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0074-search-a-2d-matrix.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

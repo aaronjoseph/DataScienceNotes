@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 50
+problem_url: \"https://leetcode.com/problems/powx-n/\"
 difficulty: "Medium"
 pattern: "Math & Geometry"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Compute a real base raised to an integer exponent using exponentiation by squaring.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc50|LeetCode — LC 50]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ A negative exponent requires a nonzero base. Fixed-width languages must widen be
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc50|Coding Practice Index — Pow(x, n)]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -71,7 +71,8 @@ $O(\log(|n|+1))$ arithmetic steps and recursion space. Bounds describe the imple
 
 ## References & Useful Links
 
+- [LeetCode — LC 50: Pow(x, n)](https://leetcode.com/problems/powx-n/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 50](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0050-powx-n.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

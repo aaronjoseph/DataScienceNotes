@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 572
+problem_url: \"https://leetcode.com/problems/subtree-of-another-tree/\"
 difficulty: "Easy"
 pattern: "Trees"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Check whether one tree contains another as a complete rooted subtree.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc572|LeetCode — LC 572]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ A matching prefix is insufficient if the larger candidate has extra descendants.
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc572|Coding Practice Index — Subtree of Another Tree]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -81,7 +81,8 @@ $O(nm)$ worst-case time for tree sizes `n` and `m`; $O(h_n+h_m)$ recursion space
 
 ## References & Useful Links
 
+- [LeetCode — LC 572: Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 572](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0572-subtree-of-another-tree.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

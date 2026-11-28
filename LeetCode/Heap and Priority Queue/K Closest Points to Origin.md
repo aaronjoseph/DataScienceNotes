@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 973
+problem_url: \"https://leetcode.com/problems/k-closest-points-to-origin/\"
 difficulty: "Medium"
 pattern: "Heap / Priority Queue"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Return k points nearest to the origin using a heap ordered by squared Euclidean distance.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc973|LeetCode — LC 973]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ A heap of every point has different space bounds from a size-k max heap. Output 
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc973|Coding Practice Index — K Closest Points to Origin]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -77,7 +77,8 @@ $O(n+k\log n)$ time and $O(n)$ auxiliary space, excluding output. Bounds describ
 
 ## References & Useful Links
 
+- [LeetCode — LC 973: K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 973](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0973-k-closest-points-to-origin.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

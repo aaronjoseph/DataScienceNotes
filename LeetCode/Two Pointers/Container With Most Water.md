@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 11
+problem_url: \"https://leetcode.com/problems/container-with-most-water/\"
 difficulty: "Medium"
 pattern: "Two Pointers"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Choose two vertical lines that hold the most water. Begin with the widest container and discard its limiting side.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc11|LeetCode — LC 11]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Use index distance for width. The container is limited by the shorter line, not 
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc11|Coding Practice Index — Container With Most Water]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -75,7 +75,8 @@ $O(n)$ time and $O(1)$ extra space. Bounds describe the implementation above and
 
 ## References & Useful Links
 
+- [LeetCode — LC 11: Container With Most Water](https://leetcode.com/problems/container-with-most-water/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 11](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0011-container-with-most-water.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

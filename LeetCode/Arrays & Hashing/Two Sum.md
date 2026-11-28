@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 1
+problem_url: \"https://leetcode.com/problems/two-sum/\"
 difficulty: "Easy"
 pattern: "Arrays & Hashing"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Return the indices of two distinct numbers whose sum is the target. Search earlier values for the missing partner.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc1|LeetCode — LC 1]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Return indices, not values. Repeated values can form a pair if they occupy diffe
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc1|Coding Practice Index — Two Sum]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -72,7 +72,8 @@ $O(n)$ expected time and $O(n)$ extra space. Bounds describe the implementation 
 
 ## References & Useful Links
 
+- [LeetCode — LC 1: Two Sum](https://leetcode.com/problems/two-sum/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 1](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0001-two-sum.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

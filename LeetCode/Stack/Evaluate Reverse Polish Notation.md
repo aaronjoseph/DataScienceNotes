@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 150
+problem_url: \"https://leetcode.com/problems/evaluate-reverse-polish-notation/\"
 difficulty: "Medium"
 pattern: "Stack"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Evaluate a postfix expression using a stack of computed operands.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc150|LeetCode — LC 150]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Subtraction and division preserve operand order. Division truncates toward zero;
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc150|Coding Practice Index — Evaluate Reverse Polish Notation]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -82,7 +82,8 @@ $O(n)$ time and $O(n)$ extra space for `n` tokens under bounded-integer arithmet
 
 ## References & Useful Links
 
+- [LeetCode — LC 150: Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 150](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0150-evaluate-reverse-polish-notation.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

@@ -3,6 +3,7 @@ tags:
   - leetcode
   - linked-list
 problem_number: 2
+problem_url: \"https://leetcode.com/problems/add-two-numbers/\"
 difficulty: "Medium"
 pattern: "Linked List"
 languages:
@@ -50,7 +51,7 @@ class Solution:
 
 Add two non-negative integers represented as singly linked lists whose digits are stored in **reverse** order (least significant digit at the head), and return the sum in the same format.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc2|LeetCode — LC 2]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -85,12 +86,12 @@ Because the lists store digits from least significant to most significant, walki
 ## Related Notes
 
 - [[LeetCode/Linked List/Merge Two Sorted Lists|Merge Two Sorted Lists]] — Uses the same `dummy` sentinel head pattern while traversing two lists.
-- [[Job Interviews/Coding Practice Index#^lc2|Coding Practice Index — Add Two Numbers]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## References & Useful Links
 
+- [LeetCode — LC 2: Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 2](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0002-add-two-numbers.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

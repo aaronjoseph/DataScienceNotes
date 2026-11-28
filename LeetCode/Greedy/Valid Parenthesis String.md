@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 678
+problem_url: \"https://leetcode.com/problems/valid-parenthesis-string/\"
 difficulty: "Medium"
 pattern: "Greedy"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Check whether a parentheses string can be balanced when each star may be an opening bracket, closing bracket, or empty.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc678|LeetCode — LC 678]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Clamp only the lower bound. A negative upper bound means the prefix has too many
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc678|Coding Practice Index — Valid Parenthesis String]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -78,7 +78,8 @@ $O(n)$ time and $O(1)$ extra space. Bounds describe the implementation above and
 
 ## References & Useful Links
 
+- [LeetCode — LC 678: Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 678](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0678-valid-parenthesis-string.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

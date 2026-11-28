@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 494
+problem_url: \"https://leetcode.com/problems/target-sum/\"
 difficulty: "Medium"
 pattern: "2-D Dynamic Programming"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Count assignments of plus or minus signs to all numbers that reach a target.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc494|LeetCode — LC 494]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Zeros still produce two sign choices. The target may be negative, and repeated v
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc494|Coding Practice Index — Target Sum]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -76,7 +76,8 @@ $O(n(S+1))$ time and space as a range-based upper bound for total absolute sum `
 
 ## References & Useful Links
 
+- [LeetCode — LC 494: Target Sum](https://leetcode.com/problems/target-sum/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 494](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0494-target-sum.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

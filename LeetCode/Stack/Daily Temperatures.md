@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 739
+problem_url: \"https://leetcode.com/problems/daily-temperatures/\"
 difficulty: "Medium"
 pattern: "Stack"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 For each day, report how many days until a strictly warmer temperature. Keep unresolved days in a decreasing stack.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc739|LeetCode — LC 739]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Equal temperatures do not count as warmer. Store indices so waiting times can be
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc739|Coding Practice Index — Daily Temperatures]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -74,7 +74,8 @@ $O(n)$ time and $O(n)$ auxiliary space. Bounds describe the implementation above
 
 ## References & Useful Links
 
+- [LeetCode — LC 739: Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 739](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0739-daily-temperatures.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

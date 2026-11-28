@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 3
+problem_url: \"https://leetcode.com/problems/longest-substring-without-repeating-characters/\"
 difficulty: "Medium"
 pattern: "Sliding Window"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Find the longest contiguous substring with no repeated characters. Maintain a window whose characters are unique.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc3|LeetCode — LC 3]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Remove characters in a loop, not only once. A substring must be contiguous.
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc3|Coding Practice Index — Longest Substring Without Repeating Characters]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -75,7 +75,8 @@ $O(n)$ expected time and $O(u)$ space for distinct characters in the window. Bou
 
 ## References & Useful Links
 
+- [LeetCode — LC 3: Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 3](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0003-longest-substring-without-repeating-characters.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 43
+problem_url: \"https://leetcode.com/problems/multiply-strings/\"
 difficulty: "Medium"
 pattern: "Math & Geometry"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Multiply two nonnegative decimal strings without converting the complete strings to integers.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc43|LeetCode — LC 43]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Return `"0"` for a zero operand. Converting individual characters is allowed; co
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc43|Coding Practice Index — Multiply Strings]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -80,7 +80,8 @@ $O(mn)$ time and $O(m+n)$ auxiliary space for operand lengths `m` and `n`. Bound
 
 ## References & Useful Links
 
+- [LeetCode — LC 43: Multiply Strings](https://leetcode.com/problems/multiply-strings/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 43](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0043-multiply-strings.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

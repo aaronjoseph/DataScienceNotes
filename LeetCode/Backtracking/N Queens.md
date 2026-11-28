@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 51
+problem_url: \"https://leetcode.com/problems/n-queens/\"
 difficulty: "Hard"
 pattern: "Backtracking"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Place n queens on an n by n board so that no two attack one another.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc51|LeetCode — LC 51]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Undo all three constraint sets after each choice. Diagonals are identified by ro
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc51|Coding Practice Index — N Queens]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -91,7 +91,8 @@ A loose search bound is $O(n\,n!+Qn^2)$ time for `Q` solutions; $O(n^2)$ auxilia
 
 ## References & Useful Links
 
+- [LeetCode — LC 51: N Queens](https://leetcode.com/problems/n-queens/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 51](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0051-n-queens.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

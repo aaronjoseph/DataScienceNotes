@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 211
+problem_url: \"https://leetcode.com/problems/design-add-and-search-words-data-structure/\"
 difficulty: "Medium"
 pattern: "Tries"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Store words and search patterns where a dot matches any single letter.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc211|LeetCode — LC 211]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ A dot matches one character, not an arbitrary-length substring. Reaching a nonte
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc211|Coding Practice Index — Design Add And Search Words Data Structure]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -98,7 +98,8 @@ Insertion takes $O(L)$ time. Search visits at most the relevant trie nodes; a lo
 
 ## References & Useful Links
 
+- [LeetCode — LC 211: Design Add And Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 211](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0211-design-add-and-search-words-data-structure.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

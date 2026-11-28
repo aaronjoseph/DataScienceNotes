@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 15
+problem_url: \"https://leetcode.com/problems/3sum/\"
 difficulty: "Medium"
 pattern: "Two Pointers"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Find all unique value triplets summing to zero. Sort first, then solve a two-pointer pair search for each fixed value.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc15|LeetCode — LC 15]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Use three distinct indices. Sorting mutates the input, and duplicate output valu
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc15|Coding Practice Index — 3Sum]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -87,7 +87,8 @@ $O(n^2)$ time; Python sorting can use $O(n)$ auxiliary space, excluding output. 
 
 ## References & Useful Links
 
+- [LeetCode — LC 15: 3Sum](https://leetcode.com/problems/3sum/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 15](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0015-3sum.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

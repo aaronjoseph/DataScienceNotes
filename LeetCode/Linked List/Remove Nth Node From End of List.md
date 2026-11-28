@@ -3,6 +3,7 @@ tags:
   - leetcode
   - linked-list
 problem_number: 19
+problem_url: \"https://leetcode.com/problems/remove-nth-node-from-end-of-list/\"
 difficulty: "Medium"
 pattern: "Linked List"
 languages:
@@ -47,7 +48,7 @@ class Solution:
 
 Remove the $n$-th node from the end of a singly linked list in a single forward pass using two pointers separated by a fixed gap.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc19|LeetCode — LC 19]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -82,12 +83,12 @@ Because `left` starts at `dummy` (one step before `head`) and `right` advances `
 
 - [[LeetCode/Linked List/Merge Two Sorted Lists|Merge Two Sorted Lists]] — Another core use of the `dummy` sentinel head pattern.
 - [[LeetCode/Linked List/Reorder List|Reorder List]] — Another two-pointer positioning pattern on singly linked lists.
-- [[Job Interviews/Coding Practice Index#^lc19|Coding Practice Index — Remove Nth Node From End of List]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## References & Useful Links
 
+- [LeetCode — LC 19: Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 19](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0019-remove-nth-node-from-end-of-list.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

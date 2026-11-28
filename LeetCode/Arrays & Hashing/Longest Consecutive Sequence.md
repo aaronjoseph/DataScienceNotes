@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 128
+problem_url: \"https://leetcode.com/problems/longest-consecutive-sequence/\"
 difficulty: "Medium"
 pattern: "Arrays & Hashing"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Find the length of the longest sequence of consecutive integer values, regardless of their input order.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc128|LeetCode — LC 128]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Iterate over the set, not repeated input values, or duplicate starts can repeat 
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc128|Coding Practice Index — Longest Consecutive Sequence]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -75,7 +75,8 @@ $O(n)$ expected time and $O(n)$ extra space. Bounds describe the implementation 
 
 ## References & Useful Links
 
+- [LeetCode — LC 128: Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 128](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0128-longest-consecutive-sequence.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

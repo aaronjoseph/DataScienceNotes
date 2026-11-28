@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 787
+problem_url: \"https://leetcode.com/problems/cheapest-flights-within-k-stops/\"
 difficulty: "Medium"
 pattern: "Advanced Graphs"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Find the cheapest flight route with at most k intermediate stops, so at most k+1 edges may be used.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc787|LeetCode — LC 787]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Do not update the same cost array in place within a round; that could use too ma
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc787|Coding Practice Index — Cheapest Flights Within K Stops]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -77,7 +77,8 @@ $O((k+1)(V+E))$ time, including array copies, and $O(V)$ auxiliary space. Bounds
 
 ## References & Useful Links
 
+- [LeetCode — LC 787: Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 787](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0787-cheapest-flights-within-k-stops.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

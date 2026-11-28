@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 269
+problem_url: \"https://leetcode.com/problems/alien-dictionary/\"
 difficulty: "Hard"
 pattern: "Advanced Graphs"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Infer a valid character order from lexicographically sorted words in an unknown alphabet.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc269|LeetCode — LC 269]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ A prefix violation is invalid even without a graph cycle. Preserve unconstrained
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc269|Coding Practice Index — Alien Dictionary]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -93,7 +93,8 @@ $O(S+V+E)$ time and $O(V+E)$ auxiliary space for total input characters `S`. Bou
 
 ## References & Useful Links
 
+- [LeetCode — LC 269: Alien Dictionary](https://leetcode.com/problems/alien-dictionary/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 269](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0269-alien-dictionary.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

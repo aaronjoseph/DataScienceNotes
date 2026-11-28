@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 155
+problem_url: \"https://leetcode.com/problems/min-stack/\"
 difficulty: "Medium"
 pattern: "Stack"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Design a stack supporting push, pop, top, and minimum queries in constant time.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc155|LeetCode — LC 155]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Duplicate minima need separate history entries. The judge guarantees valid opera
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc155|Coding Practice Index — Min Stack]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -82,7 +82,8 @@ $O(1)$ time per operation and $O(n)$ storage for `n` pushed values. Bounds descr
 
 ## References & Useful Links
 
+- [LeetCode — LC 155: Min Stack](https://leetcode.com/problems/min-stack/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 155](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0155-min-stack.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

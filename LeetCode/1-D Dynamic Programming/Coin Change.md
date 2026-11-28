@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 322
+problem_url: \"https://leetcode.com/problems/coin-change/\"
 difficulty: "Medium"
 pattern: "1-D Dynamic Programming"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Find the fewest coins needed to make an amount, with unlimited use of each positive denomination.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc322|LeetCode — LC 322]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Greedy largest-first is not generally correct. Positive denominations ensure dep
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc322|Coding Practice Index — Coin Change]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -73,7 +73,8 @@ $O(Ac)$ time and $O(A)$ space for amount `A` and `c` coin types. Bounds describe
 
 ## References & Useful Links
 
+- [LeetCode — LC 322: Coin Change](https://leetcode.com/problems/coin-change/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 322](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0322-coin-change.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

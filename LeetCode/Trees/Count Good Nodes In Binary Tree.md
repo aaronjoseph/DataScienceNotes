@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 1448
+problem_url: \"https://leetcode.com/problems/count-good-nodes-in-binary-tree/\"
 difficulty: "Medium"
 pattern: "Trees"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Count nodes whose value is at least every value along their path from the root.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc1448|LeetCode — LC 1448]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Equality qualifies. Keep the maximum local to each root-to-node path rather than
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc1448|Coding Practice Index — Count Good Nodes In Binary Tree]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -75,7 +75,8 @@ $O(n)$ time and $O(h)$ recursion space. Bounds describe the implementation above
 
 ## References & Useful Links
 
+- [LeetCode — LC 1448: Count Good Nodes In Binary Tree](https://leetcode.com/problems/count-good-nodes-in-binary-tree/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 1448](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/1448-count-good-nodes-in-binary-tree.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

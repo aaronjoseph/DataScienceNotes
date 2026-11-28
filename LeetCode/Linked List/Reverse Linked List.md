@@ -3,6 +3,7 @@ tags:
   - leetcode
   - linked-list
 problem_number: 206
+problem_url: \"https://leetcode.com/problems/reverse-linked-list/\"
 difficulty: "Easy"
 pattern: "Linked List"
 languages:
@@ -43,7 +44,7 @@ class Solution:
 
 Reverse a singly linked list in place by redirecting every node's `next` pointer to its predecessor and returning the new head.[^implementation] This three-pointer reversal loop is a core building block reused inside [[LeetCode/Linked List/Reorder List|Reorder List]] (LC 143) and [[LeetCode/Linked List/Reverse Nodes In K Group|Reverse Nodes In K Group]] (LC 25).
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc206|LeetCode — LC 206]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -79,12 +80,12 @@ At the start of every iteration, `prev` heads a valid reversed list of all nodes
 
 - [[LeetCode/Linked List/Reorder List|Reorder List]] — Reverses the second half of a list using this exact loop.
 - [[LeetCode/Linked List/Reverse Nodes In K Group|Reverse Nodes In K Group]] — Applies bounded reversal to each group of $k$ nodes.
-- [[Job Interviews/Coding Practice Index#^lc206|Coding Practice Index — Reverse Linked List]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## References & Useful Links
 
+- [LeetCode — LC 206: Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 206](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0206-reverse-linked-list.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

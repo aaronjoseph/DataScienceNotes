@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 355
+problem_url: \"https://leetcode.com/problems/design-twitter/\"
 difficulty: "Medium"
 pattern: "Heap / Priority Queue"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Design posting, following, unfollowing, and the ten most recent visible tweets. Merge the heads of relevant tweet histories.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc355|LeetCode — LC 355]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Always include the requester's own tweets and avoid duplicate histories. This in
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc355|Coding Practice Index — Design Twitter]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -99,7 +99,8 @@ Posting and follow changes take expected amortized $O(1)$ time. Feed constructio
 
 ## References & Useful Links
 
+- [LeetCode — LC 355: Design Twitter](https://leetcode.com/problems/design-twitter/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 355](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0355-design-twitter.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

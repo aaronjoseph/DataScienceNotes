@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 347
+problem_url: \"https://leetcode.com/problems/top-k-frequent-elements/\"
 difficulty: "Medium"
 pattern: "Arrays & Hashing"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Return the k most frequent distinct values. Bucket values by their occurrence counts.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc347|LeetCode — LC 347]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ The problem guarantees a unique top-k set. A general version with ties should st
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc347|Coding Practice Index — Top K Frequent Elements]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -77,7 +77,8 @@ $O(n)$ expected time and $O(n)$ extra space. Bounds describe the implementation 
 
 ## References & Useful Links
 
+- [LeetCode — LC 347: Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 347](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0347-top-k-frequent-elements.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

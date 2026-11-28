@@ -3,6 +3,7 @@ tags:
   - leetcode
   - linked-list
 problem_number: 141
+problem_url: \"https://leetcode.com/problems/linked-list-cycle/\"
 difficulty: "Easy"
 pattern: "Linked List"
 languages:
@@ -43,7 +44,7 @@ class Solution:
 
 Determine whether a singly linked list contains a cycle using Floyd's tortoise-and-hare (fast/slow pointer) algorithm in $O(1)$ extra space.[^implementation] The same cycle-detection foundation extends to finding the cycle entry in [[LeetCode/Linked List/Find The Duplicate Number|Find The Duplicate Number]] (LC 287).
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc141|LeetCode — LC 141]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -79,12 +80,12 @@ Problem link: [[Job Interviews/Coding Practice Index#^lc141|LeetCode — LC 141]
 
 - [[LeetCode/Linked List/Find The Duplicate Number|Find The Duplicate Number]] — Uses Floyd's cycle detection plus a second phase to locate the exact cycle entry.
 - [[LeetCode/Linked List/Reorder List|Reorder List]] — Uses the same fast/slow pointer technique to locate the list midpoint.
-- [[Job Interviews/Coding Practice Index#^lc141|Coding Practice Index — Linked List Cycle]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## References & Useful Links
 
+- [LeetCode — LC 141: Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 141](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0141-linked-list-cycle.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

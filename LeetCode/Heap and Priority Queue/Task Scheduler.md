@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 621
+problem_url: \"https://leetcode.com/problems/task-scheduler/\"
 difficulty: "Medium"
 pattern: "Heap / Priority Queue"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Schedule tasks with a cooldown between equal task types, minimizing total elapsed slots.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc621|LeetCode — LC 621]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Cooldown 2 requires two intervening slots between identical types. Include all t
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc621|Coding Practice Index — Task Scheduler]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -73,7 +73,8 @@ $O(n+u)$ time and $O(u)$ space for `u` task types, bounded by the fixed uppercas
 
 ## References & Useful Links
 
+- [LeetCode — LC 621: Task Scheduler](https://leetcode.com/problems/task-scheduler/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 621](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0621-task-scheduler.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 215
+problem_url: \"https://leetcode.com/problems/kth-largest-element-in-an-array/\"
 difficulty: "Medium"
 pattern: "Heap / Priority Queue"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Find the kth largest occurrence in an unsorted array. A size-k min heap keeps only the current top k.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc215|LeetCode — LC 215]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ This is kth largest with duplicates included, not kth distinct. Quickselect has 
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc215|Coding Practice Index — Kth Largest Element In An Array]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -72,7 +72,8 @@ $O(n\log(k+1))$ time and $O(k)$ extra space. Bounds describe the implementation 
 
 ## References & Useful Links
 
+- [LeetCode — LC 215: Kth Largest Element In An Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 215](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0215-kth-largest-element-in-an-array.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

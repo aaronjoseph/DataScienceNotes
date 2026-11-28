@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 98
+problem_url: \"https://leetcode.com/problems/validate-binary-search-tree/\"
 difficulty: "Medium"
 pattern: "Trees"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Verify that every node satisfies all binary-search-tree ordering constraints, including those imposed by distant ancestors.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc98|LeetCode — LC 98]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Checking only immediate children misses ancestor violations. Strict bounds rejec
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc98|Coding Practice Index — Validate Binary Search Tree]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -73,7 +73,8 @@ $O(n)$ time and $O(h)$ recursion space. Bounds describe the implementation above
 
 ## References & Useful Links
 
+- [LeetCode — LC 98: Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 98](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0098-validate-binary-search-tree.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

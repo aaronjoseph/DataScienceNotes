@@ -3,6 +3,7 @@ tags:
   - leetcode
   - linked-list
 problem_number: 23
+problem_url: \"https://leetcode.com/problems/merge-k-sorted-lists/\"
 difficulty: "Hard"
 pattern: "Linked List"
 languages:
@@ -64,7 +65,7 @@ class Solution:
 
 Merge $k$ ascending singly linked lists into one sorted linked list using bottom-up pairwise divide-and-conquer, reusing the two-list merge from [[LeetCode/Linked List/Merge Two Sorted Lists|Merge Two Sorted Lists]] (LC 21).[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc23|LeetCode — LC 23]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## Key Concepts
 
@@ -112,12 +113,12 @@ Each round preserves the sorted invariant within every merged list and strictly 
 
 - [[LeetCode/Linked List/Merge Two Sorted Lists|Merge Two Sorted Lists]] — The $O(n + m)$ two-list merge subroutine used inside every round.
 - [[Big O]] — Logarithmic factor from halving $k$ each round.
-- [[Job Interviews/Coding Practice Index#^lc23|Coding Practice Index — Merge K Sorted Lists]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## References & Useful Links
 
+- [LeetCode — LC 23: Merge K Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 23](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0023-merge-k-sorted-lists.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 84
+problem_url: \"https://leetcode.com/problems/largest-rectangle-in-histogram/\"
 difficulty: "Hard"
 pattern: "Stack"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Find the largest rectangle formed by consecutive histogram bars. Use increasing heights to discover each bar's widest valid range.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc84|LeetCode — LC 84]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Carry the popped start into the next push. Remaining bars still need an end-of-a
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc84|Coding Practice Index — Largest Rectangle In Histogram]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -78,7 +78,8 @@ $O(n)$ time and $O(n)$ auxiliary space. Bounds describe the implementation above
 
 ## References & Useful Links
 
+- [LeetCode — LC 84: Largest Rectangle In Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 84](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0084-largest-rectangle-in-histogram.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

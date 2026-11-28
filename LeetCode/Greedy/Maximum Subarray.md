@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 53
+problem_url: \"https://leetcode.com/problems/maximum-subarray/\"
 difficulty: "Medium"
 pattern: "Greedy"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Find the greatest sum of a nonempty contiguous subarray using Kadane's algorithm.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc53|LeetCode — LC 53]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Update the best before resetting the running total. Initializing the best to zer
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc53|Coding Practice Index — Maximum Subarray]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -74,7 +74,8 @@ $O(n)$ time and $O(1)$ extra space. Bounds describe the implementation above and
 
 ## References & Useful Links
 
+- [LeetCode — LC 53: Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 53](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0053-maximum-subarray.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

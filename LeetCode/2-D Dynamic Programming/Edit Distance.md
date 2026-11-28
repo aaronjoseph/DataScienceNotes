@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 72
+problem_url: \"https://leetcode.com/problems/edit-distance/\"
 difficulty: "Medium"
 pattern: "2-D Dynamic Programming"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Find the minimum insertions, deletions, and replacements needed to transform one string into another.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc72|LeetCode — LC 72]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ This is Levenshtein distance with unit edit costs. Swapping adjacent characters 
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc72|Coding Practice Index — Edit Distance]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -77,7 +77,8 @@ $O(mn+m+n)$ time and space for source lengths `m` and `n`. Bounds describe the i
 
 ## References & Useful Links
 
+- [LeetCode — LC 72: Edit Distance](https://leetcode.com/problems/edit-distance/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 72](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0072-edit-distance.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

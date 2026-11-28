@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 91
+problem_url: \"https://leetcode.com/problems/decode-ways/\"
 difficulty: "Medium"
 pattern: "1-D Dynamic Programming"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Count decodings of a digit string under the mapping 1 to A through 26 to Z.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc91|LeetCode — LC 91]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Zero cannot stand alone, while 10 and 20 are valid pairs. Memoization does not r
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc91|Coding Practice Index — Decode Ways]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -78,7 +78,8 @@ $O(n)$ time and $O(n)$ memo/recursion space. Bounds describe the implementation 
 
 ## References & Useful Links
 
+- [LeetCode — LC 91: Decode Ways](https://leetcode.com/problems/decode-ways/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 91](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0091-decode-ways.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

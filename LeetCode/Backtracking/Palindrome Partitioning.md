@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 131
+problem_url: \"https://leetcode.com/problems/palindrome-partitioning/\"
 difficulty: "Medium"
 pattern: "Backtracking"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Split a string into all possible lists of palindromic substrings.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc131|LeetCode — LC 131]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ A palindrome must read the same in both directions. The partition must cover eve
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc131|Coding Practice Index — Palindrome Partitioning]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -86,7 +86,8 @@ $O(n2^n)$ conservative worst-case time including palindrome checks and output; $
 
 ## References & Useful Links
 
+- [LeetCode — LC 131: Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 131](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0131-palindrome-partitioning.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 17
+problem_url: \"https://leetcode.com/problems/letter-combinations-of-a-phone-number/\"
 difficulty: "Medium"
 pattern: "Backtracking"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 List all letter strings represented by a sequence of telephone keypad digits from 2 through 9.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc17|LeetCode — LC 17]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Digits 0 and 1 are outside this problem's contract. The letters for 7 are pqrs; 
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc17|Coding Practice Index — Letter Combinations of a Phone Number]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -78,7 +78,8 @@ $O(L4^L)$ worst-case time including string creation and output; $O(L^2)$ live pr
 
 ## References & Useful Links
 
+- [LeetCode — LC 17: Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 17](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0017-letter-combinations-of-a-phone-number.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

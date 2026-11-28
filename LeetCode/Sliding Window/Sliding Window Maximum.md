@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 239
+problem_url: \"https://leetcode.com/problems/sliding-window-maximum/\"
 difficulty: "Hard"
 pattern: "Sliding Window"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Return the maximum in every length-k window. Keep a deque of indices whose values decrease from front to back.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc239|LeetCode — LC 239]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Store indices so expiration is detectable. Each index enters and leaves the dequ
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc239|Coding Practice Index — Sliding Window Maximum]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -81,7 +81,8 @@ $O(n)$ time and $O(k)$ auxiliary space, excluding output. Bounds describe the im
 
 ## References & Useful Links
 
+- [LeetCode — LC 239: Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 239](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0239-sliding-window-maximum.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

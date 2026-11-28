@@ -3,6 +3,7 @@ tags:
   - leetcode
   - linked-list
 problem_number: 21
+problem_url: \"https://leetcode.com/problems/merge-two-sorted-lists/\"
 difficulty: "Easy"
 pattern: "Linked List"
 languages:
@@ -47,7 +48,7 @@ class Solution:
 
 Merge two sorted singly linked lists into a single sorted list by splicing their existing nodes together in ascending order.[^implementation] This is the core subroutine reused inside [[LeetCode/Linked List/Merge K Sorted Lists|Merge K Sorted Lists]] (LC 23).
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc21|LeetCode — LC 21]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -85,12 +86,12 @@ Both input lists are sorted, so the smaller of the two current heads is guarante
 
 - [[LeetCode/Linked List/Merge K Sorted Lists|Merge K Sorted Lists]] — Repeatedly calls this two-list merge in pairwise divide-and-conquer rounds.
 - [[LeetCode/Linked List/Add Two Numbers|Add Two Numbers]] — Another sentinel-head (`dummy`) traversal over two lists.
-- [[Job Interviews/Coding Practice Index#^lc21|Coding Practice Index — Merge Two Sorted Lists]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## References & Useful Links
 
+- [LeetCode — LC 21: Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 21](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0021-merge-two-sorted-lists.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

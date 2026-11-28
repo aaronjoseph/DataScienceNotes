@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 332
+problem_url: \"https://leetcode.com/problems/reconstruct-itinerary/\"
 difficulty: "Hard"
 pattern: "Advanced Graphs"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Use every flight ticket exactly once to construct the lexicographically smallest valid itinerary starting at JFK.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc332|LeetCode — LC 332]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Tickets are edges, and duplicate tickets are separate usable edges. Appending an
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc332|Coding Practice Index — Reconstruct Itinerary]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -80,7 +80,8 @@ $O(E\log E)$ time and $O(E+V)$ storage. Bounds describe the implementation above
 
 ## References & Useful Links
 
+- [LeetCode — LC 332: Reconstruct Itinerary](https://leetcode.com/problems/reconstruct-itinerary/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 332](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0332-reconstruct-itinerary.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

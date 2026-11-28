@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 212
+problem_url: \"https://leetcode.com/problems/word-search-ii/\"
 difficulty: "Hard"
 pattern: "Tries"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Find dictionary words that can be traced through adjacent board cells without reusing a cell in one path.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc212|LeetCode — LC 212]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Restore visited cells after each branch. Deduplicate words and distinguish path-
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc212|Coding Practice Index — Word Search II]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -116,7 +116,8 @@ A conservative bound is $O(S+RC\,L\,4^L)$ time with Python path-string copies; $
 
 ## References & Useful Links
 
+- [LeetCode — LC 212: Word Search II](https://leetcode.com/problems/word-search-ii/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 212](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0212-word-search-ii.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

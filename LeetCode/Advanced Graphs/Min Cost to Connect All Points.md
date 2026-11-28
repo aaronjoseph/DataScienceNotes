@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 1584
+problem_url: \"https://leetcode.com/problems/min-cost-to-connect-all-points/\"
 difficulty: "Medium"
 pattern: "Advanced Graphs"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Connect all points with minimum total Manhattan-distance cost using a minimum spanning tree.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc1584|LeetCode — LC 1584]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Use Manhattan distance, not Euclidean distance. An implicit dense-Prim variant i
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc1584|Coding Practice Index — Min Cost to Connect All Points]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -89,7 +89,8 @@ $O(n^2\log n)$ time and $O(n^2)$ storage for this explicit complete graph and he
 
 ## References & Useful Links
 
+- [LeetCode — LC 1584: Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 1584](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/1584-min-cost-to-connect-all-points.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

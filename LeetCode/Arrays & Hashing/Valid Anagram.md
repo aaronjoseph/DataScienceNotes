@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 242
+problem_url: \"https://leetcode.com/problems/valid-anagram/\"
 difficulty: "Easy"
 pattern: "Arrays & Hashing"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Decide whether two strings contain exactly the same characters with the same multiplicities.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc242|LeetCode — LC 242]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Sets alone lose multiplicity. With a fixed lowercase alphabet the count storage 
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc242|Coding Practice Index — Valid Anagram]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -72,7 +72,8 @@ $O(n)$ expected time and $O(u)$ space, where `u` is the number of distinct chara
 
 ## References & Useful Links
 
+- [LeetCode — LC 242: Valid Anagram](https://leetcode.com/problems/valid-anagram/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 242](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0242-valid-anagram.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

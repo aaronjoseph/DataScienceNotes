@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 271
+problem_url: \"https://leetcode.com/problems/encode-and-decode-strings/\"
 difficulty: "Medium"
 pattern: "Arrays & Hashing"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Encode a list of strings into one string and decode it exactly, even when the strings contain separators.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc271|LeetCode — LC 271]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Distinguish an empty list from a list containing an empty string. Character coun
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc271|Coding Practice Index — Encode and Decode Strings]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -85,7 +85,8 @@ $O(L+n)$ time and output space for `L` payload characters and `n` strings, inclu
 
 ## References & Useful Links
 
+- [LeetCode — LC 271: Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 271](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0271-encode-and-decode-strings.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

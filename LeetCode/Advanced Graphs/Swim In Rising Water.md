@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 778
+problem_url: \"https://leetcode.com/problems/swim-in-rising-water/\"
 difficulty: "Hard"
 pattern: "Advanced Graphs"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Find the smallest water level allowing travel from the top-left to bottom-right cell. A path's cost is its greatest elevation.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc778|LeetCode — LC 778]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Include both endpoint elevations. This grid-specific implementation marks neighb
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc778|Coding Practice Index — Swim In Rising Water]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -82,7 +82,8 @@ $O(n^2\log(n+1))$ time and $O(n^2)$ space for an `n` by `n` grid. Bounds describ
 
 ## References & Useful Links
 
+- [LeetCode — LC 778: Swim In Rising Water](https://leetcode.com/problems/swim-in-rising-water/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 778](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0778-swim-in-rising-water.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 36
+problem_url: \"https://leetcode.com/problems/valid-sudoku/\"
 difficulty: "Medium"
 pattern: "Arrays & Hashing"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Check whether the filled cells of a 9 by 9 Sudoku violate any row, column, or 3 by 3 box rule.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc36|LeetCode — LC 36]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Validity of the current cells does not establish that the puzzle is solvable. Ig
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc36|Coding Practice Index — Valid Sudoku]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -80,7 +80,8 @@ $O(1)$ time and space for the fixed 81-cell board. Bounds describe the implement
 
 ## References & Useful Links
 
+- [LeetCode — LC 36: Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 36](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0036-valid-sudoku.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

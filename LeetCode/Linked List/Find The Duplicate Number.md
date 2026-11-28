@@ -3,6 +3,7 @@ tags:
   - leetcode
   - linked-list
 problem_number: 287
+problem_url: \"https://leetcode.com/problems/find-the-duplicate-number/\"
 difficulty: "Medium"
 pattern: "Linked List"
 languages:
@@ -49,7 +50,7 @@ class Solution:
 
 Given an array `nums` of $n + 1$ integers where every value lies in $[1, n]$, find the single repeated integer without modifying `nums` and using $O(1)$ extra space.[^implementation] Viewing `i → nums[i]` as a linked-list `next` pointer turns the array into a functional graph whose cycle entry is the duplicate value, extending [[LeetCode/Linked List/Linked List Cycle|Linked List Cycle]] (LC 141).
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc287|LeetCode — LC 287]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## Key Concepts
 
@@ -112,12 +113,12 @@ Index graph from `0`: `0 → 1 → 3 → 2 → 4 → 2…` (cycle is `2 → 4 �
 ## Related Notes
 
 - [[LeetCode/Linked List/Linked List Cycle|Linked List Cycle]] — Phase 1 (Floyd's cycle detection) on an explicit linked list.
-- [[Job Interviews/Coding Practice Index#^lc287|Coding Practice Index — Find The Duplicate Number]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## References & Useful Links
 
+- [LeetCode — LC 287: Find The Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 287](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0287-find-the-duplicate-number.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

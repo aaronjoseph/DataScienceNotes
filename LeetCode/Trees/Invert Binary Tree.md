@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 226
+problem_url: \"https://leetcode.com/problems/invert-binary-tree/\"
 difficulty: "Easy"
 pattern: "Trees"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Mirror a binary tree by swapping left and right children at every node.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc226|LeetCode — LC 226]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ The code mutates the original tree. A skewed tree can exceed Python's recursion 
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc226|Coding Practice Index — Invert Binary Tree]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -72,7 +72,8 @@ $O(n)$ time and $O(h)$ recursion space for tree height `h`. Bounds describe the 
 
 ## References & Useful Links
 
+- [LeetCode — LC 226: Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 226](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0226-invert-binary-tree.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

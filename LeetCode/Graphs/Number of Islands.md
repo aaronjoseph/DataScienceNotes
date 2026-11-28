@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 200
+problem_url: \"https://leetcode.com/problems/number-of-islands/\"
 difficulty: "Medium"
 pattern: "Graphs"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Count connected islands of land in a grid using horizontal and vertical adjacency.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc200|LeetCode — LC 200]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Diagonal contact does not connect islands. Recursive flood fill can exhaust Pyth
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc200|Coding Practice Index — Number of Islands]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -85,7 +85,8 @@ $O(RC)$ expected time and $O(RC)$ space for visited cells and worst-case recursi
 
 ## References & Useful Links
 
+- [LeetCode — LC 200: Number of Islands](https://leetcode.com/problems/number-of-islands/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 200](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0200-number-of-islands.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

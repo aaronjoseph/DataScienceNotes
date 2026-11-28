@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 261
+problem_url: \"https://leetcode.com/problems/graph-valid-tree/\"
 difficulty: "Medium"
 pattern: "Graphs"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Check whether an undirected graph is a tree: connected and acyclic.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc261|LeetCode — LC 261]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ The problem uses a nonempty simple undirected graph. Parent-edge handling and co
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc261|Coding Practice Index — Graph Valid Tree]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -84,7 +84,8 @@ $O(V+E)$ time and $O(V+E)$ space. Bounds describe the implementation above and e
 
 ## References & Useful Links
 
+- [LeetCode — LC 261: Graph Valid Tree](https://leetcode.com/problems/graph-valid-tree/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 261](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0261-graph-valid-tree.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

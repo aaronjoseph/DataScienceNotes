@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 167
+problem_url: \"https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/\"
 difficulty: "Medium"
 pattern: "Two Pointers"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Find two distinct positions summing to a target in an already sorted array; return one-based indices.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc167|LeetCode — LC 167]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ The input is sorted and a solution exists under the problem contract. Stop while
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc167|Coding Practice Index — Two Sum II Input Array Is Sorted]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -75,7 +75,8 @@ $O(n)$ time and $O(1)$ extra space. Bounds describe the implementation above and
 
 ## References & Useful Links
 
+- [LeetCode — LC 167: Two Sum II Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 167](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0167-two-sum-ii-input-array-is-sorted.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

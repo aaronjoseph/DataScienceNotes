@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 5
+problem_url: \"https://leetcode.com/problems/longest-palindromic-substring/\"
 difficulty: "Medium"
 pattern: "1-D Dynamic Programming"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Find the longest contiguous palindromic substring by expanding around every possible center.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc5|LeetCode — LC 5]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Check both center types. Repeatedly slicing every improved candidate can add avo
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc5|Coding Practice Index — Longest Palindromic Substring]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -73,7 +73,8 @@ $O(n^2)$ time and $O(1)$ auxiliary space, excluding the final returned substring
 
 ## References & Useful Links
 
+- [LeetCode — LC 5: Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 5](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0005-longest-palindromic-substring.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

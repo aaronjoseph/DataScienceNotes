@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 210
+problem_url: \"https://leetcode.com/problems/course-schedule-ii/\"
 difficulty: "Medium"
 pattern: "Graphs"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Return an ordering that completes all course prerequisites before each course, or an empty list if impossible.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc210|LeetCode — LC 210]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ This edge orientation already gives the desired append order; reversing it would
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc210|Coding Practice Index — Course Schedule II]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -89,7 +89,8 @@ $O(V+E)$ time and $O(V+E)$ storage. Bounds describe the implementation above and
 
 ## References & Useful Links
 
+- [LeetCode — LC 210: Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 210](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0210-course-schedule-ii.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

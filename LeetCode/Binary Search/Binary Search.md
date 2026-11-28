@@ -3,6 +3,7 @@ tags:
   - "leetcode"
   - "binary-search"
 problem_number: 704
+problem_url: \"https://leetcode.com/problems/binary-search/\"
 difficulty: "Easy"
 pattern: "Binary search"
 languages:
@@ -91,7 +92,7 @@ These templates have not been run; they use the same loop as the Koko solution.
 
 Binary search solves a problem by repeatedly halving a range of candidates, where a single check tells you which half to discard. It works on a sorted array, on a **rotated sorted array** (where at least one half remains sorted), and more generally on any **monotonic** yes/no question. It is easy to confuse with a **binary tree**; the comparison below explains how to tell the two apart.
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc704|LeetCode — LC 704]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## LC 704 — Problem and Solution
 
@@ -188,7 +189,7 @@ Feasibility is `F T T T...` from capacity 2 upwards, so "first true" applies and
 
 ## Practice Problems
 
-- [[Job Interviews/Coding Practice Index#^lc704|Binary Search (704)]] — Exact-match solution in this note.
+- **Binary Search (704)** — Exact-match solution in this note.
 - [[LeetCode/Binary Search/Search a 2D Matrix|Search a 2D Matrix]] (74) — Flattened sorted-array binary search.
 - [[Koko Eating Bananas]] (875) — First true on eating speed.
 - [[LeetCode/Binary Search/Find Minimum In Rotated Sorted Array|Find Minimum In Rotated Sorted Array]] (153) — Pivot search in a rotated sorted array.
@@ -202,9 +203,9 @@ Feasibility is `F T T T...` from capacity 2 upwards, so "first true" applies and
 ## Related Notes
 
 - [[Big O]] — $O(\log n)$ and $O(n \log M)$ costs.
-- [[Job Interviews/Coding Practice Index#^lc704|Coding Practice Index — LC 704]] — Central LeetCode URL.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Practice completion.
 
 ## References & Useful Links
 
+- [LeetCode — LC 704: Binary Search](https://leetcode.com/problems/binary-search/) — Official problem statement.
 [^lc704]: [NeetCode contributors — Binary Search Python reference](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0704-binary-search.py) — Exact-match search implementation reviewed on 18 October 2026. The LC 704 walkthrough and example above are written for this vault.

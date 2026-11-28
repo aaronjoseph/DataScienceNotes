@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 105
+problem_url: \"https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/\"
 difficulty: "Medium"
 pattern: "Trees"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Reconstruct a binary tree from preorder and inorder traversals with distinct values.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc105|LeetCode — LC 105]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Distinct values and consistent traversals are required. Repeated slicing and lin
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc105|Coding Practice Index — Construct Binary Tree From Preorder And Inorder Traversal]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -79,7 +79,8 @@ $O(n)$ expected time and $O(n)$ auxiliary space for the index map and recursion.
 
 ## References & Useful Links
 
+- [LeetCode — LC 105: Construct Binary Tree From Preorder And Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 105](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0105-construct-binary-tree-from-preorder-and-inorder-traversal.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

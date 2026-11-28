@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 2013
+problem_url: \"https://leetcode.com/problems/detect-squares/\"
 difficulty: "Medium"
 pattern: "Math & Geometry"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Support adding points and counting axis-aligned squares using a query as one corner, with duplicate points counted separately.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc2013|LeetCode — LC 2013]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ The query point need not have been added. Skip zero side lengths and preserve du
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc2013|Coding Practice Index — Detect Squares]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -82,7 +82,8 @@ Add takes expected amortized $O(1)$ time; count takes expected $O(N)$ time. Stor
 
 ## References & Useful Links
 
+- [LeetCode — LC 2013: Detect Squares](https://leetcode.com/problems/detect-squares/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 2013](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/2013-detect-squares.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

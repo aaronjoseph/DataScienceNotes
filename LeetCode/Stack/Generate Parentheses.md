@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 22
+problem_url: \"https://leetcode.com/problems/generate-parentheses/\"
 difficulty: "Medium"
 pattern: "Stack"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Generate every balanced string containing n pairs of parentheses. Build only prefixes that could still become valid.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc22|LeetCode — LC 22]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Do not generate all bracket strings and filter afterward. Save a copy of a mutab
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc22|Coding Practice Index — Generate Parentheses]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -83,7 +83,8 @@ $O(nC_n)$ time including output copies, where `C_n` is the nth Catalan number; $
 
 ## References & Useful Links
 
+- [LeetCode — LC 22: Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 22](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0022-generate-parentheses.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

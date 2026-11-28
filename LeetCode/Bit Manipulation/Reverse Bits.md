@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 190
+problem_url: \"https://leetcode.com/problems/reverse-bits/\"
 difficulty: "Easy"
 pattern: "Bit Manipulation"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Reverse all 32 bits of an unsigned integer, including leading zeros.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc190|LeetCode — LC 190]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Reverse the full word width, not just the digits of the shortest binary represen
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc190|Coding Practice Index — Reverse Bits]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -70,7 +70,8 @@ $O(32)$ time and $O(1)$ extra space; for variable width `w`, the loop takes $O(w
 
 ## References & Useful Links
 
+- [LeetCode — LC 190: Reverse Bits](https://leetcode.com/problems/reverse-bits/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 190](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0190-reverse-bits.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

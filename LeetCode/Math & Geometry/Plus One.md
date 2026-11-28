@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 66
+problem_url: \"https://leetcode.com/problems/plus-one/\"
 difficulty: "Easy"
 pattern: "Math & Geometry"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Add one to an integer represented as most-significant-first decimal digits.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc66|LeetCode — LC 66]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ All-nine input grows by one digit. A backward in-place scan can reduce auxiliary
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc66|Coding Practice Index — Plus One]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -81,7 +81,8 @@ $O(n)$ time and $O(n)$ extra space in this implementation because it reverses wi
 
 ## References & Useful Links
 
+- [LeetCode — LC 66: Plus One](https://leetcode.com/problems/plus-one/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 66](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0066-plus-one.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

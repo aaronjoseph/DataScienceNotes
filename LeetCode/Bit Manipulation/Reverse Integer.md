@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 7
+problem_url: \"https://leetcode.com/problems/reverse-integer/\"
 difficulty: "Medium"
 pattern: "Bit Manipulation"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Reverse a signed 32-bit integer's decimal digits and return zero if the reversed value overflows.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc7|LeetCode — LC 7]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Positive and negative limits differ by one. Avoid floating-point division and la
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc7|Coding Practice Index — Reverse Integer]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -74,7 +74,8 @@ $O(\log(|x|+1))$ time and $O(1)$ extra space under the 32-bit input contract. Bo
 
 ## References & Useful Links
 
+- [LeetCode — LC 7: Reverse Integer](https://leetcode.com/problems/reverse-integer/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 7](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0007-reverse-integer.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

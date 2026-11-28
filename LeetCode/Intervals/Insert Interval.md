@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 57
+problem_url: \"https://leetcode.com/problems/insert-interval/\"
 difficulty: "Medium"
 pattern: "Intervals"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Insert an interval into an already sorted, nonoverlapping interval list and merge any overlap.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc57|LeetCode — LC 57]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ The inputs are already sorted and nonoverlapping. These closed intervals merge w
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc57|Coding Practice Index — Insert Interval]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -77,7 +77,8 @@ $O(n)$ time and up to $O(n)$ output storage; list slicing/concatenation in this 
 
 ## References & Useful Links
 
+- [LeetCode — LC 57: Insert Interval](https://leetcode.com/problems/insert-interval/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 57](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0057-insert-interval.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

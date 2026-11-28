@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 853
+problem_url: \"https://leetcode.com/problems/car-fleet/\"
 difficulty: "Medium"
 pattern: "Stack"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Count car fleets reaching a target without passing. Process cars from nearest to the target to farthest.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc853|LeetCode — LC 853]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Equal arrival times form one fleet, including meeting at the target. Preserve ea
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc853|Coding Practice Index — Car Fleet]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -74,7 +74,8 @@ $O(n\log n)$ time and $O(n)$ space for sorted pairs and the fleet stack. Bounds 
 
 ## References & Useful Links
 
+- [LeetCode — LC 853: Car Fleet](https://leetcode.com/problems/car-fleet/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 853](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0853-car-fleet.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

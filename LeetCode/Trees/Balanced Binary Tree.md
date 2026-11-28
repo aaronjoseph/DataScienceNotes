@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 110
+problem_url: \"https://leetcode.com/problems/balanced-binary-tree/\"
 difficulty: "Easy"
 pattern: "Trees"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Check whether every node's left and right subtree heights differ by at most one.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc110|LeetCode — LC 110]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Balance must hold at every node. Recomputing heights from scratch at each node c
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc110|Coding Practice Index — Balanced Binary Tree]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -74,7 +74,8 @@ $O(n)$ time and $O(h)$ recursion space. Bounds describe the implementation above
 
 ## References & Useful Links
 
+- [LeetCode — LC 110: Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 110](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0110-balanced-binary-tree.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

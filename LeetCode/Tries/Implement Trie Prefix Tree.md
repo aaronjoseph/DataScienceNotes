@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 208
+problem_url: \"https://leetcode.com/problems/implement-trie-prefix-tree/\"
 difficulty: "Medium"
 pattern: "Tries"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Implement word insertion, exact search, and prefix search with a trie, a tree of shared character prefixes.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc208|LeetCode — LC 208]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ This implementation assumes lowercase English letters. A prefix is not automatic
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc208|Coding Practice Index — Implement Trie Prefix Tree]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -99,7 +99,8 @@ $O(L)$ time per operation for `L` characters; $O(S)$ nodes for `S` total inserte
 
 ## References & Useful Links
 
+- [LeetCode — LC 208: Implement Trie Prefix Tree](https://leetcode.com/problems/implement-trie-prefix-tree/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 208](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0208-implement-trie-prefix-tree.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

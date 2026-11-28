@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 73
+problem_url: \"https://leetcode.com/problems/set-matrix-zeroes/\"
 difficulty: "Medium"
 pattern: "Math & Geometry"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Set an entire row and column to zero whenever its original matrix contains a zero, using constant extra space.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc73|LeetCode — LC 73]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Do not zero rows immediately during discovery, or newly written zeros can spread
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc73|Coding Practice Index — Set Matrix Zeroes]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -86,7 +86,8 @@ $O(RC)$ time and $O(1)$ extra space. Bounds describe the implementation above an
 
 ## References & Useful Links
 
+- [LeetCode — LC 73: Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 73](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0073-set-matrix-zeroes.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

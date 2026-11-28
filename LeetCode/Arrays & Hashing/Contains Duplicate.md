@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 217
+problem_url: \"https://leetcode.com/problems/contains-duplicate/\"
 difficulty: "Easy"
 pattern: "Arrays & Hashing"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Return whether an integer appears more than once. Remember values already seen in a hash set.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc217|LeetCode — LC 217]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Use value equality, and check before inserting. Hash lookup bounds are expected,
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc217|Coding Practice Index — Contains Duplicate]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -72,7 +72,8 @@ $O(n)$ expected time and $O(n)$ extra space for `n` values. Bounds describe the 
 
 ## References & Useful Links
 
+- [LeetCode — LC 217: Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 217](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0217-contains-duplicate.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

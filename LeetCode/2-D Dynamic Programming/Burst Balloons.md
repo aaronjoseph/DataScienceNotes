@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 312
+problem_url: \"https://leetcode.com/problems/burst-balloons/\"
 difficulty: "Hard"
 pattern: "2-D Dynamic Programming"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Choose an order of bursting balloons that maximizes coins. Solve each interval by deciding which balloon bursts last.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc312|LeetCode — LC 312]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Choosing the first burst leaves changing neighbors and overlapping decisions. Th
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc312|Coding Practice Index — Burst Balloons]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -76,7 +76,8 @@ $O(n^3)$ time and $O(n^2)$ space. Bounds describe the implementation above and e
 
 ## References & Useful Links
 
+- [LeetCode — LC 312: Burst Balloons](https://leetcode.com/problems/burst-balloons/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 312](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0312-burst-balloons.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

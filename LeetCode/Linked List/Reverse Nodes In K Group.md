@@ -3,6 +3,7 @@ tags:
   - leetcode
   - linked-list
 problem_number: 25
+problem_url: \"https://leetcode.com/problems/reverse-nodes-in-k-group/\"
 difficulty: "Hard"
 pattern: "Linked List"
 languages:
@@ -59,7 +60,7 @@ class Solution:
 
 Reverse a singly linked list in contiguous groups of $k$ nodes by rewiring pointers in place; if fewer than $k$ nodes remain at the end, leave that trailing group untouched.[^implementation] This generalizes [[LeetCode/Linked List/Reverse Linked List|Reverse Linked List]] (LC 206) with boundary bookkeeping around each reversed block.
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc25|LeetCode — LC 25]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## Key Concepts
 
@@ -119,12 +120,12 @@ Checking `getKth(groupPrev, k)` before any pointer edits guarantees a partial tr
 
 - [[LeetCode/Linked List/Reverse Linked List|Reverse Linked List]] — The core three-pointer reversal loop used inside each group.
 - [[LeetCode/Linked List/Reorder List|Reorder List]] — Another multi-pointer in-place list rewiring problem.
-- [[Job Interviews/Coding Practice Index#^lc25|Coding Practice Index — Reverse Nodes In K Group]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## References & Useful Links
 
+- [LeetCode — LC 25: Reverse Nodes In K Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 25](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0025-reverse-nodes-in-k-group.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

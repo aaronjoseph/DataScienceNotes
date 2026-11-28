@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 230
+problem_url: \"https://leetcode.com/problems/kth-smallest-element-in-a-bst/\"
 difficulty: "Medium"
 pattern: "Trees"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Return the kth smallest value in a binary search tree using its sorted inorder traversal.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc230|LeetCode — LC 230]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ The problem guarantees a valid k. Maintaining subtree sizes would support repeat
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc230|Coding Practice Index — Kth Smallest Element In a Bst]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -76,7 +76,8 @@ $O(h+k)$ time and $O(h)$ extra space. Bounds describe the implementation above a
 
 ## References & Useful Links
 
+- [LeetCode — LC 230: Kth Smallest Element In a Bst](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 230](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0230-kth-smallest-element-in-a-bst.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

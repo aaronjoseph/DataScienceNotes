@@ -16,7 +16,7 @@ Stay within the requested scope: improving one note does not authorise reorganis
 
 ## Vault layout
 
-- **Vault root** holds dashboards, maps, and agent instructions only: `Home.md`, `Search Engineering.md`, `Action-Plan.md`, `Action-Plan Kanban.md`, `Action Plan.base`, `AGENTS.md`, and `CLAUDE.md`. Place new topic notes in their matching topic folder rather than leaving them at root.
+- **Vault root** holds dashboards, maps, and agent instructions only: `Home.md`, `Reading List.md`, `Search Engineering.md`, `Action-Plan.md`, `Action-Plan Kanban.md`, `Action Plan.base`, `AGENTS.md`, and `CLAUDE.md`. Place new topic notes in their matching topic folder rather than leaving them at root.
 - **Core engineering and science folders:**
   - `Science/` — data science, machine learning, deep learning, NLP/LLMs, search & IR theory, statistics, probability, mathematics, experimentation, and MLOps.
   - `Data Engineering/` — data engineering, distributed systems, databases, messaging, networking/APIs, backend correctness, DevOps/infrastructure, and programming/shell foundations referenced from HLD and LLD notes.

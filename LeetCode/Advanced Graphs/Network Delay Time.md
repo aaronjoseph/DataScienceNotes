@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 743
+problem_url: \"https://leetcode.com/problems/network-delay-time/\"
 difficulty: "Medium"
 pattern: "Advanced Graphs"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Find when a signal starting at one graph node reaches every node along fastest directed paths.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc743|LeetCode — LC 743]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Edges are directed and weights must be nonnegative. A visited flag belongs at he
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc743|Coding Practice Index — Network Delay Time]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -84,7 +84,8 @@ $O(V+E\log(E+1))$ time and $O(V+E)$ storage for adjacency and lazy heap entries.
 
 ## References & Useful Links
 
+- [LeetCode — LC 743: Network Delay Time](https://leetcode.com/problems/network-delay-time/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 743](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0743-network-delay-time.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

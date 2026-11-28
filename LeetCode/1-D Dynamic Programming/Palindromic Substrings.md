@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 647
+problem_url: \"https://leetcode.com/problems/palindromic-substrings/\"
 difficulty: "Medium"
 pattern: "1-D Dynamic Programming"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Count all palindromic substrings, counting different positions separately even if their text is identical.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc647|LeetCode — LC 647]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Count occurrences rather than unique strings. Single characters are palindromes.
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc647|Coding Practice Index — Palindromic Substrings]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -78,7 +78,8 @@ $O(n^2)$ time and $O(1)$ extra space. Bounds describe the implementation above a
 
 ## References & Useful Links
 
+- [LeetCode — LC 647: Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 647](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0647-palindromic-substrings.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

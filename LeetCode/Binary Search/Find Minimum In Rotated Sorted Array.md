@@ -3,6 +3,7 @@ tags:
   - leetcode
   - binary-search
 problem_number: 153
+problem_url: \"https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/\"
 difficulty: "Medium"
 pattern: "Binary Search"
 languages:
@@ -47,7 +48,7 @@ class Solution:
 
 Find the minimum value in a rotated strictly increasing array of **distinct** integers. Comparing the midpoint `nums[mid]` against the right endpoint `nums[end]` reveals which half contains the rotation drop (and therefore the minimum).[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc153|LeetCode — LC 153]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## Key Concepts
 
@@ -105,12 +106,12 @@ When the array is unrotated (0 rotations), `nums[mid] <= nums[end]` holds on eve
 - [[LeetCode/Binary Search/Binary Search|Binary Search]] — Core binary search templates (`first_true`) and rotated-array patterns.
 - [[LeetCode/Binary Search/Search In Rotated Sorted Array|Search In Rotated Sorted Array]] — Companion problem (LC 33) searching for a target in the same array structure.
 - [[Big O]] — Logarithmic time complexity analysis.
-- [[Job Interviews/Coding Practice Index#^lc153|Coding Practice Index — Find Minimum In Rotated Sorted Array]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## References & Useful Links
 
+- [LeetCode — LC 153: Find Minimum In Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 153](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0153-find-minimum-in-rotated-sorted-array.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

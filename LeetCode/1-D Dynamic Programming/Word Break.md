@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 139
+problem_url: \"https://leetcode.com/problems/word-break/\"
 difficulty: "Medium"
 pattern: "1-D Dynamic Programming"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Decide whether a string can be segmented into dictionary words. Solve suffix feasibility from the end.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc139|LeetCode — LC 139]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ This is exact segmentation with reusable words, not substring presence. Greedily
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc139|Coding Practice Index — Word Break]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -75,7 +75,8 @@ $O(nDL)$ worst-case time for `D` words of maximum length `L`, accounting for Pyt
 
 ## References & Useful Links
 
+- [LeetCode — LC 139: Word Break](https://leetcode.com/problems/word-break/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 139](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0139-word-break.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 62
+problem_url: \"https://leetcode.com/problems/unique-paths/\"
 difficulty: "Medium"
 pattern: "2-D Dynamic Programming"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Count paths across an m by n grid when each move goes only right or down.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc62|LeetCode — LC 62]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ This version has no blocked cells. Edge rows and columns have exactly one remain
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc62|Coding Practice Index — Unique Paths]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -72,7 +72,8 @@ $O(mn)$ time and $O(n)$ auxiliary space. Bounds describe the implementation abov
 
 ## References & Useful Links
 
+- [LeetCode — LC 62: Unique Paths](https://leetcode.com/problems/unique-paths/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 62](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0062-unique-paths.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

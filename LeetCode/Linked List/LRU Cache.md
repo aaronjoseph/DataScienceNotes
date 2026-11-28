@@ -3,6 +3,7 @@ tags:
   - leetcode
   - linked-list
 problem_number: 146
+problem_url: \"https://leetcode.com/problems/lru-cache/\"
 difficulty: "Medium"
 pattern: "Linked List"
 languages:
@@ -72,7 +73,7 @@ class LRUCache:
 
 Design a fixed-capacity Least Recently Used (LRU) cache supporting $O(1)$ `get(key)` and `put(key, value)`, evicting the least recently accessed key when capacity is exceeded.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc146|LeetCode — LC 146]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## Key Concepts
 
@@ -122,12 +123,12 @@ Every `get` hit and every `put` moves the accessed key to the `right` sentinel, 
 
 - [[LeetCode/Linked List/Copy List With Random Pointer|Copy List With Random Pointer]] — Another hash-map-plus-linked-list problem.
 - [[Search Caching]] — Real-world caching policies (including LRU) in search serving systems.
-- [[Job Interviews/Coding Practice Index#^lc146|Coding Practice Index — LRU Cache]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## References & Useful Links
 
+- [LeetCode — LC 146: LRU Cache](https://leetcode.com/problems/lru-cache/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 146](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0146-lru-cache.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

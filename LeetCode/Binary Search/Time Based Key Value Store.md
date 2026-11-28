@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 981
+problem_url: \"https://leetcode.com/problems/time-based-key-value-store/\"
 difficulty: "Medium"
 pattern: "Binary Search"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Store timestamped values and retrieve the latest value at or before a requested time.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc981|LeetCode — LC 981]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Return an empty string if the key or an early enough version is absent. Unordere
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc981|Coding Practice Index — Time Based Key Value Store]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 - [[LeetCode/Binary Search/Binary Search|Binary Search]] — Search templates and boundary invariants.
 
@@ -84,7 +84,8 @@ Set is amortized $O(1)$; get is $O(\log m)$ for `m` versions of that key; total 
 
 ## References & Useful Links
 
+- [LeetCode — LC 981: Time Based Key Value Store](https://leetcode.com/problems/time-based-key-value-store/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 981](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0981-time-based-key-value-store.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 102
+problem_url: \"https://leetcode.com/problems/binary-tree-level-order-traversal/\"
 difficulty: "Medium"
 pattern: "Trees"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Return binary-tree values grouped by depth using breadth-first search.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc102|LeetCode — LC 102]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Measure the level size before enqueuing children. Use deque rather than repeated
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc102|Coding Practice Index — Binary Tree Level Order Traversal]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -82,7 +82,8 @@ $O(n)$ time and $O(w)$ auxiliary queue space for maximum width `w`, excluding ou
 
 ## References & Useful Links
 
+- [LeetCode — LC 102: Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 102](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0102-binary-tree-level-order-traversal.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

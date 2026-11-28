@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 90
+problem_url: \"https://leetcode.com/problems/subsets-ii/\"
 difficulty: "Medium"
 pattern: "Backtracking"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Generate unique subsets when input values may repeat. Sort and skip duplicate exclusion branches.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc90|LeetCode — LC 90]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Do not remove duplicate values from the input entirely: subsets with multiple co
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc90|Coding Practice Index — Subsets II]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -81,7 +81,8 @@ $O(n2^n)$ worst-case time including copies; $O(n)$ auxiliary space including sor
 
 ## References & Useful Links
 
+- [LeetCode — LC 90: Subsets II](https://leetcode.com/problems/subsets-ii/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 90](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0090-subsets-ii.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

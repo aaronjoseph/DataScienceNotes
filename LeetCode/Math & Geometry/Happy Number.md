@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 202
+problem_url: \"https://leetcode.com/problems/happy-number/\"
 difficulty: "Easy"
 pattern: "Math & Geometry"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Determine whether repeatedly replacing a positive integer by the sum of its squared decimal digits eventually reaches one.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc202|LeetCode — LC 202]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ The input is positive. Cycle detection avoids keeping every visited value, but e
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc202|Coding Practice Index — Happy Number]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -78,7 +78,8 @@ $O(\log n)$ initial digit work plus a bounded number of short-state steps for fi
 
 ## References & Useful Links
 
+- [LeetCode — LC 202: Happy Number](https://leetcode.com/problems/happy-number/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 202](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0202-happy-number.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

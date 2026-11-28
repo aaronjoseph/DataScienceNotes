@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 1851
+problem_url: \"https://leetcode.com/problems/minimum-interval-to-include-each-query/\"
 difficulty: "Hard"
 pattern: "Intervals"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 For each query point, return the size of the smallest closed interval containing it, or -1.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc1851|LeetCode — LC 1851]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Closed interval size includes both endpoints. Restore query order, and reuse ans
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc1851|Coding Practice Index — Minimum Interval to Include Each Query]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -80,7 +80,8 @@ $O(n\log n+q\log q+(n+q)\log(n+1))$ time and $O(n+q)$ auxiliary space. Bounds de
 
 ## References & Useful Links
 
+- [LeetCode — LC 1851: Minimum Interval to Include Each Query](https://leetcode.com/problems/minimum-interval-to-include-each-query/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 1851](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/1851-minimum-interval-to-include-each-query.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

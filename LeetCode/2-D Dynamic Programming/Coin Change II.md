@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 518
+problem_url: \"https://leetcode.com/problems/coin-change-ii/\"
 difficulty: "Medium"
 pattern: "2-D Dynamic Programming"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Count order-independent ways to make an amount with unlimited use of positive coin denominations.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc518|LeetCode — LC 518]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Swapping loop order counts ordered sequences instead. Amount zero has one combin
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc518|Coding Practice Index — Coin Change II]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -71,7 +71,8 @@ $O(Ac)$ time and $O(A)$ space for amount `A` and `c` coin types. Bounds describe
 
 ## References & Useful Links
 
+- [LeetCode — LC 518: Coin Change II](https://leetcode.com/problems/coin-change-ii/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 518](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0518-coin-change-ii.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

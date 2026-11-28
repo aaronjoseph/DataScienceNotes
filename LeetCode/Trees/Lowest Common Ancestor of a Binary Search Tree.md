@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 235
+problem_url: \"https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/\"
 difficulty: "Medium"
 pattern: "Trees"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Find the lowest common ancestor of two existing nodes in a binary search tree.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc235|LeetCode — LC 235]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ The targets are guaranteed to exist and BST values are unique. Return the node, 
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc235|Coding Practice Index — Lowest Common Ancestor of a Binary Search Tree]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -72,7 +72,8 @@ $O(h)$ time and $O(1)$ extra space. Bounds describe the implementation above and
 
 ## References & Useful Links
 
+- [LeetCode — LC 235: Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 235](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0235-lowest-common-ancestor-of-a-binary-search-tree.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 297
+problem_url: \"https://leetcode.com/problems/serialize-and-deserialize-binary-tree/\"
 difficulty: "Hard"
 pattern: "Trees"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Encode and decode a binary tree while preserving both values and shape.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc297|LeetCode — LC 297]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Preorder values alone are ambiguous. Removing tokens from the front of a list ca
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc297|Coding Practice Index — Serialize And Deserialize Binary Tree]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -86,7 +86,8 @@ $O(n)$ time and $O(n)$ storage including tokens, output, and recursion under bou
 
 ## References & Useful Links
 
+- [LeetCode — LC 297: Serialize And Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 297](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0297-serialize-and-deserialize-binary-tree.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

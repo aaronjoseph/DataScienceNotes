@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 124
+problem_url: \"https://leetcode.com/problems/binary-tree-maximum-path-sum/\"
 difficulty: "Hard"
 pattern: "Trees"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Find the greatest sum of any nonempty simple path in a binary tree. A path may turn at one node.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc124|LeetCode — LC 124]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Initialize the global answer from a real node so all-negative trees work. Do not
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc124|Coding Practice Index — Binary Tree Maximum Path Sum]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -78,7 +78,8 @@ $O(n)$ time and $O(h)$ recursion space. Bounds describe the implementation above
 
 ## References & Useful Links
 
+- [LeetCode — LC 124: Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 124](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0124-binary-tree-maximum-path-sum.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

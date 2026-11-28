@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 4
+problem_url: \"https://leetcode.com/problems/median-of-two-sorted-arrays/\"
 difficulty: "Hard"
 pattern: "Binary Search"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Find the median of two sorted arrays without merging them. Binary search a partition in the shorter array.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc4|LeetCode — LC 4]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Both arrays must be sorted and cannot both be empty. The even-length median aver
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc4|Coding Practice Index — Median of Two Sorted Arrays]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 - [[LeetCode/Binary Search/Binary Search|Binary Search]] — Search templates and boundary invariants.
 
@@ -88,7 +88,8 @@ $O(\log(\min(m,n)+1))$ time and $O(1)$ extra space. Bounds describe the implemen
 
 ## References & Useful Links
 
+- [LeetCode — LC 4: Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 4](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0004-median-of-two-sorted-arrays.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

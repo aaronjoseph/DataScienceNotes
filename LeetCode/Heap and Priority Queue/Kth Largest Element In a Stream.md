@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 703
+problem_url: \"https://leetcode.com/problems/kth-largest-element-in-a-stream/\"
 difficulty: "Easy"
 pattern: "Heap / Priority Queue"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Maintain the kth largest value as numbers arrive. Retain only the k largest values seen so far.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc703|LeetCode — LC 703]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Duplicates count as separate ranked occurrences. The constructor mutates the sup
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc703|Coding Practice Index — Kth Largest Element In a Stream]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -77,7 +77,8 @@ Initialization takes $O(n+(n-k)_+\log(n+1))$ time for this heapify-and-trim impl
 
 ## References & Useful Links
 
+- [LeetCode — LC 703: Kth Largest Element In a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 703](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0703-kth-largest-element-in-a-stream.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

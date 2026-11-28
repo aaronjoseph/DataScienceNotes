@@ -3,6 +3,7 @@ tags:
   - leetcode
   - binary-search
 problem_number: 33
+problem_url: \"https://leetcode.com/problems/search-in-rotated-sorted-array/\"
 difficulty: "Medium"
 pattern: "Binary Search"
 languages:
@@ -55,7 +56,7 @@ class Solution:
 
 Return the index of `target` in a rotated sorted array `nums` of **distinct** integers, or `-1` if it is not present (also listed as *Find Target in Rotated Sorted Array* in NeetCode 150).[^neetcode] Even though the array is no longer globally sorted, splitting it at any midpoint `mid` guarantees that **at least one half is strictly sorted**, which is enough to discard half the search space each step.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc33|LeetCode — LC 33]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## Key Concepts
 
@@ -143,13 +144,13 @@ This two-pass version is slightly more code, but it separates the rotation logic
 - [[LeetCode/Binary Search/Binary Search|Binary Search]] — Core binary search templates, monotonicity, and boundary invariants.
 - [[LeetCode/Binary Search/Find Minimum In Rotated Sorted Array|Find Minimum In Rotated Sorted Array]] — Companion problem (LC 153) for locating the rotation pivot.
 - [[Big O]] — Logarithmic time complexity analysis.
-- [[Job Interviews/Coding Practice Index#^lc33|Coding Practice Index — Search In Rotated Sorted Array]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## References & Useful Links
 
+- [LeetCode — LC 33: Search In Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 33](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0033-search-in-rotated-sorted-array.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative examples are written for this vault. Code is adapted where needed for the stated approach.
 [^neetcode]: [NeetCode 150 — Find Target in Rotated Sorted Array](https://neetcode.io/problems/find-target-in-rotated-sorted-array/question?list=neetcode150) — Problem statement and NeetCode 150 practice entry corresponding to LeetCode 33.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

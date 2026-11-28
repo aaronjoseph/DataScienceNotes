@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 207
+problem_url: \"https://leetcode.com/problems/course-schedule/\"
 difficulty: "Medium"
 pattern: "Graphs"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Determine whether all courses can be completed when prerequisites form a directed graph.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc207|LeetCode — LC 207]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ An already completed course differs from a currently active course. Check every 
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc207|Coding Practice Index — Course Schedule]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -87,7 +87,8 @@ $O(V+E)$ time and $O(V+E)$ storage for the graph and traversal. Bounds describe 
 
 ## References & Useful Links
 
+- [LeetCode — LC 207: Course Schedule](https://leetcode.com/problems/course-schedule/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 207](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0207-course-schedule.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

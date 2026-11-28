@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 191
+problem_url: \"https://leetcode.com/problems/number-of-1-bits/\"
 difficulty: "Easy"
 pattern: "Bit Manipulation"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Count set bits in a nonnegative integer by clearing its lowest set bit repeatedly.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc191|LeetCode — LC 191]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Assume a nonnegative input or explicitly mask a signed value to the intended wid
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc191|Coding Practice Index — Number of 1 Bits]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -70,7 +70,8 @@ $O(b)$ time for `b` set bits and $O(1)$ extra space under fixed-width arithmetic
 
 ## References & Useful Links
 
+- [LeetCode — LC 191: Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 191](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0191-number-of-1-bits.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

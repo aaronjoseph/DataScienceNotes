@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 10
+problem_url: \"https://leetcode.com/problems/regular-expression-matching/\"
 difficulty: "Hard"
 pattern: "2-D Dynamic Programming"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Match an entire string against a pattern containing dot and star, where star repeats its preceding character zero or more times.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc10|LeetCode — LC 10]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Star is not a standalone wildcard and does not mean arbitrary text. Matching is 
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc10|Coding Practice Index — Regular Expression Matching]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -77,7 +77,8 @@ $O((m+1)(n+1))$ time and space for string and pattern lengths. Bounds describe t
 
 ## References & Useful Links
 
+- [LeetCode — LC 10: Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 10](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0010-regular-expression-matching.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

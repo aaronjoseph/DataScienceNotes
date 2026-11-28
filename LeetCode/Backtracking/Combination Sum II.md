@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 40
+problem_url: \"https://leetcode.com/problems/combination-sum-ii/\"
 difficulty: "Medium"
 pattern: "Backtracking"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Find unique combinations summing to a target when each candidate occurrence can be used at most once.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc40|LeetCode — LC 40]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Skip duplicates only at the same recursion depth. Moving to the next index disti
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc40|Coding Practice Index — Combination Sum II]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -85,7 +85,8 @@ $O(n2^n)$ conservative worst-case time including output copies; $O(n)$ auxiliary
 
 ## References & Useful Links
 
+- [LeetCode — LC 40: Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 40](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0040-combination-sum-ii.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]

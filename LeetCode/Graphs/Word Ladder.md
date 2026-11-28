@@ -2,6 +2,7 @@
 tags:
   - leetcode
 problem_number: 127
+problem_url: \"https://leetcode.com/problems/word-ladder/\"
 difficulty: "Hard"
 pattern: "Graphs"
 languages:
@@ -16,7 +17,7 @@ languages:
 
 Find the length of the shortest sequence from a starting word to an ending word, changing one letter at a time through dictionary words.[^implementation]
 
-Problem link: [[Job Interviews/Coding Practice Index#^lc127|LeetCode — LC 127]] · Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
+Completion: [[Action-Plan Kanban#Coding Backlog|Coding Backlog]].
 
 ## How to Solve
 
@@ -42,7 +43,6 @@ Return zero if the target is absent or unreachable. Clear processed buckets to a
 
 ## Related Notes
 
-- [[Job Interviews/Coding Practice Index#^lc127|Coding Practice Index — Word Ladder]] — Central problem URL and solution navigation.
 - [[Action-Plan Kanban#Coding Backlog|Coding Backlog]] — Mark practice completion on the board.
 
 ## Template
@@ -86,7 +86,8 @@ $O(NL^2)$ expected time and $O(NL^2)$ stored pattern-character space in Python f
 
 ## References & Useful Links
 
+- [LeetCode — LC 127: Word Ladder](https://leetcode.com/problems/word-ladder/) — Official problem statement.
 [^implementation]: [NeetCode contributors — Python reference for LC 127](https://github.com/neetcode-gh/leetcode/blob/d5ebb3ea8bd4b52d605bc7aa179e22af684d31bb/python/0127-word-ladder.py) — Source implementation reviewed on 18 October 2026; the walkthrough and illustrative example are written for this vault. Code is adapted where needed for the stated approach.
 
 > [!info]- Reference implementation licence
-> ![[Job Interviews/Coding Practice Index#Implementation Licence]]
+> ![[LeetCode/LICENSE#Implementation Licence]]
