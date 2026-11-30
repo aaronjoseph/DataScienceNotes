@@ -18,7 +18,7 @@ Central directory and Map of Content for this knowledge vault. The vault root ho
 
 ### High-Level System Design (`System_Design - HLD/`)
 
-Standalone, company-agnostic end-to-end architecture designs:
+Standalone, company-agnostic end-to-end architecture designs (plus [[System_Design - HLD/Action-Plan HLD|Action-Plan HLD]]):
 
 - **Messaging, Orders & Real-Time:** [[System_Design - HLD/Notification Service|Notification Service]], [[System_Design - HLD/Kafka Consumer Lag Debugging|Kafka Consumer Lag Debugging]], [[System_Design - HLD/Order Management System|Order Management System]], [[System_Design - HLD/Order State Orchestration and Live Tracking|Order State Orchestration and Live Tracking]], [[System_Design - HLD/Collaborative Document Editor|Collaborative Document Editor]]
 - **Scale, Scheduling & Feeds:** [[System_Design - HLD/Rate Limiter|Rate Limiter]], [[System_Design - HLD/Distributed Job Scheduler|Distributed Job Scheduler]], [[System_Design - HLD/Metrics Logging and Monitoring System|Metrics Logging and Monitoring System]], [[System_Design - HLD/Quick-Commerce Surge Architecture|Quick-Commerce Surge Architecture]], [[System_Design - HLD/Social Media Feed|Social Media Feed]]
