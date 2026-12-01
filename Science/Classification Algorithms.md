@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 # [[Logistic Regression]]
 - Useful for understanding the influence of multiple variables on a single outcome
 - This is quite useful, when the final outcome variable has only 2 classes

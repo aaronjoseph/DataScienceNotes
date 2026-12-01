@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - bit-manipulation
 problem_number: 7
 problem_url: \"https://leetcode.com/problems/reverse-integer/\"
 difficulty: "Medium"

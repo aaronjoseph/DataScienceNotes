@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 Benford's Law is also called Newcomb-Benford law, the law of anomalous numbers, of the first digit law. Is a mathematical law about the leading digit number in a real world dataset.
 
 > Benford's law states that the leading digit is likely to be small in many naturally occurring collections of numbers

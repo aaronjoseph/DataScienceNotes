@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - bit-manipulation
 problem_number: 190
 problem_url: \"https://leetcode.com/problems/reverse-bits/\"
 difficulty: "Easy"

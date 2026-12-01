@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - greedy
 problem_number: 1899
 problem_url: \"https://leetcode.com/problems/merge-triplets-to-form-target-triplet/\"
 difficulty: "Medium"

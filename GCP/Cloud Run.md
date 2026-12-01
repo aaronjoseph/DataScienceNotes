@@ -2,8 +2,9 @@
 note_type: concept
 search_stage: serving
 tags:
+  - backend
+  - devops
   - gcp
-  - search-eng
 ---
 
 Cloud Run runs applications on managed infrastructure without requiring the application team to operate a Kubernetes cluster. For the common starting choices, a **service** handles incoming requests and a **job** runs tasks to completion. The platform also offers other workload modes; choose a mode from its execution contract rather than assuming every container is a web server.[^overview]

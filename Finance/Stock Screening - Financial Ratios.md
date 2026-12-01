@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Stock screening filters the market down to the stocks that meet predefined criteria, leaving a smaller pool to research in depth. It is the first step of the [[Stock Selection Methodology]].

@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 The three financial statements are linked: changes on the [[Balance Sheet]] are reflected in the revenues and expenses of the [[P&L Statement]], and the [[Cash Flow Statement]] explains the change in cash. No single statement tells the whole story.[^sec-guide]

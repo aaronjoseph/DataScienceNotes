@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 Metcalfe's Law was devised during the time when he was trying to sell network cards to other users. Now the law dictates the following
 
 > While the cost of the network was directly proportional to the number of cards, the value of the network was proportional to the square of the number of users. Or in other words, `the value was due to the connectivity between users, enabling them to work together and achieve more than they could alone.`

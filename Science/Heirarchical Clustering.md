@@ -1,8 +1,9 @@
 ---
 aliases: ["Hierarchical Clustering"]
 tags:
-  - "clustering"
-  - "ds-foundations"
+  - ds-foundations
+  - search-eng
+  - clustering
 ---
 
 ## Overview

@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 The price-to-earnings (P/E) ratio compares a company's share price with its [[Earnings Per Share]]: how much investors pay for each unit of annual profit.[^sec-guide] It is one of the [[Valuation Ratios]].

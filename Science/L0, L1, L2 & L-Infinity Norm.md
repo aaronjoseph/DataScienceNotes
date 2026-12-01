@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 `Norm` - Refers to total length of all vectors in a space
 
 ### L0 Norm

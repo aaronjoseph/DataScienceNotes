@@ -1,6 +1,7 @@
 ---
 tags:
-  - "ds-foundations"
+  - ds-foundations
+  - search-eng
 ---
 
 The rectified linear unit (ReLU) passes positive inputs through unchanged and sets negative inputs to zero. It is the default hidden-layer activation in many deep networks because it is cheap and does not saturate for positive inputs. Its variants, Leaky ReLU, PReLU and GELU, address its main weakness: units that output zero for every input stop learning.

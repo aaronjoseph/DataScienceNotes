@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Cost of goods sold (COGS), also called **cost of sales**, is the direct cost of producing the goods or services sold in the period: the purchase cost of goods resold, or the materials and labour used to make them.[^sec-guide] Service businesses often call it **cost of revenue**. It sits just below revenue on the [[P&L Statement]].

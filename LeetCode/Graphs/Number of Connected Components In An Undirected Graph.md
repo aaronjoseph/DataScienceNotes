@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - graphs
 problem_number: 323
 problem_url: \"https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/\"
 difficulty: "Medium"

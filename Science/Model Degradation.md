@@ -1,6 +1,8 @@
 ---
 tags:
-  - "search-eng"
+  - ds-foundations
+  - search-eng
+  - mlops
 ---
 Model Degradation comes in two form
 - Slow Problems : Includes [[Data Drift]]

@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - stack
 problem_number: 155
 problem_url: \"https://leetcode.com/problems/min-stack/\"
 difficulty: "Medium"

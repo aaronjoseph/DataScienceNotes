@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 The author's process for choosing individual stocks, from a broad screen to a valuation.

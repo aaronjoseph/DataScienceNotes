@@ -1,3 +1,8 @@
+---
+tags:
+  - programming
+---
+
 Cut help you to read through text files.
 
 ```shell

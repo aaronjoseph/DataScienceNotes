@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - 2d-dp
 problem_number: 72
 problem_url: \"https://leetcode.com/problems/edit-distance/\"
 difficulty: "Medium"

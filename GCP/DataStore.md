@@ -2,8 +2,8 @@
 note_type: concept
 search_stage: serving
 tags:
+  - databases
   - gcp
-  - search-eng
 aliases:
   - "Firestore in Datastore mode"
 ---

@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - heap-priority-queue
 problem_number: 215
 problem_url: \"https://leetcode.com/problems/kth-largest-element-in-an-array/\"
 difficulty: "Medium"

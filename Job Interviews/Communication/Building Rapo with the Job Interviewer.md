@@ -1,3 +1,8 @@
+---
+tags:
+  - interview-prep
+---
+
 # Tips
 
 - Get on the right foot - get the intro done right, gives great dividend

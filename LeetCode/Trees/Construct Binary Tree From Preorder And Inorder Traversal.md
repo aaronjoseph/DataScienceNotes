@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - trees
 problem_number: 105
 problem_url: \"https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/\"
 difficulty: "Medium"

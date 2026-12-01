@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 A **t-test** is a statistical method used to determine if there is a significant difference between the means of two groups. It's particularly useful when dealing with small sample sizes and is foundational in hypothesis testing. Sometimes t-tests are called "Student's" t-tests, a reference to their unique history. The name originates from William Sealy Gosset, a brewer at the Guinness Brewery, who published the method under the pseudonym "Student" to maintain confidentiality.  
 ## Types of t-Tests
 

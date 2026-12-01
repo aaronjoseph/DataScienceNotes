@@ -1,3 +1,8 @@
+---
+tags:
+  - devops
+---
+
 SSH Tunneling - allows you to access to certain part of the network
 
 `Tunneling`, here some ports on a network are not accessible while other ports are accessible, so in tunneling you enter through the open port and then listen to the blocked ports

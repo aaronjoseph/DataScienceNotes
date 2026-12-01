@@ -1,6 +1,7 @@
 ---
 tags:
-  - "search-eng"
+  - programming
+  - search-eng
 ---
 [The Power of Mechanical Sympathy in Software Engineering](https://venkat.eu/the-power-of-mechanical-sympathy-in-software-engineering#heading-outro)
 

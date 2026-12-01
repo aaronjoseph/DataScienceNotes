@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Discounted cash flow (DCF) analysis values a business as the present value of the cash it is expected to generate. It is used to estimate [[Intrinsic Value & Margin of Safety|intrinsic value]] and to judge whether a stock looks overpriced or underpriced.

@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 [[HardWare_Lottery.pdf]]
 
 Early Mark 1 compuer was a powerful compter, that couldnot be modified to make computation as todays modern computers can do. `Early Computers were early use` due to two reasons

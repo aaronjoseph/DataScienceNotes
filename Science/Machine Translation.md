@@ -1,3 +1,8 @@
+---
+tags:
+  - search-eng
+---
+
 Machine translation (MT) is the process of translating text or speech from one language to another using a computer. It is the task that motivated both attention and the [[Transformers|Transformer]], so it is a good lens for understanding [[Sequence Models|sequence-to-sequence models]].
 
 ## Approaches Over Time

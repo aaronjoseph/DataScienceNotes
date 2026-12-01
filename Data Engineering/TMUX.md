@@ -1,3 +1,9 @@
+---
+tags:
+  - programming
+  - devops
+---
+
 All commands start with `Ctrl + B`
 -   “ — Splits your current tab horizontally.
 -   % — Splits your current tab vertically.

@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - stack
 problem_number: 150
 problem_url: \"https://leetcode.com/problems/evaluate-reverse-polish-notation/\"
 difficulty: "Medium"

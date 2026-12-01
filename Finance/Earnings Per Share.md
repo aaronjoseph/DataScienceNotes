@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Earnings per share (EPS) measures profit per ordinary share: how much each share would receive if the company paid out all of its net income for the period.[^sec-guide] It is reported on the [[P&L Statement]].

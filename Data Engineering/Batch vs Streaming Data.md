@@ -1,3 +1,9 @@
+---
+tags:
+  - data-engineering
+  - distributed-systems
+---
+
 Batch | Streaming
 --|--
 Finite Data Set | Infinite Data Set

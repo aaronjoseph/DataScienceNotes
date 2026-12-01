@@ -1,6 +1,8 @@
 ---
 tags:
   - system-design
+  - data-engineering
+  - databases
 ---
 
 ## Overview

@@ -1,3 +1,8 @@
+---
+tags:
+  - programming
+  - vim
+---
 
 | Command | Significance |
 | --- | --- |

@@ -1,6 +1,7 @@
 ---
 tags:
-  - "ds-foundations"
+  - ds-foundations
+  - search-eng
 ---
 
 A decision tree predicts by asking a sequence of yes/no questions about the features, such as "is $x_j \le t$?", and returning the value stored in the leaf it reaches. It is a non-parametric model that approximates the target with a piecewise-constant function learned greedily from the data.[^sk-tree] It is also the building block of [[Random Forest]], [[Extra Trees]], and boosting methods such as [[Gradient Boosting Machines (GBM)|gradient boosting]] and [[XGBoost]].

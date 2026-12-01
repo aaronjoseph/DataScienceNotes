@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - arrays-hashing
 problem_number: 1
 problem_url: \"https://leetcode.com/problems/two-sum/\"
 difficulty: "Easy"

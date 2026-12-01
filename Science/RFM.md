@@ -1,7 +1,7 @@
 ---
 tags:
-  - "clustering"
-  - "ds-foundations"
+  - ds-foundations
+  - clustering
 ---
 
 RFM - Recency, Frequency and Monetary Value

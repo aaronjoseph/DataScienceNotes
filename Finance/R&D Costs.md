@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Research and development (R&D) costs are what a company spends to develop, design and improve its products, services, technologies or processes, including any intellectual property created. They are an [[Operating Expense]] on the [[P&L Statement]].[^sec-guide]

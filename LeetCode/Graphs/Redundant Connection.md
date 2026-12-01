@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - graphs
 problem_number: 684
 problem_url: \"https://leetcode.com/problems/redundant-connection/\"
 difficulty: "Medium"

@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - arrays-hashing
 problem_number: 271
 problem_url: \"https://leetcode.com/problems/encode-and-decode-strings/\"
 difficulty: "Medium"

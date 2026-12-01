@@ -2,8 +2,8 @@
 note_type: concept
 search_stage: indexing
 tags:
+  - data-engineering
   - gcp
-  - search-eng
 aliases:
   - "Cloud Data Fusion"
 ---

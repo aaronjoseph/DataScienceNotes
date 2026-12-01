@@ -1,3 +1,8 @@
+---
+tags:
+  - devops
+---
+
 SSH is Secure Shell
 
 For SSH to work the remote system needs to have ssh running.

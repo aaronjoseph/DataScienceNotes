@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - two-pointers
 problem_number: 125
 problem_url: \"https://leetcode.com/problems/valid-palindrome/\"
 difficulty: "Easy"

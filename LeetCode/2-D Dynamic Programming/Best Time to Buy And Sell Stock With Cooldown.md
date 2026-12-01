@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - 2d-dp
 problem_number: 309
 problem_url: \"https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/\"
 difficulty: "Medium"

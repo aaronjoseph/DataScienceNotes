@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - stack
 problem_number: 84
 problem_url: \"https://leetcode.com/problems/largest-rectangle-in-histogram/\"
 difficulty: "Hard"

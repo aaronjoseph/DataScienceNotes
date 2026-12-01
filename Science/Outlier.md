@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 Machine Learning algorithms sensitive to outliers
 - Linear and Logistic Regression
 - SVM's

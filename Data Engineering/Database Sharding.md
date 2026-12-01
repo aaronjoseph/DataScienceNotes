@@ -1,6 +1,10 @@
 ---
 tags:
-  - "search-eng"
+  - system-design
+  - data-engineering
+  - distributed-systems
+  - databases
+  - search-eng
 ---
 
 ## Core Idea

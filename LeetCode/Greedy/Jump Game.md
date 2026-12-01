@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - greedy
 problem_number: 55
 problem_url: \"https://leetcode.com/problems/jump-game/\"
 difficulty: "Medium"

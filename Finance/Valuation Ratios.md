@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Valuation ratios compare a company's share price with its sales, profits or book value to judge whether the stock is cheap or expensive. In short, they compare the cost of the security with what owning it gives you.

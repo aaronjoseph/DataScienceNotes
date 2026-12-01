@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - graphs
 problem_number: 261
 problem_url: \"https://leetcode.com/problems/graph-valid-tree/\"
 difficulty: "Medium"

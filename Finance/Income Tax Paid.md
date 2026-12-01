@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Income tax is the tax charged on a company's taxable profit. Two figures are easy to confuse:

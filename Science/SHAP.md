@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 SHAP - SHapley Additive exPlanations
 
 - For understanding basic relationships between the prediction and the features, one way to understand is to use linear models

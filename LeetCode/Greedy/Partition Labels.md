@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - greedy
 problem_number: 763
 problem_url: \"https://leetcode.com/problems/partition-labels/\"
 difficulty: "Medium"

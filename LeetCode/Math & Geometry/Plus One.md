@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - math-geometry
 problem_number: 66
 problem_url: \"https://leetcode.com/problems/plus-one/\"
 difficulty: "Easy"

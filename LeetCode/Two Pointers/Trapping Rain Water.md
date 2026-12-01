@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - two-pointers
 problem_number: 42
 problem_url: \"https://leetcode.com/problems/trapping-rain-water/\"
 difficulty: "Hard"

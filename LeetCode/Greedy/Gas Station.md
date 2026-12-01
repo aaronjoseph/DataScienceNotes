@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - greedy
 problem_number: 134
 problem_url: \"https://leetcode.com/problems/gas-station/\"
 difficulty: "Medium"

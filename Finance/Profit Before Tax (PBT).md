@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Profit before tax (PBT), also called earnings before tax (EBT), pre-tax profit or income before tax, is profit after all operating expenses **and interest**, but before income tax.[^sec-guide]

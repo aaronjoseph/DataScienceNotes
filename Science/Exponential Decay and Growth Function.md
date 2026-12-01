@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 # Exponenetial Growth Function
 
 The formulae for exponential growth function is as below

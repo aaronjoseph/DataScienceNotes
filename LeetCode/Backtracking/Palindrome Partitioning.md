@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - backtracking
 problem_number: 131
 problem_url: \"https://leetcode.com/problems/palindrome-partitioning/\"
 difficulty: "Medium"

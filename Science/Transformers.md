@@ -2,8 +2,9 @@
 note_type: concept
 search_stage: foundations
 tags:
-  - "search-eng"
-  - "ds-foundations"
+  - ds-foundations
+  - search-eng
+  - ai-engineering
 ---
 
 ## Overview

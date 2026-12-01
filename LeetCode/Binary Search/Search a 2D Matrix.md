@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - binary-search
 problem_number: 74
 problem_url: \"https://leetcode.com/problems/search-a-2d-matrix/\"
 difficulty: "Medium"

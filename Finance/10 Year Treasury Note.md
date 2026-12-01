@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 The 10-year Treasury note is a debt obligation of the United States government that matures 10 years after issue. It pays a fixed rate of interest every six months and repays the face value at maturity. Treasury sells notes with terms of 2, 3, 5, 7 or 10 years; the rate is fixed at auction and does not change over the life of the note.[^td-notes]

@@ -1,3 +1,8 @@
+---
+tags:
+  - search-eng
+---
+
 Information Retreival (IR) is finding material of an unstructured nature that satisfies an information need from within large collections.
 
 ## Metrics

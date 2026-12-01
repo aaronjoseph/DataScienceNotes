@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Return on assets (ROA) measures how much profit a company earns on the assets it uses. It reflects management's ability to avoid tying up capital in unproductive assets: the higher the ROA, the better. It is one of the [[Profitability Ratios]].

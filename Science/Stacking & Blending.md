@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 ### Stacking/ Stacked Generalization
 
 Stacking is an ensemble technique, that uses predictions from multiple models to build a new model. 

@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 This is the process of clipping the gradients during backpropogation, so they never exceed a threshold
 
 ```py

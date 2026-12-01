@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - intervals
 problem_number: 1851
 problem_url: \"https://leetcode.com/problems/minimum-interval-to-include-each-query/\"
 difficulty: "Hard"

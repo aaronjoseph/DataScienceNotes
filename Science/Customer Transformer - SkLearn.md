@@ -1,3 +1,8 @@
+---
+tags:
+  - search-eng
+---
+
 Although Scikit-Learn provides many useful transformers, you will need to write
 your own for tasks such as custom cleanup operations or combining specific
 attributes. You will want your transformer to work seamlessly with Scikit-Learn functionalities (such as pipelines), and since Scikit-Learn relies on duck typing (not inheritance), all you need to do is create a class and implement three methods: fit()

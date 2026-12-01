@@ -1,6 +1,10 @@
 ---
 tags:
-  - "system-design"
+  - system-design
+  - hld
+  - data-engineering
+  - distributed-systems
+  - databases
 ---
 
 ## Interview Question

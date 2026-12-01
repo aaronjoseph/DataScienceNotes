@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - 1d-dp
 problem_number: 746
 problem_url: \"https://leetcode.com/problems/min-cost-climbing-stairs/\"
 difficulty: "Easy"

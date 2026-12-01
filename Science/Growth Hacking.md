@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 Business can be considered as a function of 
 - Business
 - Marketing

@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - graphs
 problem_number: 994
 problem_url: \"https://leetcode.com/problems/rotting-oranges/\"
 difficulty: "Medium"

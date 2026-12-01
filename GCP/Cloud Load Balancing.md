@@ -2,9 +2,9 @@
 note_type: concept
 search_stage: serving
 tags:
-  - gcp
-  - search-eng
   - system-design
+  - devops
+  - gcp
 ---
 
 ## Overview

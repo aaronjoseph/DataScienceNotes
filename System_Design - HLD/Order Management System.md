@@ -1,6 +1,10 @@
 ---
 tags:
   - system-design
+  - hld
+  - backend
+  - distributed-systems
+  - databases
 ---
 
 ## Interview Question

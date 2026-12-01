@@ -3,7 +3,9 @@ note_type: concept
 search_stage: serving
 tags:
   - system-design
-  - search-eng
+  - hld
+  - backend
+  - distributed-systems
 ---
 
 ## Core idea

@@ -1,3 +1,9 @@
+---
+tags:
+  - data-engineering
+  - distributed-systems
+---
+
 Apache Spark is a distributed data processing engine designed to handle large-scale data analytics efficiently. Its architecture comprises several key components that work together to execute tasks across a cluster of machines.
 
 **1. Spark Application:**

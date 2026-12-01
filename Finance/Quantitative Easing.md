@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Quantitative easing (QE) is a central-bank policy of buying large amounts of longer-term bonds, mainly government bonds, to push down long-term interest rates and support spending. Central banks use it when the short-term policy rate is already very low and cannot usefully be cut further.[^boe-qe]

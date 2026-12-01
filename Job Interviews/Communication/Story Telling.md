@@ -1,3 +1,8 @@
+---
+tags:
+  - interview-prep
+---
+
 # Storytelling
 ## Important factors
 1. Take the listener on the same emotional journey as yourself

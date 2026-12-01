@@ -1,3 +1,8 @@
+---
+tags:
+  - interview-prep
+---
+
 ### Have you apologised to someone?
 - They want to know if you are pro-active or reactive ?
 - Did you email or approach the person ? `Interpersonal Skills`

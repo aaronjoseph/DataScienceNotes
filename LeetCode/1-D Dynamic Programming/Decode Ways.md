@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - 1d-dp
 problem_number: 91
 problem_url: \"https://leetcode.com/problems/decode-ways/\"
 difficulty: "Medium"

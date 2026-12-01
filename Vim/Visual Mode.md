@@ -1,3 +1,9 @@
+---
+tags:
+  - programming
+  - vim
+---
+
 ## Visual Mode
 
 There are set of functionalities that work in visual mode. Namely in terms of 

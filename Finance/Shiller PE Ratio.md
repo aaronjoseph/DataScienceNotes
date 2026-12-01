@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 The Shiller P/E, or CAPE (cyclically adjusted price-to-earnings) ratio, divides the price by the average of the past ten years of [[Earnings Per Share|earnings]], with both adjusted for inflation. Averaging over a decade smooths out the business cycle, which can make a single year's [[Price to Earnings Ratio|P/E]] misleading. Robert Shiller developed it with John Campbell and publishes US data back to 1871.[^shiller]

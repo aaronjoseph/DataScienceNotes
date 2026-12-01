@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 In value investing, a key step is telling real bargains from stocks that only look cheap.

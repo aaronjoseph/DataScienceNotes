@@ -2,7 +2,9 @@
 note_type: concept
 search_stage: foundations
 tags:
-  - "search-eng"
+  - ds-foundations
+  - search-eng
+  - ai-engineering
 ---
 
 An encoder-only model is a stack of [[Transformers|Transformer]] encoder layers with no decoder. Every token can attend to every other non-padding token, left and right, so the output is one context-aware vector per input token. Models such as [[BERT]] and [[RoBERTa]] learn these representations through masked-token training, then are adapted for classification, tagging, relevance scoring, or embeddings.[^hf-arch]

@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - 2d-dp
 problem_number: 10
 problem_url: \"https://leetcode.com/problems/regular-expression-matching/\"
 difficulty: "Hard"

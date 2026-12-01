@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Current liabilities are obligations a company expects to pay within one year of the balance-sheet date.[^sec-guide] Obligations due later are [[Non-Current Liabilities]].

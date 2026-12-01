@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 [Link to Understanding LSTM](https://colah.github.io/posts/2015-08-Understanding-LSTMs/)
 
 LSTM - Long Short Term Memory

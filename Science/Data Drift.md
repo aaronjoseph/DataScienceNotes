@@ -1,6 +1,8 @@
 ---
 tags:
-  - "search-eng"
+  - ds-foundations
+  - search-eng
+  - mlops
 ---
 
 ## Definition

@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 ## Cross-Correlation Overview
 
 In convolutional neural networks (CNNs), the forward pass involves a process known as cross-correlation. We typically have an input image or feature map denoted by $x$ and a kernel denoted by $k$. The cross-correlation operation is used to apply the kernel over the input image to produce an output feature map $y$.

@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Leverage ratios, also called solvency or gearing ratios, measure how much a company relies on debt and whether it can meet its long-term obligations. A company must pay its bills and service its debt to keep operating, so these ratios speak to its long-term sustainability.

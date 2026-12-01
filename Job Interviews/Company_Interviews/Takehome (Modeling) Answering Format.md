@@ -1,3 +1,9 @@
+---
+tags:
+  - ds-foundations
+  - interview-prep
+---
+
 Answering a Modeling question format should be considerate of the following points
 
 - Data Issues - If any point it out

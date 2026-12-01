@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 The profit and loss (P&L) statement, also called the income statement, statement of operations or statement of earnings, shows how much revenue a company earned over a period and the costs and expenses of earning it. Unlike the [[Balance Sheet]], which is a snapshot, it covers a period of time. The bottom line is net profit or loss.[^sec-guide]

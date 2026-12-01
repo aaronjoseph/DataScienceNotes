@@ -2,8 +2,8 @@
 note_type: concept
 search_stage: serving
 tags:
+  - devops
   - gcp
-  - search-eng
 ---
 
 A compute paradigm describes the responsibility boundary between the application team and the platform. **Infrastructure as a service (IaaS)** exposes infrastructure such as VMs; **platform as a service (PaaS)** provides a more constrained application environment. “Serverless” describes an operating model with managed infrastructure, not the absence of servers or operational work.

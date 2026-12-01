@@ -1,3 +1,8 @@
+---
+tags:
+  - interview-prep
+---
+
 - Never provide a specific number
 - Can't give a nail on the head
 - Ranges are not good either

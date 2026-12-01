@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - binary-search
 problem_number: 4
 problem_url: \"https://leetcode.com/problems/median-of-two-sorted-arrays/\"
 difficulty: "Hard"

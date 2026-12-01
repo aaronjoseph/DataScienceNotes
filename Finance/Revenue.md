@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Revenue (sales) is the top line of the [[P&L Statement]]: the money a company earns from selling its goods and services during the period. Gross revenue less returns, allowances and discounts gives **net revenue**.[^sec-guide] Revenue is recognised when earned, which is not always when the cash arrives; see [[Account Receivables & Account Payable]].

@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - 2d-dp
 problem_number: 518
 problem_url: \"https://leetcode.com/problems/coin-change-ii/\"
 difficulty: "Medium"

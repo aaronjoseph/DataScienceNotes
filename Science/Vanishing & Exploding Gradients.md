@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 ### Basic Idea
 
 Backpropogation algorithm works by going from the output layer to the input layer, propogating the error gradients along the way. Once the algorithm has computed the gradients of the cost function with regard to each parameter in the network, it uses these gradients to update each parameter witha [[Gradient Descent|gradient descent]] step.

@@ -4,81 +4,38 @@
     "type": "split",
     "children": [
       {
-        "id": "cebe3cda68b0be41",
+        "id": "b8d33840e2bb7827",
         "type": "tabs",
         "children": [
           {
-            "id": "2a3bff35826ba472",
+            "id": "fa313b72b518f7cb",
             "type": "leaf",
             "state": {
               "type": "split-diff-view",
               "state": {
-                "aFile": "copilot/copilot-conversations/agent__can_you_link_this_document_back_to_any_of_the@20261017_182946.md",
-                "bFile": "copilot/copilot-conversations/agent__can_you_link_this_document_back_to_any_of_the@20261017_182946.md",
+                "aFile": "Science/AdaBoost.md",
+                "bFile": "Science/AdaBoost.md",
                 "aRef": ""
               },
               "icon": "diff",
-              "title": "Diff: agent__can_you_link_this_document_back_to_any_of_the@20261017_182946  (Working Tree)"
+              "title": "Diff: AdaBoost  (Working Tree)"
             }
           },
           {
-            "id": "b125020393d32d9e",
+            "id": "72e30d32dffc1aaf",
             "type": "leaf",
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://leetcode.com/problems/koko-eating-bananas/description/",
-                "title": "Koko Eating Bananas - LeetCode",
+                "url": "https://theory.stanford.edu/~tim/s16/l/l1.pdf",
+                "title": "l1.pdf",
                 "mode": "webview"
               },
               "icon": "globe-2",
-              "title": "Koko Eating Bananas - LeetCode"
-            }
-          },
-          {
-            "id": "67956beee8d958b9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Reading List.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Reading List"
-            }
-          },
-          {
-            "id": "41cf8eb68699a072",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Reading List.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Reading List"
-            }
-          },
-          {
-            "id": "1ce894104e6454e2",
-            "type": "leaf",
-            "state": {
-              "type": "split-diff-view",
-              "state": {
-                "aFile": "AGENTS.md",
-                "bFile": "AGENTS.md",
-                "aRef": ""
-              },
-              "icon": "diff",
-              "title": "Diff: AGENTS  (Working Tree)"
+              "title": "l1.pdf"
             }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "vertical"
@@ -113,7 +70,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "LLD",
+                "query": "con",
                 "matchingCase": false,
                 "explainSearch": true,
                 "collapseAll": true,
@@ -243,16 +200,6 @@
             }
           },
           {
-            "id": "9582471006681df1",
-            "type": "leaf",
-            "state": {
-              "type": "copilot-agent-chat-view",
-              "state": {},
-              "icon": "copilot-agent",
-              "title": "Copilot Agent"
-            }
-          },
-          {
             "id": "c0ac1ee28d144160",
             "type": "leaf",
             "state": {
@@ -280,7 +227,7 @@
                   "repelStrength": 10,
                   "linkStrength": 1,
                   "linkDistance": 250,
-                  "scale": 0.7254281762059054,
+                  "scale": 0.7787721107503608,
                   "close": false
                 }
               },
@@ -340,10 +287,24 @@
       "copilot:Open Copilot Agent Chat": false
     }
   },
-  "active": "1ce894104e6454e2",
+  "active": "fa313b72b518f7cb",
   "lastOpenFiles": [
-    "Action Plan.base",
+    "System_Design - HLD/Consistent Hashing.md",
+    "Attachements/Pasted image 1.png",
+    "Attachements/Pasted image 2.png",
+    "Data Engineering/7 Database Paradigms.md",
+    "Data Engineering/Database Sharding.md",
+    "Excalidraw/Consistent Hashing - Ring Routing.excalidraw.md",
+    "Excalidraw/Consistent Hashing - Server Changes.excalidraw.md",
+    "Excalidraw/Consistent Hashing - Virtual Nodes.excalidraw.md",
+    "Excalidraw/Project.md",
+    "Excalidraw/Relation Between Cash Flow, Income Statement & Balance Sheet.md",
     "Action-Plan Kanban.md",
+    "agent_instructions/excalidraw.md",
+    "agent_instructions",
+    "LeetCode/Arrays & Hashing/Two Sum.md",
+    "Science/Exact IDs vs Semantic Search in RAG.md",
+    "Action Plan.base",
     "LLD/Ecommerce Cart Stock and Orders.md",
     "AGENTS.md",
     "System_Design - HLD/Action-Plan HLD.md",
@@ -357,17 +318,6 @@
     "LLD/Unix Find Command.md",
     "LLD/Pizza Pricing System.md",
     "LLD/Music Streaming and Search.md",
-    "LLD/Meeting Room Scheduler.md",
-    "LLD/Social Media Feed.md",
-    "LLD/Notification Service.md",
-    "LLD/Notification Service LLD.md",
-    "Science/Exact IDs vs Semantic Search in RAG.md",
-    "Science/Action-Plan Science.md",
-    "LeetCode/Action-Plan LeetCode.md",
-    "Home.md",
-    "CLAUDE.md",
-    "System_Design - HLD/Action-Plan Question Bank.md",
-    "Job Interviews/Preparation.md",
     "Job Interviews/1740746010494.pdf",
     "Job Interviews/Data_Science_Question.pdf",
     "Job Interviews/Company_Interviews/Attachements/Pasted image 1.png",
@@ -378,15 +328,12 @@
     "LLD",
     "Science",
     "Data Engineering",
-    "Job Interviews/Product Management/Guesstimates.pdf",
     "Job Interviews/Company_Interviews/Attachements/Pasted image 2.png",
     "Attachements/Attention - Worked Example.svg",
     "Attachements/Transformers - Text to Context.svg",
     "Attachements/Attention - Rank Collapse.svg",
     "Attachements/Attention - Transformer Architecture.svg",
     "Attachements/Attention - Multi-Head.svg",
-    "Attachements/Attention - Patterns.svg",
-    "Attachements/Attention - Flow.svg",
     "Untitled.canvas"
   ]
 }

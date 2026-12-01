@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - sliding-window
 problem_number: 121
 problem_url: \"https://leetcode.com/problems/best-time-to-buy-and-sell-stock/\"
 difficulty: "Easy"

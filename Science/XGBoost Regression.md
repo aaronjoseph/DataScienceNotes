@@ -1,6 +1,7 @@
 ---
 tags:
-  - "ds-foundations"
+  - ds-foundations
+  - search-eng
 ---
 
 The tree that XGBoost uses is different from a regular decision tree: splits and leaf values come from the loss's gradients and Hessians, not from an impurity measure. This note uses the common "similarity score" teaching convention; the general derivation is in [[XGBoost#The Math, Step by Step|XGBoost]].

@@ -1,3 +1,9 @@
+---
+tags:
+  - ds-foundations
+  - interview-prep
+---
+
 Below is a list of asymptotic complexities of eight functions, each with input of length N:
 A.      O(N^3)
 B.      O(Log(N))

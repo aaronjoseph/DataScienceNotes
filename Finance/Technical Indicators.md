@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Technical indicators are heuristic or pattern-based signals calculated from the price, volume or open interest of a security or contract. Traders who follow technical analysis use them to try to anticipate future price moves. They describe past trading, not the company's fundamentals, and their predictive value is contested.

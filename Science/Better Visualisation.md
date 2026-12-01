@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 <a href ="https://towardsdatascience.com/sorry-but-sns-distplot-just-isnt-good-enough-this-is-though-ef2ddbf28078"> Medium Article </a>
 -  First step to develop a great visual is the get the wireframe ready
 - Break apart the plots using FacetGrid

@@ -2,7 +2,9 @@
 note_type: concept
 search_stage: ranking
 tags:
-  - "search-eng"
+  - ds-foundations
+  - search-eng
+  - ai-engineering
 ---
 
 ## Overview

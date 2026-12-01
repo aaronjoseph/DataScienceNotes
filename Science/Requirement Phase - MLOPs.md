@@ -1,3 +1,8 @@
+---
+tags:
+  - mlops
+---
+
 ## Qualitative requirements
 - Who
 	- Who are the users ?

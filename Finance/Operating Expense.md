@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Operating expenses are the costs of running the business day to day that cannot be tied directly to producing the goods or services sold, such as administrative salaries, research and marketing.[^sec-guide] They are deducted from [[Gross Profit]] to reach [[Operating Income]].

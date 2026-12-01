@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 ## Parametric Models in Machine Learning
 
 Parametric models in machine learning are defined by the function $f$ that maps input features $X$ to outputs $Y$ using a set of parameters $W$. The goal is to find the best parameters $W$ that minimize a loss function, which measures the difference between the predicted output $\hat{y}$ and the actual output $y$. 

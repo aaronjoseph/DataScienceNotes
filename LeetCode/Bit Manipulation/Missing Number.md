@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - bit-manipulation
 problem_number: 268
 problem_url: \"https://leetcode.com/problems/missing-number/\"
 difficulty: "Easy"

@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - bit-manipulation
 problem_number: 191
 problem_url: \"https://leetcode.com/problems/number-of-1-bits/\"
 difficulty: "Easy"

@@ -2,7 +2,7 @@
 note_type: concept
 search_stage: foundations
 tags:
-  - "search-eng"
+  - search-eng
 ---
 
 Layer normalization (LayerNorm) rescales each example's activation vector so that its features have zero mean and unit variance, then applies a learned scale and shift. The statistics come from the features of **one** example at **one** position, not from the rest of the mini-batch. Ba, Kiros, and Hinton introduced it in 2016, and it sits inside every block of the original [[Transformers|Transformer]].[^ln][^aiayn]

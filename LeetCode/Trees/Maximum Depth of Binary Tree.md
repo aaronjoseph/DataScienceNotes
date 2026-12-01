@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - trees
 problem_number: 104
 problem_url: \"https://leetcode.com/problems/maximum-depth-of-binary-tree/\"
 difficulty: "Easy"

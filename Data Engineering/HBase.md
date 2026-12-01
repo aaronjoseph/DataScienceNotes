@@ -1,3 +1,10 @@
+---
+tags:
+  - data-engineering
+  - distributed-systems
+  - databases
+---
+
 Is a database management system on top of [[Hadoop]]. 
 Integrates with your application just like a traditional database.
 

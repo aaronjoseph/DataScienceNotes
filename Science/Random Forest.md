@@ -1,6 +1,7 @@
 ---
 tags:
-  - "ds-foundations"
+  - ds-foundations
+  - search-eng
 ---
 
 Random Forest is an ensemble learning method that constructs multiple decision trees during training and outputs the mode of the classes (classification) or mean prediction (regression) of the individual trees. This approach enhances predictive accuracy and controls overfitting. Random Forest is [[Bagging|bagging]] of decision trees plus one extra source of randomness: a random subset of features at every split.[^sk-forest]

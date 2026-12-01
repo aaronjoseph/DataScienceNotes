@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - graphs
 problem_number: 695
 problem_url: \"https://leetcode.com/problems/max-area-of-island/\"
 difficulty: "Medium"

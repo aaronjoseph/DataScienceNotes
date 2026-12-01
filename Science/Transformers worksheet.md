@@ -3,7 +3,7 @@ note_type: concept
 search_stage: foundations
 tags:
   - ds-foundations
-  - search-eng
+  - ai-engineering
 ---
 
 ## Overview

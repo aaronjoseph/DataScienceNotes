@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 [[Growth Hacking]]
 
 Market response models is designed to help corporations understand how consumers individually and collectively respond to marketing activities and how competitors interact.

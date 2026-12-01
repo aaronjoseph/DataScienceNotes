@@ -2,8 +2,9 @@
 note_type: learning_map
 search_stage: overview
 tags:
-  - search-eng
   - ds-foundations
+  - search-eng
+  - ai-engineering
   - TODO
 ---
 

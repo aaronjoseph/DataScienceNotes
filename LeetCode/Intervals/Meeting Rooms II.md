@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - intervals
 problem_number: 253
 problem_url: \"https://leetcode.com/problems/meeting-rooms-ii/\"
 difficulty: "Medium"

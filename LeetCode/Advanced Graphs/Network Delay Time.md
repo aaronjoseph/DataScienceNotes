@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - advanced-graphs
 problem_number: 743
 problem_url: \"https://leetcode.com/problems/network-delay-time/\"
 difficulty: "Medium"

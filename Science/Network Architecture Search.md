@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 - Network Architecture Search (NAS) is used for automating the design of artificial neural networks
 - It helps find the optimal architecture
 

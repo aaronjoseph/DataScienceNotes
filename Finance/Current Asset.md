@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Current assets are assets a company expects to convert to cash, sell or use up within one year, such as inventory and receivables.[^sec-guide] They fund day-to-day operations. On the [[Balance Sheet]] they are usually listed first, roughly in order of liquidity.

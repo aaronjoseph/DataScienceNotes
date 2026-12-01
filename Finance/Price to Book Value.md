@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 The price-to-book value (P/BV) ratio compares a company's share price with its book value per share: the accounting value of shareholders' equity per share. It is one of the [[Valuation Ratios]].

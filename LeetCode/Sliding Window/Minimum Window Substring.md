@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - sliding-window
 problem_number: 76
 problem_url: \"https://leetcode.com/problems/minimum-window-substring/\"
 difficulty: "Hard"

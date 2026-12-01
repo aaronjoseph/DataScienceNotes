@@ -2,8 +2,8 @@
 note_type: concept
 search_stage: overview
 tags:
-  - "search-eng"
-  - "TODO"
+  - search-eng
+  - TODO
 ---
 
 ## Overview and Reading Guide

@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - heap-priority-queue
 problem_number: 295
 problem_url: \"https://leetcode.com/problems/find-median-from-data-stream/\"
 difficulty: "Hard"

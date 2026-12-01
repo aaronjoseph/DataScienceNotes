@@ -7,8 +7,8 @@ aliases:
 note_type: concept
 search_stage: serving
 tags:
-  - "search-eng"
-  - "ai-engineering"
+  - search-eng
+  - ai-engineering
 ---
 
 A multi-agent system uses several AI agents that work together on one task. In current LLM applications, an **agent** is a large language model (LLM) that uses tools in a loop, deciding its next step from what the tools return. A multi-agent system splits the work between several such agents, for example a lead agent that plans and delegates to worker agents that search in parallel.[^anthropic-mas]

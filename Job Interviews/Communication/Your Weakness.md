@@ -1,3 +1,8 @@
+---
+tags:
+  - interview-prep
+---
+
 This is a tricky question,
 
 Things to avoid when answering this questions

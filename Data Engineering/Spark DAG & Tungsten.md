@@ -1,3 +1,9 @@
+---
+tags:
+  - data-engineering
+  - distributed-systems
+---
+
 Apache Spark's architecture is designed to optimise data processing through several key components:
 
 1. **Directed Acyclic Graph (DAG):**

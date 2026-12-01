@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - heap-priority-queue
 problem_number: 1046
 problem_url: \"https://leetcode.com/problems/last-stone-weight/\"
 difficulty: "Easy"

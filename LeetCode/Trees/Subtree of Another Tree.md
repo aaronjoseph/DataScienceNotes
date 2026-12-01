@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - trees
 problem_number: 572
 problem_url: \"https://leetcode.com/problems/subtree-of-another-tree/\"
 difficulty: "Easy"

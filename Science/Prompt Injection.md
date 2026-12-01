@@ -2,7 +2,8 @@
 note_type: concept
 search_stage: serving
 tags:
-  - "search-eng"
+  - search-eng
+  - ai-engineering
 ---
 
 Prompt injection happens when input to a large language model (LLM) changes its behaviour in ways the application did not intend. The input can come from the user or from content the application feeds to the model, such as a retrieved document, web page, or tool result. The Open Worldwide Application Security Project (OWASP) lists it first in its 2025 Top 10 for LLM applications.[^owasp]

@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 ### Basic Pointers
 - LIME stands for **Local Interpretable Model Agnostic Explnations**
 - LIME is used for [[Machine Learning Explainability]]

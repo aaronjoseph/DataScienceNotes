@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Operating income (income from operations, often close to EBIT) is the profit from the core business after production costs and operating expenses, but before interest and income tax.[^sec-guide]

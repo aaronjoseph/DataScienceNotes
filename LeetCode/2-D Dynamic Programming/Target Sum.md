@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - 2d-dp
 problem_number: 494
 problem_url: \"https://leetcode.com/problems/target-sum/\"
 difficulty: "Medium"

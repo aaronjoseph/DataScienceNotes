@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 The financial leverage ratio, also called the **equity multiplier**, shows how many units of assets each unit of shareholders' equity supports. The rest of the assets is funded by liabilities. It is one of the [[Leverage Ratios]] and the third factor in the DuPont breakdown of [[Return on Equity (ROE)]].

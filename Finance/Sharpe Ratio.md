@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 The Sharpe ratio measures return per unit of risk: the average return in excess of a benchmark, usually the risk-free rate, divided by the standard deviation of that excess return. William Sharpe introduced it in 1966 as the "reward-to-variability ratio".[^sharpe]

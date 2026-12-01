@@ -1,6 +1,10 @@
 ---
 tags:
   - system-design
+  - hld
+  - data-engineering
+  - databases
+  - devops
 ---
 
 ## Problem Statement

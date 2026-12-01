@@ -1,7 +1,7 @@
 ---
 tags:
-  - lld
   - system-design
+  - lld
 ---
 
 This note covers the low-level design (LLD), search indexing strategy, per-user playback state machine, and relational database schema for a **Music Streaming and Search Service**.

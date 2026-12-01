@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 In Classification, accuracy isn't a great metric especially when the classes are skwed since some classes are more frequent than others. Refer [[Confusion Matrix & Metrics]] for F1 Score and accuracy
 
 ### Implementing StratifiedKFold for classification

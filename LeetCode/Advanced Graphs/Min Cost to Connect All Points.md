@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - advanced-graphs
 problem_number: 1584
 problem_url: \"https://leetcode.com/problems/min-cost-to-connect-all-points/\"
 difficulty: "Medium"

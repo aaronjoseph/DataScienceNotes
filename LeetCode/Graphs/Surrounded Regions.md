@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - graphs
 problem_number: 130
 problem_url: \"https://leetcode.com/problems/surrounded-regions/\"
 difficulty: "Medium"

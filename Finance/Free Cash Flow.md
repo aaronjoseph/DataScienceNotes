@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Free cash flow (FCF) is the cash a company generates after paying for its operations and for the capital spending needed to maintain and grow its asset base. Unlike net income, it excludes non-cash charges such as depreciation, and it includes spending on equipment and changes in working capital.

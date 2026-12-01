@@ -1,6 +1,9 @@
 ---
 tags:
   - system-design
+  - backend
+  - distributed-systems
+  - databases
 ---
 
 ## Overview

@@ -1,7 +1,7 @@
 ---
 tags:
-  - lld
   - system-design
+  - lld
 ---
 
 This note covers the object-oriented and relational **low-level design (LLD)** of a multi-channel Notification Service. It focuses on class responsibilities, design patterns, PostgreSQL schema design, and transactional delivery state tracking. For the distributed ingestion architecture, Kafka topic partitioning, and global scaling tradeoffs, see [[System_Design - HLD/Notification Service|Notification Service (HLD)]].

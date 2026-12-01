@@ -1,3 +1,9 @@
+---
+tags:
+  - databases
+  - sql
+---
+
 Here are a few SQL optimization techniques to start exploring with the basics, the logical order of execution of a query:  
   
 FROM (& JOIN): The database will merge the data from all tables, according to the JOINs ON clauses, while also fetching data from the subqueries.  

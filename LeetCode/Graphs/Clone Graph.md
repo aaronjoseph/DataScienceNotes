@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - graphs
 problem_number: 133
 problem_url: \"https://leetcode.com/problems/clone-graph/\"
 difficulty: "Medium"

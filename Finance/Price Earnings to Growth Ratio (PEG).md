@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 The price/earnings-to-growth (PEG) ratio divides the [[Price to Earnings Ratio|P/E ratio]] by the growth rate of earnings over a specified period. This note duplicates [[PEG Ratio]]; the two have not been merged.

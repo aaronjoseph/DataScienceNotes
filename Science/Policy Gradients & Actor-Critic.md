@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 ## Policy Gradients and Gathering Data/Experience
 
 ### Objective Function

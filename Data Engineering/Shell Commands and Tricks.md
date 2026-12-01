@@ -1,3 +1,9 @@
+---
+tags:
+  - programming
+  - devops
+---
+
 Shell Commands
 
 [[tr - Shell]]

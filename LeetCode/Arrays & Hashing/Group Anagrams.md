@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - arrays-hashing
 problem_number: 49
 problem_url: \"https://leetcode.com/problems/group-anagrams/\"
 difficulty: "Medium"

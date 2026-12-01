@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 The debt-to-asset ratio shows what share of a company's assets is financed by debt. It is one of the [[Leverage Ratios]].

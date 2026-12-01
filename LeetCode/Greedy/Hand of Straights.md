@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - greedy
 problem_number: 846
 problem_url: \"https://leetcode.com/problems/hand-of-straights/\"
 difficulty: "Medium"

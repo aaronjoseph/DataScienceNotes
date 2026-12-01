@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - binary-search
 problem_number: 981
 problem_url: \"https://leetcode.com/problems/time-based-key-value-store/\"
 difficulty: "Medium"

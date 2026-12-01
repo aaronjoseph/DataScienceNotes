@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Inventory number of days (days inventory outstanding) is the average number of days a company holds inventory before selling it. Fewer days is generally better: cash is tied up for less time and stock is less likely to go obsolete. It is one of the [[Operating Ratios]].

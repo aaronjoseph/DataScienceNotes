@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 This is the process of grouping continious values into smaller discrete groups
 
 ```py

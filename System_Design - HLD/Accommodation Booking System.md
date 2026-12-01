@@ -1,7 +1,10 @@
 ---
 tags:
-  - "system-design"
-  - "search-eng"
+  - system-design
+  - hld
+  - distributed-systems
+  - databases
+  - search-eng
 ---
 ## Interview Question
 
@@ -14,8 +17,6 @@ Follow-up questions asked:
 3. What happens if the booking is created but the payment fails?
 4. Which database would you use, and why?
 5. How would you prevent fake reviews?
-
-The design below is a preparation answer, not a record of what was said in the interview or of how Airbnb is built. PostgreSQL range constraints and Stripe's idempotency and manual-capture behaviour were checked on **27 September 2026**.
 
 ## Requirements
 

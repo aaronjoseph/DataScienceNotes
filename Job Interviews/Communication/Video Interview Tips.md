@@ -1,3 +1,8 @@
+---
+tags:
+  - interview-prep
+---
+
 # Tips
 - It a different medium, and the process remains the same
 - Be careful about the camera

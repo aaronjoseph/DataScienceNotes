@@ -1,7 +1,9 @@
 ---
 aliases: ["Rust and Go - Execution, Memory and Performance"]
 tags:
-  - "search-eng"
+  - backend
+  - programming
+  - search-eng
 ---
 
 ## Overview

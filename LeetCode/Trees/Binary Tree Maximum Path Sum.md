@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - trees
 problem_number: 124
 problem_url: \"https://leetcode.com/problems/binary-tree-maximum-path-sum/\"
 difficulty: "Hard"

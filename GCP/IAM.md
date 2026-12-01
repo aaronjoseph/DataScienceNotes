@@ -2,8 +2,8 @@
 note_type: concept
 search_stage: serving
 tags:
+  - devops
   - gcp
-  - search-eng
 ---
 
 ## What IAM Answers

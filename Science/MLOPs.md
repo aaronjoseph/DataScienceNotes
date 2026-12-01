@@ -1,6 +1,7 @@
 ---
 tags:
-  - "search-eng"
+  - search-eng
+  - mlops
 ---
 MLOps comprises a set of tools and principles to support progress through the ML project lifecycle
 

@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Capital expenditure (CapEx) is the cash a company spends on buying or upgrading long-term assets such as property, plant and equipment, to maintain or grow the business. It appears as an outflow in the investing section of the [[Cash Flow Statement]], and the assets are then depreciated over their useful lives; see [[Amortization & Depreciation]].

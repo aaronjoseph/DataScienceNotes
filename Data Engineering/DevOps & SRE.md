@@ -1,3 +1,8 @@
+---
+tags:
+  - devops
+---
+
 - `SRE` is the practice of balancing the velocity of development features with the risk of reliability.
 - `DevOps` is a philosophy, not a development methodology or technology. DevOPs breaks down silos between development and operations team
 - SRE is a practical way of implementing DEVOPs

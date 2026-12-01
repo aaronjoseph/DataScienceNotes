@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 Permutation gives the number of times things can be ordered, taking n things r at a time. Use Permutation, when the order matters
 
 $$nPr = \frac{n!}{(n-r)!}$$

@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - graphs
 problem_number: 210
 problem_url: \"https://leetcode.com/problems/course-schedule-ii/\"
 difficulty: "Medium"

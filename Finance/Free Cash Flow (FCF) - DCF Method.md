@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 The free cash flow method values a company from the cash left after operating expenses and capital spending, projected forward and discounted to today. It is one of the two techniques in [[Discounted Cash Flow (DCF)]]. The example below is in Indian rupees, in crores (1 crore = 10 million).

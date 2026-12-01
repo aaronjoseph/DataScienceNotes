@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - intervals
 problem_number: 56
 problem_url: \"https://leetcode.com/problems/merge-intervals/\"
 difficulty: "Medium"

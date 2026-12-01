@@ -1,6 +1,7 @@
 ---
 tags:
-  - "ds-foundations"
+  - ds-foundations
+  - search-eng
 ---
 
 A non-parametric model does not fix the form or size of the model in advance: its effective complexity grows with the training data. "Non-parametric" does not mean "no parameters" or "no assumptions". A nearest-neighbour model still assumes that a distance metric captures similarity, and it has hyperparameters such as $k$. Contrast with a [[Parametric Model]], which summarises the data in a fixed set of weights.

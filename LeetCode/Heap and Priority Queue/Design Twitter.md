@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - heap-priority-queue
 problem_number: 355
 problem_url: \"https://leetcode.com/problems/design-twitter/\"
 difficulty: "Medium"

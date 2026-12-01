@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 The current ratio, also called the working capital ratio, is a liquidity ratio: it measures whether a company's [[Current Asset|current assets]] can cover its [[Current Liability|current liabilities]], the obligations due within a year.

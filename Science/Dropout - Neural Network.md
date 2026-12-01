@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 Neural networks are prone to overfitting. The concept of overfitting emerged in 2012.
 
 Prior to dropouts, regularization methods such as L1 and L2 weight penalties were used, however did not completely solve this issue. This is due to `co-adaptation`

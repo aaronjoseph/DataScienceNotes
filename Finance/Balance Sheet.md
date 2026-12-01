@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 The balance sheet shows what a company owns (assets), what it owes (liabilities) and the owners' residual interest (shareholders' equity) **at a single point in time**, the end of the reporting period.[^sec-guide] It is a snapshot: it does not show the flows during the period, which appear in the [[P&L Statement]] and [[Cash Flow Statement]].

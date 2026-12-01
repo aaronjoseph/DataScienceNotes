@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - 2d-dp
 problem_number: 1143
 problem_url: \"https://leetcode.com/problems/longest-common-subsequence/\"
 difficulty: "Medium"

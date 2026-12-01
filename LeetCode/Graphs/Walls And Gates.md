@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - graphs
 problem_number: 286
 problem_url: \"https://leetcode.com/problems/walls-and-gates/\"
 difficulty: "Medium"

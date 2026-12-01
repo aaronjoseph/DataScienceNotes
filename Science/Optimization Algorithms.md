@@ -1,6 +1,7 @@
 ---
 tags:
-  - "ds-foundations"
+  - ds-foundations
+  - search-eng
 ---
 
 Training a neural network is a search for weights that minimise a loss over a very high-dimensional parameter space. The choice of optimiser affects how fast training converges and how stable it is. This note compares the main first-order optimisers; the detailed notes are embedded at the end.

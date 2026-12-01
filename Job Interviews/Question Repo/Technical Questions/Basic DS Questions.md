@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+  - interview-prep
+---
 
 - Difference between Normalization and standardization
 - Given a PDF for OCR, jot down a few issues and how to improve quality of OCR, name a few techniques and what impact will they have on the final output.

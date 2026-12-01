@@ -2,8 +2,9 @@
 note_type: concept
 search_stage: indexing
 tags:
+  - data-engineering
+  - databases
   - gcp
-  - search-eng
 ---
 
 Cloud Storage stores objects in buckets. It fits raw datasets, images, model artifacts, exports, and backups. An object store is a different interface from a relational database or a local filesystem; choose it for whole-object access and durable data exchange.

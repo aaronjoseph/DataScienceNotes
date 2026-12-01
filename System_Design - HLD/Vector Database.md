@@ -3,7 +3,10 @@ note_type: concept
 search_stage: serving
 tags:
   - system-design
+  - hld
+  - databases
   - search-eng
+  - ai-engineering
 aliases:
   - Vector Database System Design
 ---

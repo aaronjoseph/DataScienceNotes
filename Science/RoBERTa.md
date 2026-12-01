@@ -2,7 +2,9 @@
 note_type: concept
 search_stage: foundations
 tags:
-  - "search-eng"
+  - ds-foundations
+  - search-eng
+  - ai-engineering
 ---
 
 RoBERTa means **A Robustly Optimized BERT Pretraining Approach** (Liu et al., Facebook AI and the University of Washington, 2019). It is a careful replication study of [[BERT]]: the architecture and the masked-language-model objective stay the same, but the training procedure changes. The authors concluded that BERT had been significantly undertrained.[^roberta]

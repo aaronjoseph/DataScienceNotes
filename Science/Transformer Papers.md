@@ -1,3 +1,9 @@
+---
+tags:
+  - search-eng
+  - ai-engineering
+---
+
 A reading list for the transformer notes, in roughly the order the ideas build on each other. Each row says why the paper is worth reading; the links are in the references below.
 
 **Before Transformers**

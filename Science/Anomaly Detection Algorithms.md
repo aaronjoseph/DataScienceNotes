@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 ### Isolation Forest
 Is an algorithm that gives an anomaly score for a given sample.
 

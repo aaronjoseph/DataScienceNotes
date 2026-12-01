@@ -1,3 +1,8 @@
+---
+tags:
+  - interview-prep
+---
+
  [[Story Telling]]
 
 - Focus on Strengths, and important pointers

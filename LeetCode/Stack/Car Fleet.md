@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - stack
 problem_number: 853
 problem_url: \"https://leetcode.com/problems/car-fleet/\"
 difficulty: "Medium"

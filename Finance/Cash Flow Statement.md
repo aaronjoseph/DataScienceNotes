@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 The cash flow statement reconciles the cash balance from the start to the end of a period, showing how cash was generated and used. While the [[P&L Statement]] shows whether the company made a profit, the cash flow statement shows whether it generated cash.[^sec-guide] It reports changes over a period, not balances at a point in time.

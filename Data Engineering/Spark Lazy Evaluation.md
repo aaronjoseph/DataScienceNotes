@@ -1,3 +1,9 @@
+---
+tags:
+  - data-engineering
+  - distributed-systems
+---
+
 In Apache Spark, **lazy evaluation** is a fundamental concept that enhances performance and efficiency in data processing. This strategy involves deferring the execution of transformations until an action is invoked, allowing Spark to optimize the computation process.
 
 **Key Aspects of Lazy Evaluation:**

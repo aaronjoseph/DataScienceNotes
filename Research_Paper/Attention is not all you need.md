@@ -1,7 +1,9 @@
 ---
 tags:
-  - search-eng
   - ds-foundations
+  - search-eng
+  - ai-engineering
+  - research-paper
 ---
 
 **Paper:** *Attention is Not All You Need: Pure Attention Loses Rank Doubly Exponentially with Depth* — Yihe Dong, Jean-Baptiste Cordonnier, and Andreas Loukas, ICML 2021; arXiv revised in 2023.[^dong]

@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - 1d-dp
 problem_number: 5
 problem_url: \"https://leetcode.com/problems/longest-palindromic-substring/\"
 difficulty: "Medium"

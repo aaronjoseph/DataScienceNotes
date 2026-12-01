@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - math-geometry
 problem_number: 2013
 problem_url: \"https://leetcode.com/problems/detect-squares/\"
 difficulty: "Medium"

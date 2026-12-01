@@ -1,6 +1,7 @@
 ---
 tags:
-  - "ds-foundations"
+  - ds-foundations
+  - search-eng
 ---
 
 Boosting works on the principle that, it leverages multiple weak learners to build a strong learner.

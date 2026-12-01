@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 A stock split divides each existing share into several new shares, often to make the price per share more accessible and improve liquidity. The number of [[Shares Outstanding|shares outstanding]] rises by the split ratio and the price per share falls proportionately, so the total value of the holding is unchanged and existing shareholders are not diluted.[^split] Common ratios are 2-for-1 and 3-for-1: two or three new shares for each share held. Per-share figures such as [[Earnings Per Share|EPS]] and the dividend per share fall in the same proportion.[^split]

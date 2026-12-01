@@ -2,6 +2,7 @@
 tags:
   - system-design
   - backend
+  - databases
 ---
 
 ## Overview

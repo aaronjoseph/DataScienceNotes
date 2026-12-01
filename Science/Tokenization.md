@@ -3,7 +3,9 @@ aliases: ["Tokenization - NLP"]
 note_type: concept
 search_stage: query_understanding
 tags:
-  - "search-eng"
+  - ds-foundations
+  - search-eng
+  - ai-engineering
 ---
 
 ## Overview

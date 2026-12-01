@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 Correlation Matrix helps us understand relationship between two columns. [[Correlation and Covariance]]
 
 ### Cons of Correlation

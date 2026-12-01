@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - math-geometry
 problem_number: 54
 problem_url: \"https://leetcode.com/problems/spiral-matrix/\"
 difficulty: "Medium"

@@ -1,3 +1,8 @@
+---
+tags:
+  - interview-prep
+---
+
 ### Question for Amazon
 
 [[Amazon Leadership Principles]]

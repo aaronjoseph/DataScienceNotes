@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Working capital is the money a business needs for day-to-day operations: its [[Current Asset|current assets]] minus its [[Current Liability|current liabilities]].[^sec-guide] A well-managed company funds much of its current assets with current liabilities such as supplier credit. Working capital turnover shows how much revenue each unit of working capital supports. It is one of the [[Operating Ratios]].

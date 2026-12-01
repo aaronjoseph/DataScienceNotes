@@ -1,6 +1,7 @@
 ---
 tags:
-  - "ds-foundations"
+  - programming
+  - ds-foundations
 ---
 Symbol | Relevance
 ---|---

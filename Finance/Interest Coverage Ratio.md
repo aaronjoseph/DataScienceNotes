@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 The interest coverage ratio shows how many times a company's operating profit covers its interest bill. It is one of the [[Leverage Ratios]]: the higher the ratio, the more easily the company can service its debt.

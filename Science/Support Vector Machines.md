@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 [[Classification Algorithms]]
 
 ### Support Vector Machine (SVM)

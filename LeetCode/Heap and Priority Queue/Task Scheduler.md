@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - heap-priority-queue
 problem_number: 621
 problem_url: \"https://leetcode.com/problems/task-scheduler/\"
 difficulty: "Medium"

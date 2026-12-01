@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 Statistical Analysis that can be done in time series are
 - Maximum
 - Minimum

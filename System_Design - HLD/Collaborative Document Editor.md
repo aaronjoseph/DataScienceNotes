@@ -1,6 +1,9 @@
 ---
 tags:
   - system-design
+  - hld
+  - backend
+  - distributed-systems
 ---
 
 ## Problem Statement

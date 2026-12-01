@@ -2,8 +2,8 @@
 note_type: concept
 search_stage: serving
 tags:
+  - devops
   - gcp
-  - search-eng
 ---
 
 Compute Engine provides virtual machines (VMs) when an application needs control over its operating system, installed software, or machine configuration. Google operates the underlying infrastructure; the workload owner still plans patching, application availability, and recovery.[^overview]

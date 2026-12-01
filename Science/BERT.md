@@ -2,7 +2,9 @@
 note_type: concept
 search_stage: foundations
 tags:
-  - "search-eng"
+  - ds-foundations
+  - search-eng
+  - ai-engineering
 ---
 
 BERT means **Bidirectional Encoder Representations from Transformers**. Researchers at Google AI Language introduced it as a pretrained [[Encoder-Only Model (Transformers)|Transformer encoder]] (Devlin et al., 2019). It reads the whole input at once, so each token's vector depends on the words to its left and right. The model is pretrained once on unlabelled text, then fine-tuned for a task by adding a small output layer.[^bert]

@@ -5,8 +5,8 @@ aliases:
 note_type: concept
 search_stage: serving
 tags:
-  - "search-eng"
-  - "ai-engineering"
+  - search-eng
+  - ai-engineering
 ---
 
 Structured outputs make a large language model (LLM) return data that matches a schema, such as a JSON object with fixed keys and allowed values, instead of free text. Code can then read the answer without fragile parsing. The same mechanism powers strict [[Tool Calling|tool calls]].

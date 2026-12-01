@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - stack
 problem_number: 20
 problem_url: \"https://leetcode.com/problems/valid-parentheses/\"
 difficulty: "Easy"

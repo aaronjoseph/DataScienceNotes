@@ -1,7 +1,7 @@
 ---
 tags:
-  - "finance"
-  - "ds-foundations"
+  - ds-foundations
+  - finance
 ---
 
 Two time series are **cointegrated** when each wanders like a random walk (is non-stationary), but some linear combination of them is stationary: they may drift, but they drift together and the gap between them keeps reverting. Many financial series, such as prices, are non-stationary, so this matters for pairs trading and for modelling long-run relationships.

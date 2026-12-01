@@ -1,3 +1,8 @@
+---
+tags:
+  - interview-prep
+---
+
 > Tell me a time when your work was criticized and how you handled it
 
 This is a pressure question,

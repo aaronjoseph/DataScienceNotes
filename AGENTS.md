@@ -50,6 +50,15 @@ The owner is a search engineer strengthening fundamentals. `Search Engineering.m
 - This tag alone does not justify `note_type` or `search_stage`; those properties remain reserved for search notes as described above.
 - Topic tags can sit alongside it. Use `clustering` for clustering algorithms, clustering evaluation, and segmentation notes built on clustering, such as `K Means.md`, `DBSCAN.md`, and `RFM.md`. Reuse an existing topic tag before creating a new one.
 
+## Controlled tag vocabulary
+
+Assign YAML `tags` based on **what a note teaches** rather than strictly its folder, and apply multiple tags whenever a note spans domains (for example, `Database Sharding.md` carries `data-engineering`, `databases`, `distributed-systems`, `system-design`, and `search-eng`). Keep `tags` out of body text and without `#` prefixes.
+
+- **Engineering & Systems:** `system-design`, `hld`, `lld`, `data-engineering`, `backend`, `distributed-systems`, `databases`, `programming`, `devops`, `sql`, `gcp`, `vim`
+- **Science, Search & AI:** `ds-foundations`, `search-eng`, `ai-engineering`, `mlops`, `clustering`
+- **Practice, Career & Meta:** `leetcode` (paired with a pattern tag: `1d-dp`, `2d-dp`, `advanced-graphs`, `arrays-hashing`, `backtracking`, `binary-search`, `bit-manipulation`, `graphs`, `greedy`, `heap-priority-queue`, `intervals`, `linked-list`, `math-geometry`, `sliding-window`, `stack`, `trees`, `tries`, `two-pointers`), `interview-prep`, `finance`, `research-paper`, `TODO`, `moc`, `reading-list`
+- **Retired tags (do not reintroduce):** `sim`, `mgt`, `python`, `oan`, `dl`, `DL`
+
 ## Workflow
 
 ### 1. Inspect before editing
@@ -213,6 +222,7 @@ Adapt the body to the material:
   6. **Failure Modes & Bottlenecks** — single points of failure, retries, backpressure, and degraded behaviour.
   7. **Worked Example** — trace a concrete request, traffic spike, or failure scenario step by step.
   8. **Related Notes** and **References & Useful Links** — keep all external citations in the final `## References & Useful Links` section.
+- **Excalidraw diagrams:** For custom visual diagrams that the user should be able to edit inside Obsidian, prefer creating native Excalidraw drawings in `Excalidraw/<Topic> - <Title>.excalidraw.md` (following `agent_instructions/excalidraw.md`) and embedding them via `![[Excalidraw/<Topic> - <Title>.excalidraw|700]]` instead of generating static PNG images. **Before presenting or pushing any Excalidraw diagram**, strictly enforce 8-character alphanumeric element IDs (`^[A-Za-z0-9]{8}$` with `\n\n` separators in `## Text Elements` so Obsidian Excalidraw's parser never merges text blocks), run a zero-overlap bounding-box check, and visually inspect a full rendered preview of the diagram for spacing and readability.
 - **Mermaid diagram conventions:** Use Mermaid diagrams liberally to make architectures, request/failure flows, schemas, class structures, and state machines scannable.
   - Use Obsidian-supported diagram types: `flowchart TD` / `flowchart LR`, `sequenceDiagram`, `stateDiagram-v2`, `classDiagram`, and `erDiagram`.
   - Quote labels containing special characters such as parentheses, brackets, or colons (for example, `gw["API Gateway (L7)"]`).

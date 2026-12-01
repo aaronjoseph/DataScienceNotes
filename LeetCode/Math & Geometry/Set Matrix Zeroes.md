@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - math-geometry
 problem_number: 73
 problem_url: \"https://leetcode.com/problems/set-matrix-zeroes/\"
 difficulty: "Medium"

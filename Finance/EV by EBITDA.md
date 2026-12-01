@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 EV/EBITDA compares a company's **enterprise value** (the value of the whole business to both shareholders and lenders) with its [[EBITDA Margin|EBITDA]]. Because both numerator and denominator are before financing, it lets you compare companies with different amounts of debt, which [[Price to Earnings Ratio|P/E]] does not.

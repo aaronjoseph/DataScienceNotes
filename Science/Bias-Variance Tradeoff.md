@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 Theoretical results of statistics and Machine Learning is the fact that a model's generalization errors can be expressed as the sum of 3 erros
 
 - Bias

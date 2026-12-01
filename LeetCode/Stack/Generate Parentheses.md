@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - stack
 problem_number: 22
 problem_url: \"https://leetcode.com/problems/generate-parentheses/\"
 difficulty: "Medium"

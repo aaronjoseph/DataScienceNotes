@@ -2,8 +2,10 @@
 note_type: concept
 search_stage: ranking
 tags:
+  - data-engineering
+  - databases
   - gcp
-  - search-eng
+  - ds-foundations
 ---
 
 BigQuery ML brings model training and inference into SQL-oriented workflows. Use it when the data and supported model fit the problem. The important lifecycle is **define labels → construct valid features → split → train → evaluate → predict → monitor**, not just a successful `CREATE MODEL` statement.

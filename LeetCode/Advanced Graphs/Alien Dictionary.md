@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - advanced-graphs
 problem_number: 269
 problem_url: \"https://leetcode.com/problems/alien-dictionary/\"
 difficulty: "Hard"

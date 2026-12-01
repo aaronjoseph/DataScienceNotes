@@ -1,6 +1,7 @@
 ---
 tags:
-  - "ds-foundations"
+  - ds-foundations
+  - search-eng
 ---
 
 Deep learning is the part of machine learning that trains multi-layer ("deep") artificial neural networks end to end with gradient-based optimisation. The networks were originally inspired by biological neurons, but the analogy is loose: modern networks are best understood as differentiable functions assembled from layers.[^cs231n-nn1] Their defining strength is learning useful representations directly from raw data, given enough data and compute.

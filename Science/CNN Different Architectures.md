@@ -1,3 +1,7 @@
+---
+tags:
+  - ds-foundations
+---
 
 ### Alexnet
 

@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Non-current (long-term) assets are assets whose economic benefit is expected to last more than a year. The company does not expect to convert them to cash within that time.[^sec-guide]

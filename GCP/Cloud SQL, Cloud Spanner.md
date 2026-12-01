@@ -2,9 +2,10 @@
 note_type: concept
 search_stage: serving
 tags:
-  - gcp
-  - search-eng
   - system-design
+  - data-engineering
+  - databases
+  - gcp
 ---
 
 Cloud SQL and Spanner both support transactional applications, but they expose different scaling and operational models. Choose from compatibility, workload, geography, and recovery requirements—not a rule that one is for “small data” and the other is automatically faster.

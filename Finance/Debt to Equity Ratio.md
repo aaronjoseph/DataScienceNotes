@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 The debt-to-equity ratio compares how much of the company is funded by lenders with how much is funded by shareholders. Both inputs come from the [[Balance Sheet]]. It is one of the [[Leverage Ratios]].

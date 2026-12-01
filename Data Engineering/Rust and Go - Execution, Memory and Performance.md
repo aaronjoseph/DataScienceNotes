@@ -1,3 +1,9 @@
+---
+tags:
+  - backend
+  - programming
+---
+
 ## Overview
 
 Rust and Go both compile to native machine code for ordinary desktop and server targets. The CPU executes their compiled instructions. Their main difference is how they manage memory and concurrency: Rust relies heavily on compile-time ownership checks; Go provides a runtime with garbage collection and goroutine scheduling. [^1][^2][^3]

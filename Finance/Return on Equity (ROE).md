@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Return on equity (ROE) measures the profit a company generates for each unit of shareholders' capital. It shows how efficiently the company turns shareholders' money into profit; other things equal, higher is better. It is one of the [[Profitability Ratios]].

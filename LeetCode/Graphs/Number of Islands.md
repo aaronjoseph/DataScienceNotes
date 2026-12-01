@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - graphs
 problem_number: 200
 problem_url: \"https://leetcode.com/problems/number-of-islands/\"
 difficulty: "Medium"

@@ -1,3 +1,10 @@
+---
+tags:
+  - system-design
+  - distributed-systems
+  - databases
+---
+
 **Consistency** - Every read receives the most recent write or an error
 **Availability** - Every request receives a response, without guarentee that it contains the most recent version of the information
 **Partition Tolerance** - The system continues to operate despite arbitary partitioning due to network faliures

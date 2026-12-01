@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Selling, general and administrative (SG&A) expense is the [[P&L Statement|income statement]] line for selling costs and general and administrative costs: everything not directly tied to making a product or performing a service, so everything not in [[Cost of Goods Sold]]. It is part of [[Operating Expense|operating expenses]]. Because it does not affect production directly, it is often the first area cut during cost reduction.

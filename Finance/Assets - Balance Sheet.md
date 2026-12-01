@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 An **asset** is a resource a company controls that is expected to bring future economic benefit. Assets include physical property such as plants, equipment and inventory; intangible items such as trademarks and patents; cash; and investments.[^sec-guide] They are reported on the [[Balance Sheet]].

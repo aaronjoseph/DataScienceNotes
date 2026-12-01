@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 ### Shuffling the Data
 
 Data can be shuffled as follows 

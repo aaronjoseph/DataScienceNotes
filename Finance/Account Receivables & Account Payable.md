@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 **Accounts receivable** is money customers owe the company for goods or services already delivered but not yet paid for. It is a [[Current Asset]] on the [[Balance Sheet]]. Because some customers will not pay, companies deduct an estimated allowance for bad debts; the remainder is **net receivables**.

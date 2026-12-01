@@ -2,8 +2,9 @@
 note_type: concept
 search_stage: evaluation
 tags:
+  - data-engineering
+  - databases
   - gcp
-  - search-eng
 ---
 
 BigQuery is a managed data platform for analytical work. Its storage and compute layers are separated, and GoogleSQL supports queries over large datasets. Use it to understand behavior, prepare features, and evaluate systems; do not assume an analytical query belongs on a latency-sensitive application request path.[^overview]

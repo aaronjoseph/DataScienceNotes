@@ -1,3 +1,10 @@
+---
+tags:
+  - data-engineering
+  - databases
+  - sql
+---
+
 Hive is based out of [[Hadoop]] ecosystem.
 This provides SQL interface to [[Hadoop]] and works over Hadoop. This bridge to Hadoop is critical for folks who don't have exposure to JAVA
 

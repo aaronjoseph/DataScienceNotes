@@ -1,3 +1,8 @@
+---
+tags:
+  - interview-prep
+---
+
 ## Basic Checklist
 
 1. Know your Audience

@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 When a company sells an asset other than inventory, such as a building or a subsidiary, the profit or loss is recorded as a **gain (or loss) on sale of assets**. The same line can hold other income outside the normal course of business, such as licensing agreements or sales of patents.

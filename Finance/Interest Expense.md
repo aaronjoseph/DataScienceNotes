@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Interest expense is the cost of borrowed money. On the [[P&L Statement]] it is the interest **accrued** for the period, not necessarily the interest paid in cash during it; cash interest appears in the [[Cash Flow Statement]].[^sec-guide]

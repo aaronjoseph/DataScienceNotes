@@ -2,7 +2,8 @@
 note_type: concept
 search_stage: evaluation
 tags:
-  - "search-eng"
+  - search-eng
+  - ai-engineering
 ---
 
 LLM evaluation measures whether a system built on a large language model gives correct, grounded, safe, and useful outputs. For search and [[Retrieval-Augmented Generation|retrieval-augmented generation]] (RAG), it extends [[Search Evaluation]]: the ranked list is now consumed by a model, and the final output is free text rather than a list of documents.

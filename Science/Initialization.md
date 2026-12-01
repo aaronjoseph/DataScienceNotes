@@ -1,6 +1,7 @@
 ---
 tags:
-  - "ds-foundations"
+  - ds-foundations
+  - search-eng
 ---
 
 Initialisation sets the weights before training starts. It determines the scale of activations and gradients in the first steps, and therefore whether gradients can flow through a deep network at all. A poor choice can leave much of the model's capacity unused.

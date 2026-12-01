@@ -2,9 +2,10 @@
 note_type: learning_map
 search_stage: overview
 tags:
+  - data-engineering
+  - devops
   - gcp
   - search-eng
-  - system-design
 ---
 
 Google Cloud Platform (GCP) notes are organized here as a path from resource ownership and permissions to data processing, serving, and recovery. Start with the system's requirements, then use the individual service notes to compare concrete choices.

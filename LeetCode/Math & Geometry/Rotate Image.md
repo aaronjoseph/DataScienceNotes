@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - math-geometry
 problem_number: 48
 problem_url: \"https://leetcode.com/problems/rotate-image/\"
 difficulty: "Medium"

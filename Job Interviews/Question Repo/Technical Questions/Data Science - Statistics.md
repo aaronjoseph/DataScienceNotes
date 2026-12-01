@@ -1,3 +1,9 @@
+---
+tags:
+  - ds-foundations
+  - interview-prep
+---
+
 1. Know what is p-value is and its limitation in decisions
 2. Linear regression and its assumptions
 3. When to use different statitical distributions

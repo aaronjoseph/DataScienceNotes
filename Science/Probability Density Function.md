@@ -1,6 +1,6 @@
 ---
 tags:
-  - "sim"
+  - ds-foundations
 ---
 In a random event a [[Random Variable]] can take any value, often times, certain values come across more frequent than others.
 

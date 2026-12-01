@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 For a given input, there needs to be a way to classify 
 
 In the code below, 

@@ -2,8 +2,11 @@
 note_type: concept
 search_stage: overview
 tags:
-  - "search-eng"
-  - "system-design"
+  - system-design
+  - hld
+  - ds-foundations
+  - search-eng
+  - ai-engineering
 ---
 
 ## Interview Brief

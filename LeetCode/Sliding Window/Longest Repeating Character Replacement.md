@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - sliding-window
 problem_number: 424
 problem_url: \"https://leetcode.com/problems/longest-repeating-character-replacement/\"
 difficulty: "Medium"

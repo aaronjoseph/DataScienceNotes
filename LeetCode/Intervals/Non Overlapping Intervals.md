@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - intervals
 problem_number: 435
 problem_url: \"https://leetcode.com/problems/non-overlapping-intervals/\"
 difficulty: "Medium"

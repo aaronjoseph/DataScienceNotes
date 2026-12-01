@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 Developed by Richard Feynman, who won the Nobel price in 1965 for quantum electrodynamics. This technique is useful for learning. 
 
 The idea here is

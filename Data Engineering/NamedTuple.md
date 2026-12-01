@@ -1,3 +1,8 @@
+---
+tags:
+  - programming
+---
+
 - Namedtuple is like a light-weight object
 	- Like tuple, but is more readable
 

@@ -1,3 +1,8 @@
+---
+tags:
+  - interview-prep
+---
+
 ## Follow this before going into the job interview
 - Think about the higlights & think about how you solved the major projects
 	- Get the details for each of the stories

@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 This note records the author's personal investing framework. It is an educational outline, not a recommendation.

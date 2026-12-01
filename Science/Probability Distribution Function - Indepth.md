@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 ### Mind Map of PDF
 ![[Pasted image 6.png]]
 

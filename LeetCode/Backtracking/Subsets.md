@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - backtracking
 problem_number: 78
 problem_url: \"https://leetcode.com/problems/subsets/\"
 difficulty: "Medium"

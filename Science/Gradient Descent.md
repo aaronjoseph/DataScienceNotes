@@ -1,6 +1,7 @@
 ---
 tags:
-  - "ds-foundations"
+  - ds-foundations
+  - search-eng
 ---
 
 Gradient descent minimises a differentiable objective by repeatedly moving the parameters a small step against the gradient. It trains most neural networks and many classical models, such as [[Linear Regression]] and [[Logistic Regression]]. [[Optimization Algorithms]] compares the variants built on top of it.

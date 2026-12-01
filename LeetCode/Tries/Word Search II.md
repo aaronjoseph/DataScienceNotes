@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - tries
 problem_number: 212
 problem_url: \"https://leetcode.com/problems/word-search-ii/\"
 difficulty: "Hard"

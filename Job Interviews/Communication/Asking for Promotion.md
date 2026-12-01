@@ -1,3 +1,8 @@
+---
+tags:
+  - interview-prep
+---
+
 > Power is not given, it is taken
 
 For getting Promoted, there are lot's of factors that will add up, which will lead to the final outcome of being promoted or not

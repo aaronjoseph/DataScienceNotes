@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 The Piotroski F-score is a 0–9 score built from nine yes/no signals in a company's financial statements. Joseph Piotroski designed it to separate likely winners from losers **among high book-to-market (value) stocks**, which are often financially weak.[^piotroski] A higher score means more good signals: 9 is the best, 0 the worst.

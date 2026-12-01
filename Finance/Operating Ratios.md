@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Operating ratios, also called activity or management ratios, measure how efficiently a business turns its assets, current and non-current, into revenue. They reflect how well management runs the company.

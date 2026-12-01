@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - backtracking
 problem_number: 46
 problem_url: \"https://leetcode.com/problems/permutations/\"
 difficulty: "Medium"

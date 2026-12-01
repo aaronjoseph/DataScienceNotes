@@ -1,3 +1,8 @@
+---
+tags:
+  - data-engineering
+---
+
 Pig can be used when the data have the following issues
 - Unknown Schema
 - Incomplete Data

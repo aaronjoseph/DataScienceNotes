@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - arrays-hashing
 problem_number: 217
 problem_url: \"https://leetcode.com/problems/contains-duplicate/\"
 difficulty: "Easy"

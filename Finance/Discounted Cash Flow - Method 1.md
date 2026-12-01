@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 The intrinsic value of a stock, bond or business is the value of the cash it is expected to produce over its remaining life, discounted at an appropriate rate and added together. Two questions drive it:

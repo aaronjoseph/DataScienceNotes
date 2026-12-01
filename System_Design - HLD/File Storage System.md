@@ -1,6 +1,9 @@
 ---
 tags:
-  - "system-design"
+  - system-design
+  - hld
+  - distributed-systems
+  - databases
 ---
 ## Interview Question
 
@@ -14,8 +17,6 @@ Follow-up questions asked:
 4. How would you implement owner, editor and viewer permissions?
 5. Can permissions be assigned to both individual users and groups?
 6. What happens if two users edit or upload the same file at the same time?
-
-The design below is a preparation answer, not a record of what was said in the interview or of how Google Drive is built internally. Google Drive's public role model and Amazon S3's multipart-upload behaviour were checked on **27 September 2026**.
 
 ## Requirements
 

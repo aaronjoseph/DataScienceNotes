@@ -1,3 +1,8 @@
+---
+tags:
+  - mlops
+---
+
  ### Machine Learning LifeCycle
  
  ```mermaid

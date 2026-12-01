@@ -1,6 +1,6 @@
 ---
 tags:
-  - "ds-foundations"
+  - ds-foundations
 ---
 **To send one column into a function and get the output** 
 ```python

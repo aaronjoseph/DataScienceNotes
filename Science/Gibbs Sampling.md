@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 Gibbs sampling is an algorithm for successively sampling conditional distributions of variables, whose distribution over states converges to the true distribution in the long run. This requires strong understanding of Monte Carlo Markov Chains and Bayes theorem.
 
 ---

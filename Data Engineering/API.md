@@ -1,6 +1,8 @@
 ---
 tags:
-  - "search-eng"
+  - system-design
+  - backend
+  - search-eng
 ---
 API - `Application Programming Interface`refers to programming instructions and standards for accessing a web tool or database. An API can be packaged in [[SDK]]. 
 

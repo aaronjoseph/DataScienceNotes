@@ -3,6 +3,7 @@ note_type: concept
 search_stage: foundations
 tags:
   - gcp
+  - ds-foundations
 ---
 
 Datalab was a notebook-oriented environment for exploring data on Google Cloud. It is now deprecated; Google's own repository directs new projects and migrations toward Workbench. Keep this note as historical context and a migration guide, not as a recommendation to create new Datalab infrastructure.[^datalab]

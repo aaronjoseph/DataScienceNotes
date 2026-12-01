@@ -1,3 +1,8 @@
+---
+tags:
+  - interview-prep
+---
+
 To show a personal award or achievement:
 Recognized for
 Succeeded in

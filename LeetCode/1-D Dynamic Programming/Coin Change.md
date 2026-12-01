@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - 1d-dp
 problem_number: 322
 problem_url: \"https://leetcode.com/problems/coin-change/\"
 difficulty: "Medium"

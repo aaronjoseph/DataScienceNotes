@@ -1,3 +1,8 @@
+---
+tags:
+  - interview-prep
+---
+
 ## Simon Sinek Technique follows 
 
 ```mermaid 

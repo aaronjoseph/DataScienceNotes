@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - heap-priority-queue
 problem_number: 973
 problem_url: \"https://leetcode.com/problems/k-closest-points-to-origin/\"
 difficulty: "Medium"

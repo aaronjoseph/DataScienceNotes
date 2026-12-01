@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - backtracking
 problem_number: 79
 problem_url: \"https://leetcode.com/problems/word-search/\"
 difficulty: "Medium"

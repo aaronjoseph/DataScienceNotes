@@ -1,6 +1,7 @@
 ---
 tags:
-  - "ds-foundations"
+  - ds-foundations
+  - search-eng
 ---
 
 A computational graph breaks a model into elementary differentiable operations so that gradients for [[Gradient Descent|gradient descent]] can be computed mechanically. Nodes are operations or variables, edges carry intermediate values, and for a single evaluation the graph is a directed acyclic graph (DAG).

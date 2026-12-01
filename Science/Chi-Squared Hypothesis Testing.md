@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 Chi-Squared Hypothesis testing is done for Nominal values. 
 
 Steps

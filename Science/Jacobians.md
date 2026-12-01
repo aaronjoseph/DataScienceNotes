@@ -1,6 +1,7 @@
 ---
 tags:
-  - "ds-foundations"
+  - ds-foundations
+  - search-eng
 ---
 
 The Jacobian collects every first-order partial derivative of a vector-valued function. In deep learning it describes how each layer's outputs respond to its inputs or weights, and chaining layer Jacobians is what backpropagation does to compute gradients for [[Gradient Descent]].

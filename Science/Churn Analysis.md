@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 The biggest predictor of success for any startup or an organisation is the ability to retentin their customers. The other factor that could be looked into are NPS or DAU/MAU, which will also determine the growth of the company.
 
 Companies can always buy growth by means of paid marketing through social media marketing or Google Ad sense. However the general consensus is that it doesn't work in the long run. The company may get into a vicious cycle to keep buying growth to maintain the flow of new customers and could inevitably lead to lower focus on product and can cause the product to get worse over time.

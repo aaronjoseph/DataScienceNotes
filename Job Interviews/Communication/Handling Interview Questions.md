@@ -1,3 +1,8 @@
+---
+tags:
+  - interview-prep
+---
+
 - Story of  being first / Personal First
 	- Elaborate how 
 - Being wrong 

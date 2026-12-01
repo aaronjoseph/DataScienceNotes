@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - bit-manipulation
 problem_number: 338
 problem_url: \"https://leetcode.com/problems/counting-bits/\"
 difficulty: "Easy"

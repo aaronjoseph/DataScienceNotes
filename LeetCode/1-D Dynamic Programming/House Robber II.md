@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - 1d-dp
 problem_number: 213
 problem_url: \"https://leetcode.com/problems/house-robber-ii/\"
 difficulty: "Medium"

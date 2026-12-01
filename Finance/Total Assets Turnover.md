@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Total asset turnover measures how much revenue a company generates from its assets, both fixed and current. It is one of the [[Operating Ratios]] and a factor of the DuPont breakdown in [[Return on Equity (ROE)]].

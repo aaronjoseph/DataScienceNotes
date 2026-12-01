@@ -1,3 +1,8 @@
+---
+tags:
+  - sql
+---
+
   
 1- How to find duplicates in a table  
 2- How to delete duplicates from a table  

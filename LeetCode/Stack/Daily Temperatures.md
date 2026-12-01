@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - stack
 problem_number: 739
 problem_url: \"https://leetcode.com/problems/daily-temperatures/\"
 difficulty: "Medium"

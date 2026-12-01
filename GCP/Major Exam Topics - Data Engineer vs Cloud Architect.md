@@ -2,6 +2,8 @@
 note_type: concept
 search_stage: overview
 tags:
+  - data-engineering
+  - devops
   - gcp
 ---
 

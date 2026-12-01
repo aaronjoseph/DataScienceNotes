@@ -1,3 +1,10 @@
+---
+tags:
+  - data-engineering
+  - databases
+  - sql
+---
+
 Understanding the order in which SQL clauses are executed is crucial for writing efficient and effective queries. Below is the sequence of execution:
 
 1. **FROM**: Identifies the source tables to query.

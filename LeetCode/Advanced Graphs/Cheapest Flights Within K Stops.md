@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - advanced-graphs
 problem_number: 787
 problem_url: \"https://leetcode.com/problems/cheapest-flights-within-k-stops/\"
 difficulty: "Medium"

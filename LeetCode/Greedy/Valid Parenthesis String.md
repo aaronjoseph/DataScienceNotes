@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - greedy
 problem_number: 678
 problem_url: \"https://leetcode.com/problems/valid-parenthesis-string/\"
 difficulty: "Medium"

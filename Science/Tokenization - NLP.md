@@ -1,3 +1,8 @@
+---
+tags:
+  - search-eng
+---
+
 > [!note] Main note
 > [[Tokenization]] is the fuller, reviewed note on this topic and lists `Tokenization - NLP` as an alias. This page keeps the original summary; see [[Tokenization#Subword Tokenizers for Transformers|subword tokenizers]] for how Transformer models split text.
 

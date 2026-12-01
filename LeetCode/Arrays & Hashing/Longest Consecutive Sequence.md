@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - arrays-hashing
 problem_number: 128
 problem_url: \"https://leetcode.com/problems/longest-consecutive-sequence/\"
 difficulty: "Medium"

@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - 2d-dp
 problem_number: 329
 problem_url: \"https://leetcode.com/problems/longest-increasing-path-in-a-matrix/\"
 difficulty: "Hard"

@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 <a href ="https://arxiv.org/pdf/1406.2661.pdf">Original_Paper</a>
 
 Adversarial Process - supporting of conflicting one side positions, typically with rewards for prevaling in the outcome 

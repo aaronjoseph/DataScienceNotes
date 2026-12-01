@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - backtracking
 problem_number: 17
 problem_url: \"https://leetcode.com/problems/letter-combinations-of-a-phone-number/\"
 difficulty: "Medium"

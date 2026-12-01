@@ -2,8 +2,8 @@
 note_type: concept
 search_stage: serving
 tags:
+  - devops
   - gcp
-  - search-eng
 ---
 
 Cloud Build executes a build as a series of containerized steps. Use it to turn a source revision into tested, versioned artifacts, then connect those artifacts to an explicit deployment process.[^overview]

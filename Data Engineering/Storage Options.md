@@ -1,3 +1,10 @@
+---
+tags:
+  - system-design
+  - data-engineering
+  - databases
+---
+
 ## Choosing the right DB
 
  Type | Cloud Storage | Cloud SQL | Datastore | Bigtable | BigQuery

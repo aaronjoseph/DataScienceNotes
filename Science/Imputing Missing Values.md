@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 > Imputing means `fill in`
 
 Algorithms such as XGBoost will not require imputation as it can handle missing values. LightGBM have options to ignore them (use_missing = false) 

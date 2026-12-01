@@ -2,8 +2,10 @@
 note_type: concept
 search_stage: serving
 tags:
-  - "system-design"
-  - "search-eng"
+  - system-design
+  - hld
+  - distributed-systems
+  - search-eng
 ---
 ## Interview Question and Recollection
 

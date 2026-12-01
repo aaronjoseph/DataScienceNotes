@@ -1,6 +1,7 @@
 ---
 tags:
-  - "ds-foundations"
+  - ds-foundations
+  - search-eng
 ---
 
 The only difference in classification is the similarity score formula. With log loss, each residual is $r_i = y_i - p_i$, where $p_i$ is the previous predicted probability, and the Hessian is $p_i(1 - p_i)$:

@@ -4,7 +4,8 @@ aliases:
   - TypeSafe Jev
   - System One Model
 tags:
-  - "ai-engineering"
+  - search-eng
+  - ai-engineering
 ---
 
 System One models are a class of AI models introduced by TypeSafe AI in September 2026. They read natural-language input and return **typed decisions with probabilities** instead of generated text. Jev is the first model in the class.[^blog][^docs-s1]

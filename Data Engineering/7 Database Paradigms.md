@@ -1,3 +1,10 @@
+---
+tags:
+  - system-design
+  - data-engineering
+  - databases
+---
+
 There are 7 types of databases
 
 ![[Databases.pdf]]

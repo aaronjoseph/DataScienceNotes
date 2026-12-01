@@ -1,7 +1,7 @@
 ---
 tags:
-  - "clustering"
-  - "ds-foundations"
+  - ds-foundations
+  - clustering
 ---
 
 Unsupervised learning involves no labeled examples for training of the model.

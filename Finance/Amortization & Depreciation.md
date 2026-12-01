@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Depreciation and amortisation spread the cost of a long-lived asset over the years in which it is used, instead of expensing it all at purchase. Depreciation applies to tangible fixed assets; amortisation applies to intangible assets. Both are non-cash expenses on the [[P&L Statement]]: the cash left when the asset was bought.[^sec-guide] They also reduce taxable profit, although tax depreciation rules can differ from the accounting rules.

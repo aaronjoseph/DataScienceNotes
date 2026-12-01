@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Shareholders' equity, also called book value or net worth, is what remains when [[Liabilities - Balance Sheet|liabilities]] are subtracted from [[Assets - Balance Sheet|assets]]. It equals the amount owners invested plus the earnings the company has kept since it started.[^sec-guide]

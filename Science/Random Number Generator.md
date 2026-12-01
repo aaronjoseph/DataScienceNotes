@@ -1,6 +1,6 @@
 ---
 tags:
-  - "sim"
+  - ds-foundations
 ---
 ## Unif(0,1) PRN
 - It is a deterministic algorithm

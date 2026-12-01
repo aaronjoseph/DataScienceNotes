@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - trees
 problem_number: 543
 problem_url: \"https://leetcode.com/problems/diameter-of-binary-tree/\"
 difficulty: "Easy"

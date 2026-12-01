@@ -1,6 +1,7 @@
 ---
 tags:
-  - "ds-foundations"
+  - ds-foundations
+  - search-eng
 ---
 
 Convolutional networks (CNNs) are neural networks that use convolution in place of general matrix multiplication in at least one of their layers. They are specialised for data with a known grid-like topology: time series as a 1-D grid of samples, and images as a 2-D grid of pixels.[^goodfellow]

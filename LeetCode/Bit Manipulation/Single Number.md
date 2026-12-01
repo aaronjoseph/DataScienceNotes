@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - bit-manipulation
 problem_number: 136
 problem_url: \"https://leetcode.com/problems/single-number/\"
 difficulty: "Easy"

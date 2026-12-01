@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Inventory turnover shows how many times a company sells through its average inventory in a period. A product in high demand leaves the warehouse quickly, which pushes the ratio up. It is one of the [[Operating Ratios]].

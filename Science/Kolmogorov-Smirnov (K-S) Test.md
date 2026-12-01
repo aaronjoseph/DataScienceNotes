@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 The **Kolmogorov-Smirnov (K-S) Test** is a non-parametric statistical method used to compare a sample distribution with a reference probability distribution or to compare two sample distributions. It assesses the similarity between distributions without assuming a specific form for them.
 
 ## Types of Kolmogorov-Smirnov Tests

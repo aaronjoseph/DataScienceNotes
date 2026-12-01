@@ -1,7 +1,7 @@
 ---
 tags:
-  - "sim"
-  - "ds-foundations"
+  - ds-foundations
+  - search-eng
 ---
 
 Reference formulae for integration, the inverse of differentiation covered in [[Calculus]]. In data science, integrals give probabilities from a [[Probability Density Function]] and expectations of continuous random variables. When no closed form exists, they are approximated numerically, for example by Riemann sums or [[Monte-Carlo Simulation]].

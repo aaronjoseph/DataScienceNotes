@@ -1,7 +1,7 @@
 ---
 tags:
-  - lld
   - system-design
+  - lld
 ---
 
 This note covers the low-level design (LLD) of a **Pizza Pricing System** using the **Decorator pattern** paired with dedicated **Rule Validation** and **Tax Calculation** layers. It addresses both the base pricing problem (base pizza + toppings with non-linear serving costs, mutual exclusions, and dynamic tax modifiers) and the size-based follow-up (size-dependent serving caps, topping eligibility, and size-scaled topping prices).

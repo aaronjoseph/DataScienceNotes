@@ -1,3 +1,8 @@
+---
+tags:
+  - interview-prep
+---
+
 The potential answer to this question are 
 
 ---

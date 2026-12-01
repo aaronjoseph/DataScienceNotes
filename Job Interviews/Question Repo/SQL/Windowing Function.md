@@ -1,3 +1,9 @@
+---
+tags:
+  - sql
+  - interview-prep
+---
+
 Windowing Function can be used on 
 
 Aggeration - Avg, Sum, Sum, Min, Max etc

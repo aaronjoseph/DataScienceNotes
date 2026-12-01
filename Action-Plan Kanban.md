@@ -312,36 +312,35 @@ related:
 	Graphs · Medium
 
 
-## System Design Backlog
+## HLD
 
 - [x] **V1 · Ch 01** — [[System_Design - HLD/Web Application Scaling|Scaling from a single server]]
 	Related: [[Horizontal & Vertical Scaling]] @{2026-10-01}
 - [x] **V1 · Ch 02** — Capacity estimation
 - [x] **V1 · Ch 03** — Interview structure
-- [x] **V1 · Ch 04** — Rate limiting
+- [x] **V1 · Ch 04** — [[System_Design - HLD/Rate Limiter|Rate limiting]]
 - [ ] **V1 · Ch 05** — [[System_Design - HLD/Consistent Hashing|Consistent hashing]]
 	Related: [[Database Sharding]]
 - [ ] **V1 · Ch 06** — Key-value storage
 - [ ] **V1 · Ch 07** — Distributed unique identifiers
 - [ ] **V1 · Ch 08** — Short URLs
 - [ ] **V1 · Ch 09** — Web crawling
-- [ ] **V1 · Ch 10** — Notifications
-- [ ] **V1 · Ch 11** — News feeds
+- [ ] **V1 · Ch 10** — [[System_Design - HLD/Notification Service|Notifications]]
+- [ ] **V1 · Ch 11** — [[System_Design - HLD/Social Media Feed|News feeds]]
 - [ ] **V1 · Ch 12** — Chat
 - [ ] **V1 · Ch 13** — Search autocomplete
 - [ ] **V1 · Ch 14** — YouTube architecture
-- [ ] **V1 · Ch 15** — Google Drive architecture
-	Related: [[System_Design - HLD/File Storage System]]
+- [ ] **V1 · Ch 15** — [[System_Design - HLD/File Storage System|Google Drive architecture]]
 - [ ] **V1 · Ch 16** — Further learning
 - [ ] **V2 · Ch 01** — Proximity lookup
 - [ ] **V2 · Ch 02** — Nearby-friend discovery
 - [ ] **V2 · Ch 03** — Maps and navigation
 - [ ] **V2 · Ch 04** — Distributed queues
-- [ ] **V2 · Ch 05** — Metrics collection and monitoring
+	Related: [[Kafka]], [[RabbitMQ]]
+- [ ] **V2 · Ch 05** — [[System_Design - HLD/Metrics Logging and Monitoring System|Metrics collection and monitoring]]
 	Related: [[Monitoring - MLOPS]]
 - [ ] **V2 · Ch 06** — Ad-click aggregation
-- [ ] **V2 · Ch 07** — Hotel bookings
-	Related: [[System_Design - HLD/Accommodation Booking System]]
+- [ ] **V2 · Ch 07** — [[System_Design - HLD/Accommodation Booking System|Hotel bookings]]
 - [ ] **V2 · Ch 08** — Distributed email
 - [ ] **V2 · Ch 09** — S3-style object storage
 	Related: [[System_Design - HLD/File Storage System]]
@@ -349,38 +348,18 @@ related:
 - [ ] **V2 · Ch 11** — Payments
 - [ ] **V2 · Ch 12** — Digital wallets
 - [ ] **V2 · Ch 13** — Stock trading exchange
-
-
-## HLD
-
-- [ ] [[System_Design - HLD/Notification Service|Notification Service]]
-	Messaging · Delivery semantics, retries, DLQ, Saga vs 2PC
 - [ ] [[System_Design - HLD/Kafka Consumer Lag Debugging|Kafka Consumer Lag Debugging]]
 	Debugging · 100K → 500K events/sec, indexing, partitions, batching
 - [ ] [[System_Design - HLD/Order Management System|Order Management System]]
 	Commerce · Inventory holds, payment consistency, schema, refunds
 - [ ] [[System_Design - HLD/Order State Orchestration and Live Tracking|Order State Orchestration and Live Tracking]]
 	Real-time · Order state machine, Saga compensation, WebSockets, consistent hashing
-- [ ] [[System_Design - HLD/Metrics Logging and Monitoring System|Metrics Logging and Monitoring System]]
-	Observability · Kafka buffer, hot TSDB vs cold object storage, query layer
-- [ ] [[System_Design - HLD/Rate Limiter|Rate Limiter]]
-	Traffic Control · 5 algorithms, Redis Lua atomic scripts, multi-region
 - [ ] [[System_Design - HLD/Collaborative Document Editor|Collaborative Document Editor]]
 	Real-time · WebSockets vs SSE, OT vs CRDT vs Diff Sync, snapshotting
 - [ ] [[System_Design - HLD/Quick-Commerce Surge Architecture|Quick-Commerce Surge Architecture]]
 	Scale · Dark-store locality, peak surge isolation, load leveling, degradation
 - [ ] [[System_Design - HLD/Distributed Job Scheduler|Distributed Job Scheduler]]
 	Scheduling · Cron/delayed jobs, SKIP LOCKED leasing, fencing tokens, retries
-- [ ] [[System_Design - HLD/Social Media Feed|Social Media Feed]]
-	Feeds · Social graph, hybrid fan-out, cursor vs offset pagination
-- [ ] [[System_Design - HLD/Consistent Hashing|Consistent Hashing]]
-	Infrastructure · Hash ring, virtual nodes, hot-key limits
-- [ ] [[System_Design - HLD/Web Application Scaling|Web Application Scaling]]
-	Scale · Horizontal scaling, stateless tiers, caching, DB replication
-- [ ] [[System_Design - HLD/File Storage System|File Storage System]]
-	Storage · Chunking, deduplication, metadata sync, object storage
-- [ ] [[System_Design - HLD/Accommodation Booking System|Accommodation Booking System]]
-	Commerce · Overlap exclusion constraints, manual capture, Saga holds
 - [ ] [[System_Design - HLD/Vector Database|Vector Database]]
 	Search & AI · HNSW/IVF/PQ indexing, query execution, reranking
 - [ ] [[System_Design - HLD/Vector Search Scaling|Vector Search Scaling]]
@@ -435,6 +414,6 @@ related:
 
 %% kanban:settings
 ```
-{"kanban-plugin":"board","list-collapse":[false,false,false,false,false],"show-checkboxes":true}
+{"kanban-plugin":"board","list-collapse":[false,false,false,false],"show-checkboxes":true}
 ```
 %%

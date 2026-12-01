@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - greedy
 problem_number: 53
 problem_url: \"https://leetcode.com/problems/maximum-subarray/\"
 difficulty: "Medium"

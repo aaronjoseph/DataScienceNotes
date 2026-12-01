@@ -1,6 +1,6 @@
 ---
 tags:
-  - "search-eng"
+  - search-eng
 ---
 
 ## Meaning

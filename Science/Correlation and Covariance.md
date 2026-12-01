@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 ### Formulae for 
 - Correlation - [[Kendall's Tau]], [[Spearman Correlation]]
 - Covariance

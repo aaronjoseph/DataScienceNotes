@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 Normal distribution is useful since it mimics many natural phenomena. 
 It is also referred to as `Gausian Distribution`. The shape of the curve is like a bell and the extreme values at the tail not likely to occur
 

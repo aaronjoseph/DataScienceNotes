@@ -1,3 +1,8 @@
+---
+tags:
+  - interview-prep
+---
+
 # Pointers
 - Have to convery how your qualification meet employers need
 - Find out what is the `employers need`

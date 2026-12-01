@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 ### Sequential Models
 
 To develop sequential model in Keras

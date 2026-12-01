@@ -1,3 +1,9 @@
+---
+tags:
+  - sql
+  - interview-prep
+---
+
 - Given Table A & B with a single Column ID
 
 Table A | Table B

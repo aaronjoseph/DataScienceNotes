@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - trees
 problem_number: 199
 problem_url: \"https://leetcode.com/problems/binary-tree-right-side-view/\"
 difficulty: "Medium"

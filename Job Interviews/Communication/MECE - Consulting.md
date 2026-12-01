@@ -1,3 +1,8 @@
+---
+tags:
+  - interview-prep
+---
+
 ## MECE | Consulting
 
 MECE principle

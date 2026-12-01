@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - trees
 problem_number: 230
 problem_url: \"https://leetcode.com/problems/kth-smallest-element-in-a-bst/\"
 difficulty: "Medium"

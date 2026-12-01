@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Financial accounting produces and communicates financial information for **external users** (investors, lenders, regulators) so that they can make decisions about the organisation. Management accounting, by contrast, serves internal decision-makers.

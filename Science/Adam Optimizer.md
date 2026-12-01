@@ -1,6 +1,7 @@
 ---
 tags:
-  - "ds-foundations"
+  - ds-foundations
+  - search-eng
 ---
 
 Adam (adaptive moment estimation; Kingma and Ba, 2015) combines a momentum-like moving average of gradients with RMSProp-style per-parameter scaling, and corrects both averages for their start-up bias.[^kingma]

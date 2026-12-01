@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 An annual report is published after the end of each financial year. It combines management's narrative with the audited financial statements, and it is stage I of the author's [[Stock Selection Methodology]]. US-listed companies file the equivalent Form 10-K with the SEC.

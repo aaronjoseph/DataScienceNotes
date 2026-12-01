@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - tries
 problem_number: 208
 problem_url: \"https://leetcode.com/problems/implement-trie-prefix-tree/\"
 difficulty: "Medium"

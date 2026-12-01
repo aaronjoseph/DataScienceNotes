@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - 2d-dp
 problem_number: 115
 problem_url: \"https://leetcode.com/problems/distinct-subsequences/\"
 difficulty: "Hard"

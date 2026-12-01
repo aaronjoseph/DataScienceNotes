@@ -1,6 +1,7 @@
 ---
 tags:
-  - "ds-foundations"
+  - ds-foundations
+  - search-eng
 ---
 
 Adagrad and RMSProp give every parameter its own effective learning rate by dividing the gradient by a running measure of that parameter's past gradient magnitudes. Adagrad accumulates all past squared gradients; RMSProp keeps an exponentially decaying average so the step size does not shrink indefinitely.

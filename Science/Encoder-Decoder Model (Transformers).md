@@ -2,7 +2,9 @@
 note_type: concept
 search_stage: foundations
 tags:
-  - "search-eng"
+  - ds-foundations
+  - search-eng
+  - ai-engineering
 ---
 
 An encoder–decoder [[Transformers|Transformer]] maps an input sequence to a different output sequence. The **encoder** reads the whole input bidirectionally and produces one vector per input token. The **decoder** generates the output one token at a time, using causal self-attention over what it has produced and cross-attention over the encoder's vectors. The original Transformer used this design for [[Machine Translation|translation]].[^aiayn]

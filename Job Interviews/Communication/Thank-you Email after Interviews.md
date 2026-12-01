@@ -1,3 +1,8 @@
+---
+tags:
+  - interview-prep
+---
+
 # Important Factors
 - Speed | You want to send a thank-you note as quickly as possible following your interview.Speed indicates interest. Lack of speed usually indicates lack of interest.
 - Thoughtfulness |  Be specific and thoughtful. It is typically most effective to express thanks as well as your feelings about the position while still fresh in your mind. This makes it easier for you to pinpoint specific remarks you discussed.

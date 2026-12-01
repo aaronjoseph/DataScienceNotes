@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Risk parity is a portfolio allocation approach that sizes positions so that each asset class contributes a similar share of the portfolio's **risk**, instead of a similar share of its capital. In a traditional 60/40 portfolio, most of the risk comes from equities because they are far more volatile than bonds; risk parity gives low-volatility assets a bigger weight to balance this.

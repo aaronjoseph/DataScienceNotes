@@ -1,3 +1,9 @@
+---
+tags:
+  - sql
+  - interview-prep
+---
+
 Offset fetch clause implements paging. It returns a page of results from the dataset
 
 ```sql

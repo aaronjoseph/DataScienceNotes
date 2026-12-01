@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Non-current (long-term) liabilities are obligations due **more than one year** after the balance-sheet date.[^sec-guide] The earlier version's first sentence said "within 365 days", which describes [[Current Liability|current liabilities]].

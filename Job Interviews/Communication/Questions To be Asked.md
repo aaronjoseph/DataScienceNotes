@@ -1,3 +1,8 @@
+---
+tags:
+  - interview-prep
+---
+
 - Whoever was to take this job, a year from now what specific should the person should have accomplied to be sucessful in their job
 
 1. [About the company]Based on the direction of the company, what do you think will be your greatest accomplishment in the next 3 years

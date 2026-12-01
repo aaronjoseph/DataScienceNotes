@@ -1,7 +1,7 @@
 ---
 tags:
-  - "leetcode"
-  - "binary-search"
+  - leetcode
+  - binary-search
 problem_number: 875
 difficulty: "Medium"
 pattern: "Binary search on the answer"

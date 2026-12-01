@@ -1,3 +1,8 @@
+---
+tags:
+  - programming
+---
+
 Grep is used for pattern matching within a file.
 Grep cannot search a binary & directory
 

@@ -1,7 +1,7 @@
 ---
 tags:
-  - "search-eng"
-  - "ds-foundations"
+  - ds-foundations
+  - search-eng
 ---
 
 ## Core Idea

@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - trees
 problem_number: 1448
 problem_url: \"https://leetcode.com/problems/count-good-nodes-in-binary-tree/\"
 difficulty: "Medium"

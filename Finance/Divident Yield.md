@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 The dividend yield shows how much a company pays out in dividends each year relative to its share price, expressed as a percentage.

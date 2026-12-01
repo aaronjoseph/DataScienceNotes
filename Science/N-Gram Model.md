@@ -1,3 +1,8 @@
+---
+tags:
+  - search-eng
+---
+
 `N-Gram` Contiguous sequence of 'n' items from a given sample text
 
 DNA Sequence - `AGCTTCGA`

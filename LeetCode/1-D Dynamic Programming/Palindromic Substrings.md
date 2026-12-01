@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - 1d-dp
 problem_number: 647
 problem_url: \"https://leetcode.com/problems/palindromic-substrings/\"
 difficulty: "Medium"

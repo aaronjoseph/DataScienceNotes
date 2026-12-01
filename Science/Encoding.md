@@ -1,6 +1,6 @@
 ---
 tags:
-  - "search-eng"
+  - search-eng
 ---
 
 ## Represent Categories Without Inventing Meaning

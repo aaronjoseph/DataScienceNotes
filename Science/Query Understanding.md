@@ -2,7 +2,7 @@
 note_type: concept
 search_stage: query_understanding
 tags:
-  - "search-eng"
+  - search-eng
 ---
 
 ## Purpose

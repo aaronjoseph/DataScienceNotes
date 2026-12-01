@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 - T Distributed Stocastic Neighbour Embedding is an [[Unsupervised Learning|unsupervised learning algorithm]]
 - T-SNE is used for data exploration and visualizing high dimensional data. T-SNE gives an intuition about how the data is arranged in a high-dimensional space
 - The algorithm is non-Linear and adapts to the underlying data, performing different transformations on different regions

@@ -1,8 +1,7 @@
 ---
 tags:
-  - "clustering"
-  - "ds-foundations"
-  - "search-eng"
+  - ds-foundations
+  - clustering
 note_type: concept
 search_stage: foundations
 ---

@@ -1,3 +1,8 @@
+---
+tags:
+  - interview-prep
+---
+
 # Tips
 - Imagination > Reality 
 - Best Salesperson is not the best knowlegeable person

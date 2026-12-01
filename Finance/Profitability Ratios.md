@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Profitability ratios measure how well a company turns sales, assets and capital into profit. Profits fund expansion and dividends, so these ratios are central to judging the business and the competitiveness of its management.

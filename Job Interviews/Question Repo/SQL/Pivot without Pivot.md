@@ -1,3 +1,9 @@
+---
+tags:
+  - sql
+  - interview-prep
+---
+
 Suppose there are two columns
 Age Name
 25   Nitin

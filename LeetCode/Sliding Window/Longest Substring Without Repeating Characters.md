@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - sliding-window
 problem_number: 3
 problem_url: \"https://leetcode.com/problems/longest-substring-without-repeating-characters/\"
 difficulty: "Medium"

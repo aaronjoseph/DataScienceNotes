@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 Z-test is a statistical test for which the distribution of the test statistic under the null hypothesis can be approximated by a normal distribution
 
 

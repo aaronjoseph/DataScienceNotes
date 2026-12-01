@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 EBITDA is earnings before interest, tax, depreciation and amortisation: a measure of profit from core operations before financing costs, taxes and non-cash charges. The **EBITDA margin** expresses it as a share of operating revenue and is often read as a gauge of operating efficiency. It is one of the [[Profitability Ratios]].

@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - 2d-dp
 problem_number: 312
 problem_url: \"https://leetcode.com/problems/burst-balloons/\"
 difficulty: "Hard"

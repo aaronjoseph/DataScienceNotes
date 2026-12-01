@@ -3,7 +3,8 @@ aliases:
   - Discriminative vs Generative Models
   - Generative vs Discriminative Models
 tags:
-  - "ds-foundations"
+  - ds-foundations
+  - search-eng
 ---
 
 A classifier can be built in two ways. A **discriminative** model learns to predict the label from the input directly. A **generative** model learns how inputs are distributed within each class, then uses Bayes' rule to turn that into a prediction.

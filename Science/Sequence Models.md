@@ -1,3 +1,8 @@
+---
+tags:
+  - search-eng
+---
+
 A sequence model works with ordered data, where the position of each element carries meaning: words in a sentence, frames of audio, clicks in a session, or values in a [[Time Series|time series]]. The input, the output, or both can be sequences. Predicting the next item of a sequence is one common task, but classifying a whole sequence or translating one sequence into another are sequence modelling too.
 
 ## Model Criteria

@@ -1,6 +1,7 @@
 ---
 tags:
-  - "ds-foundations"
+  - ds-foundations
+  - search-eng
 ---
 
 Momentum accelerates [[Gradient Descent|gradient descent]] by accumulating past gradients into a velocity. Directions where the gradient is consistent build up speed, while directions where it keeps changing sign partly cancel.

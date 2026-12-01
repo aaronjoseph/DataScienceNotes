@@ -1,7 +1,7 @@
 ---
 tags:
-  - "leetcode"
-  - "binary-search"
+  - leetcode
+  - binary-search
 problem_number: 704
 problem_url: \"https://leetcode.com/problems/binary-search/\"
 difficulty: "Easy"

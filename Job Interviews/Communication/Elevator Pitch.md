@@ -1,3 +1,7 @@
+---
+tags:
+  - interview-prep
+---
 
 # Basic Elements of Elevator Pitch
 - Introduction for the benifit of others - Since the Interviewer may not know you

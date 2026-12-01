@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - heap-priority-queue
 problem_number: 703
 problem_url: \"https://leetcode.com/problems/kth-largest-element-in-a-stream/\"
 difficulty: "Easy"

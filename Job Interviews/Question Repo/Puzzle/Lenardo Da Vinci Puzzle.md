@@ -1,3 +1,8 @@
+---
+tags:
+  - interview-prep
+---
+
 For a 10 digit number which is autobiographical in nature - wherein digits start from 0 to 9 (index starts at 0) and 0 position value indicates the no of times 0 occurs in the sequence as so on.
 
 Answer Approach

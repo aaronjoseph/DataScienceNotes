@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 L1 and L2 Loss functions are used to minimize the error.
 
 L1 stands for Least Absolute Deviations - LAD

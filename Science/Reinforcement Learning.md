@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 MDPs form the base of it - [[Markov Decision Process]].
 
 ## Deep Q-Learning

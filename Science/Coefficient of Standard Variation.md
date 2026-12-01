@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 Coefficient of Variation:
 
 $$

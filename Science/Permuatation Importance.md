@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 ### Reasoning 
 Permutation importance is a type of [[Feature Importance]] method. It indicates a drop in score if a feature is replaced with randomly permuted values. 
 

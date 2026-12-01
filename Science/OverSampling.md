@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 - In Oversampling, the samples are increased for the minority class, so the numbers are close to the majority class
 
 ```py 

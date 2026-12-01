@@ -1,3 +1,11 @@
+---
+tags:
+  - system-design
+  - data-engineering
+  - databases
+  - sql
+---
+
 Difference between SQL and NoSQL
 
 SQL | NoSQL

@@ -1,6 +1,8 @@
 ---
 tags:
-  - "search-eng"
+  - system-design
+  - backend
+  - search-eng
 ---
 In system design interviews, **primitives** refer to fundamental components or building blocks used to construct complex systems. These are essential services or modules that provide specific functionalities, which can be combined and orchestrated to design scalable and efficient systems. Common primitives include:
 

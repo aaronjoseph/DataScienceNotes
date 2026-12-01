@@ -2,8 +2,10 @@
 note_type: concept
 search_stage: ranking
 tags:
+  - data-engineering
   - gcp
-  - search-eng
+  - ds-foundations
+  - mlops
 ---
 
 A feature store manages the values used by machine-learning models and the contracts around them: entity identity, feature definitions, timestamps, freshness, and retrieval. It connects [[Feature Engineering]] to training and serving; it does not automatically prevent leakage or make inconsistent transformations equivalent.

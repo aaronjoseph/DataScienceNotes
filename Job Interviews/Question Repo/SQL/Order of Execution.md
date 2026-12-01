@@ -1,3 +1,9 @@
+---
+tags:
+  - sql
+  - interview-prep
+---
+
 1. From
 2. Where
 3. Group By

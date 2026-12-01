@@ -1,6 +1,7 @@
 ---
 tags:
-  - "ds-foundations"
+  - ds-foundations
+  - search-eng
 ---
 
 Nesterov momentum, also called Nesterov accelerated gradient (NAG), modifies [[Momentum|classical momentum]] in one way: it evaluates the gradient at the point the velocity is about to carry the parameters to, instead of at the current point.

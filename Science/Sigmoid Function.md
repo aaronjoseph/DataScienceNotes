@@ -1,6 +1,7 @@
 ---
 tags:
-  - "ds-foundations"
+  - ds-foundations
+  - search-eng
 ---
 
 The sigmoid (logistic) function $\sigma(x)$ squashes any real number into the interval $(0, 1)$, so its output can be read as a probability. It is the standard output for binary classification and was historically a common hidden-layer activation. In deep hidden layers it has largely been replaced because it saturates.

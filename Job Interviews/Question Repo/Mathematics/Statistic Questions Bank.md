@@ -1,3 +1,9 @@
+---
+tags:
+  - ds-foundations
+  - interview-prep
+---
+
 ## Q1. What percentage of values lie between mean and 1 Standard Deviation (Both Positive & Negative)
 
 - `Major Concern` The answer is not ~68% if the data is non-gaussian

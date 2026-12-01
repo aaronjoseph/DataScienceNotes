@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - backtracking
 problem_number: 51
 problem_url: \"https://leetcode.com/problems/n-queens/\"
 difficulty: "Hard"

@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - advanced-graphs
 problem_number: 778
 problem_url: \"https://leetcode.com/problems/swim-in-rising-water/\"
 difficulty: "Hard"

@@ -1,3 +1,9 @@
+---
+tags:
+  - programming
+  - vim
+---
+
 ## Insert Mode
 
 There are set of functionalities that work in Insert mode.

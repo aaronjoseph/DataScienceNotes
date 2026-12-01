@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - arrays-hashing
 problem_number: 242
 problem_url: \"https://leetcode.com/problems/valid-anagram/\"
 difficulty: "Easy"

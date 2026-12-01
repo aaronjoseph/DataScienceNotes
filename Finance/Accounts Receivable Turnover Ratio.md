@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 The receivables turnover ratio shows how many times in a period the company collects its average receivables balance. It is one of the [[Operating Ratios]].

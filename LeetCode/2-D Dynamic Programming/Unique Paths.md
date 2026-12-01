@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - 2d-dp
 problem_number: 62
 problem_url: \"https://leetcode.com/problems/unique-paths/\"
 difficulty: "Medium"

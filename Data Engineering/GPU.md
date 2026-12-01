@@ -1,3 +1,9 @@
+---
+tags:
+  - programming
+  - ds-foundations
+---
+
 > GPUs aren't just fast because of parallelism, but also due to their bandwidth-optimized architecture
 
 **CPU vs GPU Memory Optimization**

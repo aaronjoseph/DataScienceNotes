@@ -1,3 +1,9 @@
+---
+tags:
+  - sql
+  - interview-prep
+---
+
 Stored procedure is a prepared SQL statement that can be used again and again.
 
 ```sql

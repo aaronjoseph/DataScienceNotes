@@ -1,6 +1,7 @@
 ---
 tags:
-  - "ds-foundations"
+  - ds-foundations
+  - search-eng
 ---
 
 The hyperbolic tangent, $\tanh$, is a rescaled [[Sigmoid Function|sigmoid]] that maps real numbers into $(-1, 1)$. Because its output is zero-centred, it is generally preferred to the sigmoid for hidden layers, but it still saturates.

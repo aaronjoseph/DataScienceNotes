@@ -1,3 +1,8 @@
+---
+tags:
+  - interview-prep
+---
+
 ### Important Factors to convey
 
 - High‐lighting what you have learned 

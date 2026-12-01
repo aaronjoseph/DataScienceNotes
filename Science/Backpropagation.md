@@ -1,6 +1,7 @@
 ---
 tags:
-  - "ds-foundations"
+  - ds-foundations
+  - search-eng
 ---
 
 Backpropagation computes the gradient of a scalar loss with respect to every weight in a neural network by applying the chain rule backwards, from the loss to the inputs. It is reverse-mode automatic differentiation applied to the training loss.[^baydin] Together with an optimiser such as [[Gradient Descent]], it is how neural networks are trained.

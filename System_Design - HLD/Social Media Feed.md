@@ -1,6 +1,9 @@
 ---
 tags:
   - system-design
+  - hld
+  - distributed-systems
+  - databases
 ---
 
 ## Problem Statement

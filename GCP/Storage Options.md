@@ -2,8 +2,10 @@
 note_type: concept
 search_stage: foundations
 tags:
+  - system-design
+  - data-engineering
+  - databases
   - gcp
-  - search-eng
 ---
 
 Choose storage by its access contract: what is read or written together, how quickly it must respond, and what consistency and recovery the application requires. “Structured versus unstructured” is useful vocabulary, but it is too coarse to select a service on its own.

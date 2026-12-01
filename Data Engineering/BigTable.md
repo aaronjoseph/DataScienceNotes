@@ -1,3 +1,11 @@
+---
+tags:
+  - system-design
+  - data-engineering
+  - distributed-systems
+  - databases
+---
+
 BigTable was developed to handle query request with very high throughput. 
 
 - Columnar NoSQL Database

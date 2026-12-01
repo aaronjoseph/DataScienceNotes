@@ -1,6 +1,6 @@
 ---
 tags:
-  - "ds-foundations"
+  - ds-foundations
 ---
 
 Bagging meta-estimator is scikit-learn's general implementation of [[Bagging]]; it can be used for both classification and regression. The steps followed are

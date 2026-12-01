@@ -6,7 +6,8 @@ aliases:
 note_type: concept
 search_stage: serving
 tags:
-  - search-eng
+  - backend
+  - devops
 ---
 
 A **feature flag**, also called a **feature toggle**, is a switch that lets an application choose which behaviour to use. It can enable a feature for everyone, selected users, or a gradually increasing audience.[^azure]

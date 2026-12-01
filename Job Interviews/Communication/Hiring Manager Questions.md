@@ -1,3 +1,8 @@
+---
+tags:
+  - interview-prep
+---
+
 1. What is the history of this position?
 2. What about this position is most important? How does it support management and serve direct reports?
 3. What would you want to see me accomplish in the first six months?

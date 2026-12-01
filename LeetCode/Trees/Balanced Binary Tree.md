@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - trees
 problem_number: 110
 problem_url: \"https://leetcode.com/problems/balanced-binary-tree/\"
 difficulty: "Easy"

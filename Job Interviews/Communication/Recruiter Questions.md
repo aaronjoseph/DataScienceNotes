@@ -1,3 +1,8 @@
+---
+tags:
+  - interview-prep
+---
+
 - Why is the position open?
 - Have you filled it internally?
 - How big is the team ?

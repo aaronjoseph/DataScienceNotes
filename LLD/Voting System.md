@@ -1,7 +1,7 @@
 ---
 tags:
-  - lld
   - system-design
+  - lld
 ---
 
 This note covers the low-level design (LLD) and relational database architecture for a **multi-tenant Voting System** with strict per-question access control, single-select and multi-select ballots, explicit voting time windows, and creator-only post-expiry archival.

@@ -1,6 +1,7 @@
 ---
 tags:
-  - "ds-foundations"
+  - ds-foundations
+  - search-eng
 ---
 
 A Markov decision process (MDP) is a mathematical framework for sequential decision-making in which outcomes are partly random and partly under the control of a decision maker. MDPs are the standard setting for dynamic programming and [[Reinforcement Learning|reinforcement learning]] (RL).

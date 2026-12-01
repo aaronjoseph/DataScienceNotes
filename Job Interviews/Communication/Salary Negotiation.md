@@ -1,3 +1,8 @@
+---
+tags:
+  - interview-prep
+---
+
 # Rules
 1. Timing - Your value increase as you go through the interview process, the more value is placed over you
 	1. Hence, it is important not to stick to a specific number at the start of the interview, if at all, give your current salary if required to avoid getting washed out when salary filteration is being done or Say it is negotiable

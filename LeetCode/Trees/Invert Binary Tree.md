@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - trees
 problem_number: 226
 problem_url: \"https://leetcode.com/problems/invert-binary-tree/\"
 difficulty: "Easy"

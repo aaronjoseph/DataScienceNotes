@@ -2,8 +2,10 @@
 note_type: concept
 search_stage: foundations
 tags:
+  - system-design
+  - data-engineering
+  - distributed-systems
   - gcp
-  - search-eng
 ---
 
 The Google File System (GFS) is a distributed filesystem described by Sanjay Ghemawat, Howard Gobioff, and Shun-Tak Leung in their 2003 paper. Read it as a historical systems design: its workload assumptions explain its architecture, but it is not the current public API contract of [[Cloud Storage]] or [[BigQuery]].[^paper]

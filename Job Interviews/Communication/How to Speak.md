@@ -1,3 +1,8 @@
+---
+tags:
+  - interview-prep
+---
+
 ### Base Requirements
 
 - Sincerity is required

@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - two-pointers
 problem_number: 167
 problem_url: \"https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/\"
 difficulty: "Medium"

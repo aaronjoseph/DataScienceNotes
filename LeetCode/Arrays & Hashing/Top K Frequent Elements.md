@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - arrays-hashing
 problem_number: 347
 problem_url: \"https://leetcode.com/problems/top-k-frequent-elements/\"
 difficulty: "Medium"

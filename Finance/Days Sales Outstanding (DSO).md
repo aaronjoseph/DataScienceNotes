@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Days sales outstanding (DSO) is the average number of days a company takes to collect payment after a sale. It converts the [[Accounts Receivable Turnover Ratio]] into days.

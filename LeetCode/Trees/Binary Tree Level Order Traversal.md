@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - trees
 problem_number: 102
 problem_url: \"https://leetcode.com/problems/binary-tree-level-order-traversal/\"
 difficulty: "Medium"

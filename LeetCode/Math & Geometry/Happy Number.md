@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - math-geometry
 problem_number: 202
 problem_url: \"https://leetcode.com/problems/happy-number/\"
 difficulty: "Easy"

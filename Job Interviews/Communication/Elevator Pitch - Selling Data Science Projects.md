@@ -1,3 +1,8 @@
+---
+tags:
+  - interview-prep
+---
+
 [[Eisenhower Decision Matrix]]
 [[Simon Sinek Process]]
 [[Interview - Introduce Yourself]]

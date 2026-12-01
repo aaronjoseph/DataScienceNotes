@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Gross profit is what remains of revenue after the direct costs of producing the goods or services sold. It does not yet deduct selling and administrative costs, research, depreciation of non-production assets, interest or tax.[^sec-guide]

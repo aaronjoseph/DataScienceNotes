@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - math-geometry
 problem_number: 43
 problem_url: \"https://leetcode.com/problems/multiply-strings/\"
 difficulty: "Medium"

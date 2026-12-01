@@ -3,7 +3,7 @@ aliases: ["Information Retreival"]
 note_type: concept
 search_stage: foundations
 tags:
-  - "search-eng"
+  - search-eng
 ---
 
 ## Overview

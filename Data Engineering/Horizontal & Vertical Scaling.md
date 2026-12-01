@@ -1,6 +1,9 @@
 ---
 tags:
-  - "search-eng"
+  - system-design
+  - backend
+  - distributed-systems
+  - search-eng
 ---
 In DevOps or MLOps, there is always a need to increase the compute capability of the deployed system. This leads to two options
 

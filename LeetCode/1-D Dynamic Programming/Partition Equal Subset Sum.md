@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - 1d-dp
 problem_number: 416
 problem_url: \"https://leetcode.com/problems/partition-equal-subset-sum/\"
 difficulty: "Medium"

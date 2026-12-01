@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 <a href ="https://www.youtube.com/watch?v=DEuvGh4ZwaY&feature=youtu.be"> Link</a>
 [[Churn Analysis]]
 

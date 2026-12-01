@@ -1,3 +1,8 @@
+---
+tags:
+  - programming
+---
+
 Xargs allows you to execute to pass standard input as an argument to another commands.
 It is more of a piping command. Xargs are sometimes faster than exec command
 **Command 1 | xargs command 2** `Herein command 1 can be fed into command 2`

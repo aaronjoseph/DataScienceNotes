@@ -2,8 +2,10 @@
 note_type: concept
 search_stage: evaluation
 tags:
+  - data-engineering
+  - databases
+  - sql
   - gcp
-  - search-eng
 ---
 
 These examples use **BigQuery GoogleSQL**. Begin with the intended row grain and answer, then optimize the physical query. The examples are illustrative and were not executed against a cloud project.

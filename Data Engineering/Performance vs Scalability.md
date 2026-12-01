@@ -1,6 +1,8 @@
 ---
 tags:
-  - "search-eng"
+  - system-design
+  - backend
+  - search-eng
 ---
 A service is **scalable** if it results in increased **performance** in a manner proportional to resources added. Generally, increasing performance means serving more units of work, but it can also be to handle larger units of work, such as when datasets grow.
 

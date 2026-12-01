@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 Consider the 3 output probabilities
 
 0.45, 0.45, 0.9

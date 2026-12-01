@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - arrays-hashing
 problem_number: 36
 problem_url: \"https://leetcode.com/problems/valid-sudoku/\"
 difficulty: "Medium"

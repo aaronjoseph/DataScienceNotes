@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 The PEG ratio adjusts the [[Price to Earnings Ratio|P/E ratio]] for expected earnings growth, so that a fast-growing company with a high P/E is not automatically labelled expensive.

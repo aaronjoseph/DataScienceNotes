@@ -1,7 +1,7 @@
 ---
 tags:
-  - lld
   - system-design
+  - lld
 ---
 
 This note covers the low-level design (LLD) and PostgreSQL database architecture for a **Railway Train Search and Seat Booking System**, focusing on directional intermediate-station search, segment-level seat allocation, special reserved passenger quotas, and an extensible coupon/discount engine.

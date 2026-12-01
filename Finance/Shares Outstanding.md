@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Shares outstanding are the company's shares currently held by all its investors: the public, institutional investors, and company officers and insiders (including restricted shares). Shares the company has bought back and holds as treasury stock are not outstanding. They are reported in the equity section of the balance sheet, often under a heading such as capital stock.

@@ -1,3 +1,8 @@
+---
+tags:
+  - interview-prep
+---
+
 ## Types of Feedbacks
 
 - Good feedback is always specific

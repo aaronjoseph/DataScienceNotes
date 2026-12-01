@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - two-pointers
 problem_number: 15
 problem_url: \"https://leetcode.com/problems/3sum/\"
 difficulty: "Medium"

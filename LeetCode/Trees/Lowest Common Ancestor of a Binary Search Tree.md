@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - trees
 problem_number: 235
 problem_url: \"https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/\"
 difficulty: "Medium"

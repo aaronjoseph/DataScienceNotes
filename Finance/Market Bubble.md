@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 A market bubble is a period when asset prices rise far above what fundamentals justify, driven by optimism and speculation, and later fall sharply. This note collects warning signs; it is not a forecasting method.

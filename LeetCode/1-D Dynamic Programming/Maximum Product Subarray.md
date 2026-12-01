@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - 1d-dp
 problem_number: 152
 problem_url: \"https://leetcode.com/problems/maximum-product-subarray/\"
 difficulty: "Medium"

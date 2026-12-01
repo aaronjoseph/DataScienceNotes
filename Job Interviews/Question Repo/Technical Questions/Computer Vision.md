@@ -1,3 +1,9 @@
+---
+tags:
+  - ds-foundations
+  - interview-prep
+---
+
 - Model Training of CNN architecture
 - Practical knowledge of Neural Network
 - CNN Based architectures and model inference hardware devices

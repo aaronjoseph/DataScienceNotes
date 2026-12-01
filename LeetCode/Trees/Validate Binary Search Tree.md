@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - trees
 problem_number: 98
 problem_url: \"https://leetcode.com/problems/validate-binary-search-tree/\"
 difficulty: "Medium"

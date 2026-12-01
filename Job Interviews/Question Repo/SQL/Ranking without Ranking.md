@@ -1,3 +1,8 @@
+---
+tags:
+  - sql
+  - interview-prep
+---
 
 You have to create one more column in predefined table with Name, Id,Department, and Salary.Now you have to create new column with Rank in it partition by Department
 

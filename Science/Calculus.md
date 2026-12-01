@@ -1,7 +1,7 @@
 ---
 tags:
-  - "sim"
-  - "ds-foundations"
+  - ds-foundations
+  - search-eng
 ---
 
 Reference formulae for single-variable differential calculus, numerical root finding, and a simulation formula. The derivative rules here underlie the gradients used to train models; see [[Gradient Descent]].

@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Financial ratios turn raw figures from the [[Balance Sheet]], [[P&L Statement]] and [[Cash Flow Statement]] into comparable measures. They can be loosely grouped into four categories:

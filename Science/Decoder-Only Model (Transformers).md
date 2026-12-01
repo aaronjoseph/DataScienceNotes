@@ -2,7 +2,9 @@
 note_type: concept
 search_stage: foundations
 tags:
-  - "search-eng"
+  - ds-foundations
+  - search-eng
+  - ai-engineering
 ---
 
 A decoder-only [[Transformers|Transformer]] is a stack of Transformer layers whose self-attention is **causal**: the token at position $t$ can use earlier tokens but not later ones. It is trained to predict the next token, and it generates text by repeatedly predicting a token, appending it, and predicting again. GPT-style [[Language Model|language models]] and most chat assistants use this design. It supports text continuation, chat, code, and many other sequence tasks; it is not limited to translation.[^hf-arch]

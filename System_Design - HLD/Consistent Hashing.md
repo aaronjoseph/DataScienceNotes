@@ -3,6 +3,8 @@ note_type: concept
 search_stage: serving
 tags:
   - system-design
+  - hld
+  - distributed-systems
   - search-eng
 ---
 
@@ -10,43 +12,36 @@ tags:
 
 **Consistent hashing assigns keys to servers so that adding or removing a server changes only part of the assignment.** This is useful for distributed caches and [[Database Sharding|sharded storage]] whose membership changes.[^lecture]
 
-Study companion for Alex Xu’s *System Design Interview*, Volume 1, Chapter 5, “Design Consistent Hashing”. The official chapter reference list confirms the topic.[^chapter] The full chapter was unavailable during preparation; these explanations use its linked primary sources and original examples, rather than claiming to reproduce every chapter detail.
+Back to [[Action-Plan Kanban#HLD|HLD]].
 
-Back to [[Action-Plan Kanban#System Design Backlog|System Design Backlog]].
+## The Problem: Modulo Hashing Breaks When Servers Change
 
-## Start with three cache servers
+Imagine you have **3 cache servers** (`A`, `B`, `C`) storing product pages. When a request arrives for `product_10`, your router needs a fast, deterministic rule to know which server holds it without asking all 3 servers.
 
-Imagine product descriptions cached on servers A, B, and C. A request should find its cache owner without asking every server.
-
-A simple approach hashes the product key and takes the remainder after division by the server count.[^lecture] Define $k$ as the key, $h$ as a stable hash function, and $n$ as the server count:
+The simplest approach hashes the key into an integer and takes the remainder modulo the number of servers $N$:[^lecture]
 
 $$
-\operatorname{serverIndex}(k) = h(k) \bmod n
+\operatorname{server}(k) = h(k) \bmod N
 $$
 
-**Illustrative inputs:** a product key has hash value $10$, and server indices are A = 0, B = 1, C = 2; a new server D has index 3.
+Suppose we have 4 keys with hash values `10, 11, 12, 13` and $N = 3$ servers (`0 = A`, `1 = B`, `2 = C`), and then we add a 4th server `D = 3`:
 
-**Before adding D:**
+| Key hash | `hash % 3` (3 servers) | `hash % 4` (after adding Server D = 3) | Moved? |
+|---:|---|---|---|
+| 10 | `1` (B) | `2` (C) | **Yes** |
+| 11 | `2` (C) | `3` (D) | **Yes** |
+| 12 | `0` (A) | `0` (A) | No |
+| 13 | `1` (B) | `1` (B) | No |
 
-$$
-10 \bmod 3 = 1
-$$
+**Why this breaks in production:** The moment you add a 4th server (or one server crashes so $N$ drops to 2), the divisor $N$ changes and almost every key remaps to a different server (roughly $(N - 1)/N$ of all keys). For a cache, that causes a massive cache-miss storm that slams your database; for a distributed database, it forces petabytes of data to shuffle across the network.[^lecture]
 
-The request goes to B.
+## The Fix: Put Servers and Keys on a Hash Ring
 
-**After adding D:**
+Consistent hashing decouples key placement from $N$:[^lecture]
 
-$$
-10 \bmod 4 = 2
-$$
-
-The same key now goes to C. Changing the divisor can remap many keys, including between existing servers, producing cache misses or data transfers.[^lecture]
-
-## Put servers and keys on a ring
-
-Hash both into the same fixed space. Choose the first server clockwise from the key, wrapping around at the end.[^lecture] Here, a key exactly on a server position belongs to that server.
-
-**Illustrative inputs:** positions run from 0 to 99; A is at 10, B at 40, C at 80. The key positions below are chosen for explanation, not computed hashes.
+1. **Create a fixed circular ring** of hash values — e.g., $0$ to $2^{32} - 1$ (visualised below as a clock face from `0` to `99` wrapping back to `0`).
+2. **Hash each server** (using its IP or name) onto a position on the ring: `A` at `10`, `B` at `40`, `C` at `80`.
+3. **Hash each key** onto the same ring, then **walk clockwise** until you hit the first server (a key landing directly on a server position belongs to that server).
 
 ```text
 Clockwise order, with wraparound:
@@ -60,43 +55,48 @@ Clockwise order, with wraparound:
 | 55 | C at 80 | C |
 | 90 | A at 10 after wrapping | A |
 
-![[Attachements/Consistent Hashing - Ring Routing.png|700]]
+![[Excalidraw/Consistent Hashing - Ring Routing.excalidraw|700]]
 
-### Add D at position 60
+## Why Adding or Removing a Server Barely Disrupts Anything
 
-D takes positions greater than 40 through 60 from C. The key at 55 moves from C to D; the other three example keys stay put.
+### Add Server D at position 60
 
-### Remove B from the original ring
+`D` takes only positions `(40, 60]` from `C`. Key `k = 55` moves from `C` to `D`, while `k = 5`, `k = 25`, and `k = 90` stay put. On average, only $1/N$ of keys remap instead of nearly all keys.
 
-Treat this as a separate case, without D. Positions greater than 10 through 40 now belong to C. The key at 25 changes owner; the other example keys stay put.
+### Remove or crash Server B at position 40
 
-These are ownership changes. If B failed, assigning its range to C does not recover B’s stored values.
+Treat this as a separate case, without `D`. Only `B`'s slice `(10, 40]` falls forward clockwise to `C` (`k = 25` moves from `B` to `C`), while everything owned by `A` and `C` stays untouched.
 
-![[Attachements/Consistent Hashing - Server Changes.png|700]]
+These are **ownership changes**: if `B` crashed, routing requests for `(10, 40]` to `C` does not restore `B`'s lost stored values.
+
+![[Excalidraw/Consistent Hashing - Server Changes.excalidraw|700]]
 
 ## Why virtual nodes help
 
-One position per physical server can leave uneven intervals. **Virtual nodes** give each physical server multiple ring positions, such as `A:0`, `A:1`, and `A:2`. They are routing tokens, not extra machines or extra data copies. More positions reduce imbalance statistically; higher-capacity servers can receive more tokens.[^dynamo]
+With only 3 physical servers on a ring, random hashing can leave uneven intervals (e.g., `A` at `10`, `B` at `15`, `C` at `80`) so one server holds almost the entire ring while another sits nearly idle. Worse, if `B` crashes, 100% of `B`'s traffic dumps onto a single neighbour (`C`), risking a cascading failure.
 
-For example, A can own positions 10 and 65 while B owns 30 and 85. A key at 50 routes to A’s token at 65. Both A tokens still depend on the same physical machine.
+**Solution — Virtual Nodes (vnodes):** Instead of placing each physical server at 1 point on the ring, hash it multiple times (typically 100–200 tokens such as `A:0`, `A:1`, …, `A:199`) so every server owns many small slices interleaved around the ring:[^dynamo]
 
-The tradeoff is more routing metadata. Balanced key counts also do not guarantee balanced request rates: one popular key can dominate traffic.
+- **Even distribution:** The law of large numbers smooths out key balance dramatically.
+- **Heterogeneous hardware:** A machine with $2\times$ RAM can be assigned $2\times$ as many virtual tokens.[^dynamo]
+- **Smoother failover:** If `B` dies, its small slices are spread across all surviving servers instead of overwhelming one neighbour.
+- **Tradeoff:** Routers store a larger sorted token list — $O(T)$ routing metadata and $O(\log T)$ binary search per lookup for $T$ total tokens.[^lecture]
 
-![[Attachements/Consistent Hashing - Virtual Nodes.png|700]]
+For example, `A` can own tokens at `10` and `65` while `B` owns tokens at `30` and `85`. Key `k = 50` walks clockwise to `A:1 (65)` and routes to physical Server `A`.
 
-The ownership bars illustrate these token positions under uniformly hashed keys; they show key distribution, not a guarantee about request traffic.
+![[Excalidraw/Consistent Hashing - Virtual Nodes.excalidraw|700]]
 
-## Implementation and operational boundaries
+Balanced token counts smooth out **key distribution** under uniform hashing, not necessarily **request traffic**.
 
-- **Lookup:** keep token positions sorted and find the successor of the key’s hash. With $T$ tokens, binary search takes $O(\log T)$ time; routing metadata takes $O(T)$ space. This describes lookup, not data-migration cost.[^lecture]
-- **Replication:** separately place copies on distinct physical hosts. Consecutive virtual tokens may share a host, so they cannot automatically count as independent replicas.[^dynamo]
-- **Membership:** routers need compatible ring membership, hash function, and key encoding; otherwise the same key can route differently.
-- **Migration:** decide how reads and concurrent writes behave while ownership changes. A cache can refill misses; persistent storage needs a safe transfer and recovery policy.[^dynamo]
-- **Hot keys:** consider replication, request coalescing, or workload-specific caching; adding tokens alone does not split one key’s traffic.
+## Three Common Traps (and Operational Boundaries)
 
-“Consistent” here describes stable placement across membership changes, not strong read/write consistency.
+1. **"Consistent" ≠ strong data consistency:** Consistent hashing only means stable routing when servers join or leave. It does not copy lost data on a crash or guarantee read/write consistency; caches refill misses from the source while durable stores need a safe migration and recovery policy.[^dynamo]
+2. **Replication requires distinct physical hosts:** To store 3 replicas of a key, walk clockwise and pick the first 3 **distinct physical servers**, skipping consecutive virtual tokens that belong to a machine already selected.[^dynamo]
+3. **Virtual nodes do NOT fix hot keys:** If one viral post or celebrity profile receives 50% of all traffic, it hashes to one point on the ring and hits one server regardless of vnode count. Handle hot keys with local caching, read replicas, request coalescing, or key salting (`key#1`, `key#2`).
 
-For search serving, this can route product IDs to metadata-cache owners. It does not determine relevance ranking or whether a query must fan out across index shards. Connect this distinction to [[Search Caching]] and [[Database Sharding]].
+- **Lookup and membership:** Keep token positions sorted for $O(\log T)$ successor lookup in $O(T)$ space; all routers must agree on ring membership, hash function, and key encoding so they route the same key identically.[^lecture]
+
+For search serving, consistent hashing can route product IDs to metadata-cache owners. It does not determine relevance ranking or whether a query must fan out across index shards. Connect this distinction to [[Search Caching]] and [[Database Sharding]].
 
 > [!question] How do vector databases scale search and handle hot shards?
 > See [[System_Design - HLD/Vector Search Scaling|Vector Search Scaling]] for an infographic and worked examples connecting consistent hashing, HNSW, exact KNN, query fan-out, and hot-spot handling.
@@ -110,6 +110,5 @@ Using the original A:10, B:40, C:80 ring, add E at 95. Where do keys at 90 and 5
 
 ## References & Useful Links
 
-[^chapter]: [Alex Xu / ByteByteGo — Volume 1 chapter references](https://github.com/alex-xu-system/bytebytego/blob/main/system_design_links.md#chapter-5-design-consistent-hashing) — Confirms Chapter 5’s topic and lists the Stanford lecture and Dynamo paper below. This is the reference list, not the chapter text.
 [^lecture]: [Tim Roughgarden and Gregory Valiant — CS168 Lecture 1: Introduction and Consistent Hashing](https://theory.stanford.edu/~tim/s16/l/l1.pdf) — Modulo routing, clockwise ownership, membership changes, and successor lookup.
 [^dynamo]: [Giuseppe DeCandia et al. — Dynamo: Amazon’s Highly Available Key-value Store (2007)](https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf) — Sections 4.2–4.3 explain virtual nodes, capacity weighting, and replication on distinct physical hosts; the broader architecture separates placement from recovery and consistency.

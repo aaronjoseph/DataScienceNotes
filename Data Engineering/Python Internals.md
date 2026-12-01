@@ -2,7 +2,7 @@
 aliases:
   - "CPython Internals"
 tags:
-  - "python"
+  - programming
 ---
 
 ## Overview

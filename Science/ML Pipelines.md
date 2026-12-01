@@ -1,6 +1,7 @@
 ---
 tags:
-  - "search-eng"
+  - search-eng
+  - mlops
 ---
  It is an infrastructure for automating, monitoring and maintaining model training and deployment in an end-to-end manner.
  

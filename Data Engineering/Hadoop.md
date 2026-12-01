@@ -1,3 +1,9 @@
+---
+tags:
+  - data-engineering
+  - distributed-systems
+---
+
 Hadoop is an opensource software for reliable, scaleable, distributed computing. This works on distributed computing. Hadoop follows the leader-worker architecture.
 
 Hadoop is designed with the fundamental assumptions of

@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - 1d-dp
 problem_number: 139
 problem_url: \"https://leetcode.com/problems/word-break/\"
 difficulty: "Medium"

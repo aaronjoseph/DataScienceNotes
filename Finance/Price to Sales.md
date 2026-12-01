@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 The price-to-sales (P/S) ratio values a company on its revenue instead of its earnings. It is useful for companies with little or no profit, such as young or cyclical businesses at a low point. It is one of the [[Valuation Ratios]].

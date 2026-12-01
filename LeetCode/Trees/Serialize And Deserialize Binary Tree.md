@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - trees
 problem_number: 297
 problem_url: \"https://leetcode.com/problems/serialize-and-deserialize-binary-tree/\"
 difficulty: "Hard"

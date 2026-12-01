@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Return on capital employed (ROCE) measures operating profit relative to all the capital used in the business, both equity and debt, long-term and short-term. Unlike [[Return on Equity (ROE)]], it cannot be flattered by borrowing more. It is one of the [[Profitability Ratios]].

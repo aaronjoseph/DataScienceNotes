@@ -1,3 +1,9 @@
+---
+tags:
+  - data-engineering
+  - distributed-systems
+---
+
 [[Spark DAG & Tungsten]], [[Spark Architecture]]
 
 Apache Spark offers several advantages over Hadoop [[MapReduce]], making it a preferred choice for many big data processing tasks:

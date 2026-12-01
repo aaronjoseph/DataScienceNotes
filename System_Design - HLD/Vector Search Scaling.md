@@ -3,14 +3,18 @@ note_type: concept
 search_stage: serving
 tags:
   - system-design
+  - hld
+  - distributed-systems
+  - databases
   - search-eng
+  - ai-engineering
 ---
 
 ## Core idea
 
 **Vector search scales by spreading stored vectors, reducing the work per search, and sharing queries across replicas.** These solve different bottlenecks. [[System_Design - HLD/Consistent Hashing|Consistent hashing]] helps with placement; it does not guarantee that a shard will never be overloaded.
 
-This note answers the follow-up from [[System_Design - HLD/Consistent Hashing|Consistent Hashing]]. It complements the broader [[System_Design - HLD/Vector Database|Vector Database]] design and the algorithm overview in [[Approximate Nearest Neighbours]]. Vendor examples below were checked against official documentation on 19 October 2026; numerical examples are illustrative, not benchmarks.
+This note answers the follow-up from [[System_Design - HLD/Consistent Hashing|Consistent Hashing]]. It complements the broader [[System_Design - HLD/Vector Database|Vector Database]] design and the algorithm overview in [[Approximate Nearest Neighbours]].
 
 ## Start with a product-search example
 

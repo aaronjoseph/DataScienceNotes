@@ -1,3 +1,9 @@
+---
+tags:
+  - ds-foundations
+  - interview-prep
+---
+
 - Are there any circumstances when it is better to split into 3 groups ?
 
 Not necessary, since it can be split in the next level

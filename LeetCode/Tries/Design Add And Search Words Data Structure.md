@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - tries
 problem_number: 211
 problem_url: \"https://leetcode.com/problems/design-add-and-search-words-data-structure/\"
 difficulty: "Medium"

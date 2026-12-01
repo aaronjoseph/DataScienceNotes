@@ -1,8 +1,8 @@
 ---
 tags:
-  - ai-engineering
-  - search-eng
   - ds-foundations
+  - search-eng
+  - ai-engineering
 ---
 
 Back to [[Action-Plan Kanban#Science|Action-Plan Kanban]] · [[Home]].

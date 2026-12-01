@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 Simulation can be pegged into two categories
 
 - Terminating Simulation

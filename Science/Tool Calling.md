@@ -4,7 +4,8 @@ aliases:
 note_type: concept
 search_stage: serving
 tags:
-  - "search-eng"
+  - search-eng
+  - ai-engineering
 ---
 
 Tool calling, also called function calling, lets a large language model (LLM) request that the application run a piece of code, such as a search, a database lookup, or a calculation, and then use the result in its answer. The model does not execute anything itself. It returns a structured request; the application decides whether to run it, runs it, and sends the result back.[^openai]

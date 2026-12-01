@@ -5,8 +5,8 @@ aliases:
 note_type: concept
 search_stage: serving
 tags:
-  - "search-eng"
-  - "ai-engineering"
+  - search-eng
+  - ai-engineering
 ---
 
 An MCP server is a program that offers tools, data, and prompt templates to large language model (LLM) applications through the Model Context Protocol (MCP), an open standard. Build a search, database, or file integration once as a server, and any application that supports MCP can use it without custom glue code.[^spec]

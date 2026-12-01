@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - backtracking
 problem_number: 40
 problem_url: \"https://leetcode.com/problems/combination-sum-ii/\"
 difficulty: "Medium"

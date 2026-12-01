@@ -2,8 +2,9 @@
 note_type: concept
 search_stage: serving
 tags:
+  - backend
+  - devops
   - gcp
-  - search-eng
 aliases:
   - "Cloud Run functions"
 ---

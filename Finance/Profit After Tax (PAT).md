@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Profit after tax (PAT), also called net income, net profit or net income after taxes, is the bottom line of the [[P&L Statement]]: profit after all expenses, interest and taxes.[^sec-guide]

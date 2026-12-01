@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - intervals
 problem_number: 57
 problem_url: \"https://leetcode.com/problems/insert-interval/\"
 difficulty: "Medium"

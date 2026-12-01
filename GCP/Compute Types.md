@@ -2,8 +2,8 @@
 note_type: concept
 search_stage: serving
 tags:
+  - devops
   - gcp
-  - search-eng
 ---
 
 Google Cloud compute choices differ in **what runs**, **who operates the infrastructure**, and **how work starts and stops**. A container is a packaging format; it does not by itself choose the hosting platform.

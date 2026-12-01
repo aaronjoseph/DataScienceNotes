@@ -1,3 +1,8 @@
+---
+tags:
+  - interview-prep
+---
+
 Sridhar's 3P's and SMART Action plan is something that can be relied upon for certain decision making process.
 
 ## 3 P's

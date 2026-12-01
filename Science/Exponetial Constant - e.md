@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 ## Facts on e - Euler's Constant
 
 - The decimal representation of e goes on forever, with no repeating blocks of number - similar to $\pi$

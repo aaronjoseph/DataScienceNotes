@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - sliding-window
 problem_number: 567
 problem_url: \"https://leetcode.com/problems/permutation-in-string/\"
 difficulty: "Medium"

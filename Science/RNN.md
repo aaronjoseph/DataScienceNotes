@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 ### Links 
 
 - [The Unreasonable Effectiveness of RNN](https://karpathy.github.io/2015/05/21/rnn-effectiveness/)

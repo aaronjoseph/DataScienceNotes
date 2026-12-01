@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 **Definition**:  
 A sequential analysis technique used to detect small shifts in a process mean or variance by accumulating deviations from a target value.
 

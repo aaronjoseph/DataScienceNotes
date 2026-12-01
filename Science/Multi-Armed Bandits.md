@@ -1,6 +1,6 @@
 ---
 tags:
-  - "search-eng"
+  - search-eng
 ---
 MAB is a form of [[AB Testing]] that uses machine leanring to learn from the data gathered during the test to dynamically increse the visitor allocation in favour of better performing variations. The core concept of MAB is `dynamic traffic allocation`. 
 

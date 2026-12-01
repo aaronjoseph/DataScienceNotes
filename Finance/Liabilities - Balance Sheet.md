@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Liabilities are amounts a company owes to others: an obligation that will require a future outflow of resources. They include bank loans, money owed to suppliers, wages, taxes, and obligations to deliver goods or services to customers in the future.[^sec-guide] They are one of the three sections of the [[Balance Sheet]].

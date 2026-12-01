@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - trees
 problem_number: 100
 problem_url: \"https://leetcode.com/problems/same-tree/\"
 difficulty: "Easy"

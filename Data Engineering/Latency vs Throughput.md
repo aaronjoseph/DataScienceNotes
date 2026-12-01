@@ -2,7 +2,9 @@
 note_type: concept
 search_stage: serving
 tags:
-  - "search-eng"
+  - system-design
+  - backend
+  - search-eng
 ---
 
 ## Overview

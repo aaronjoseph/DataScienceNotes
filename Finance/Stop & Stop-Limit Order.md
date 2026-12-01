@@ -1,6 +1,6 @@
 ---
 tags:
-  - "finance"
+  - finance
 ---
 
 Stop and stop-limit orders are instructions to buy or sell once a stock reaches a trigger price, the **stop price**. They are commonly used to limit losses or protect gains without watching the market continuously.[^orders]

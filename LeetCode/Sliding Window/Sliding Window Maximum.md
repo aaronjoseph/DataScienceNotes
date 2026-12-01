@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - sliding-window
 problem_number: 239
 problem_url: \"https://leetcode.com/problems/sliding-window-maximum/\"
 difficulty: "Hard"

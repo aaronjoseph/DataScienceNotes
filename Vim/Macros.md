@@ -1,3 +1,9 @@
+---
+tags:
+  - programming
+  - vim
+---
+
 ## Macros
 Macros are set of commands that can be stored into a register and be reused for many usecases
 

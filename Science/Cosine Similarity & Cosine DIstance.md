@@ -1,3 +1,8 @@
+---
+tags:
+  - search-eng
+---
+
 Given a word vector, to quantify the similarity between individual words, cosine similarity can be employed. This will help us understand words that are "close" and "far" from one another.
 ### Cosine Similarity for Documents
 

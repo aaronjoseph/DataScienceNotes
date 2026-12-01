@@ -2,7 +2,7 @@
 note_type: concept
 search_stage: evaluation
 tags:
-  - "search-eng"
+  - search-eng
 ---
 
 ## Clicks Are Observations, Not Direct Relevance Labels

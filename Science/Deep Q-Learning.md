@@ -1,3 +1,7 @@
+---
+tags:
+  - ds-foundations
+---
 
 Deep Q-Learning is an advanced reinforcement learning technique that combines Q-Learning with deep neural networks.
 

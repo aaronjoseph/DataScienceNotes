@@ -1,3 +1,8 @@
+---
+tags:
+  - interview-prep
+---
+
 # What is the job interviewer thinking ?
 - Why is your jump different this time ?
 - They are nervous and need this answer

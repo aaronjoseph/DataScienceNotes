@@ -2,7 +2,9 @@
 note_type: concept
 search_stage: foundations
 tags:
-  - "search-eng"
+  - ds-foundations
+  - search-eng
+  - ai-engineering
 ---
 
 A language model assigns probabilities to sequences of tokens, or predicts missing tokens from their context. Tokens may be words, subwords, or bytes, so "predict the next word" is only an approximate description. The same idea underlies autocomplete, spelling correction, speech recognition, and modern large language models (LLMs).

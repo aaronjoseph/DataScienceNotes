@@ -1,6 +1,7 @@
 ---
 tags:
   - leetcode
+  - graphs
 problem_number: 127
 problem_url: \"https://leetcode.com/problems/word-ladder/\"
 difficulty: "Hard"

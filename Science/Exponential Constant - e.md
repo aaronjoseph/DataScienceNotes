@@ -1,3 +1,8 @@
+---
+tags:
+  - ds-foundations
+---
+
 Here's a refined version of your notes on Euler's constant \( e \) and Fourier's proof that \( e \) is an irrational number:
 
 ---
