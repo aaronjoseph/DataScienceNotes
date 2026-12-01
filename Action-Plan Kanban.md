@@ -9,307 +9,307 @@ related:
 
 ## Coding Backlog
 
-- [ ] **LC 1** — [[LeetCode/Arrays & Hashing/Two Sum|Two Sum]]
-	Arrays & Hashing · Easy
-- [ ] **LC 10** — [[LeetCode/2-D Dynamic Programming/Regular Expression Matching|Regular Expression Matching]]
-	2-D Dynamic Programming · Hard
-- [ ] **LC 100** — [[LeetCode/Trees/Same Tree|Same Tree]]
-	Trees · Easy
-- [ ] **LC 102** — [[LeetCode/Trees/Binary Tree Level Order Traversal|Binary Tree Level Order Traversal]]
-	Trees · Medium
-- [ ] **LC 104** — [[LeetCode/Trees/Maximum Depth of Binary Tree|Maximum Depth of Binary Tree]]
-	Trees · Easy
-- [ ] **LC 1046** — [[LeetCode/Heap and Priority Queue/Last Stone Weight|Last Stone Weight]]
-	Heap / Priority Queue · Easy
-- [ ] **LC 105** — [[LeetCode/Trees/Construct Binary Tree From Preorder And Inorder Traversal|Construct Binary Tree From Preorder And Inorder Traversal]]
-	Trees · Medium
-- [ ] **LC 11** — [[LeetCode/Two Pointers/Container With Most Water|Container With Most Water]]
-	Two Pointers · Medium
-- [ ] **LC 110** — [[LeetCode/Trees/Balanced Binary Tree|Balanced Binary Tree]]
-	Trees · Easy
-- [ ] **LC 1143** — [[LeetCode/2-D Dynamic Programming/Longest Common Subsequence|Longest Common Subsequence]]
-	2-D Dynamic Programming · Medium
-- [ ] **LC 115** — [[LeetCode/2-D Dynamic Programming/Distinct Subsequences|Distinct Subsequences]]
-	2-D Dynamic Programming · Hard
-- [ ] **LC 121** — [[LeetCode/Sliding Window/Best Time to Buy And Sell Stock|Best Time to Buy And Sell Stock]]
-	Sliding Window · Easy
-- [ ] **LC 124** — [[LeetCode/Trees/Binary Tree Maximum Path Sum|Binary Tree Maximum Path Sum]]
-	Trees · Hard
-- [ ] **LC 125** — [[LeetCode/Two Pointers/Valid Palindrome|Valid Palindrome]]
-	Two Pointers · Easy
-- [ ] **LC 127** — [[LeetCode/Graphs/Word Ladder|Word Ladder]]
-	Graphs · Hard
-- [ ] **LC 128** — [[LeetCode/Arrays & Hashing/Longest Consecutive Sequence|Longest Consecutive Sequence]]
-	Arrays & Hashing · Medium
-- [ ] **LC 130** — [[LeetCode/Graphs/Surrounded Regions|Surrounded Regions]]
-	Graphs · Medium
-- [ ] **LC 131** — [[LeetCode/Backtracking/Palindrome Partitioning|Palindrome Partitioning]]
-	Backtracking · Medium
-- [ ] **LC 133** — [[LeetCode/Graphs/Clone Graph|Clone Graph]]
-	Graphs · Medium
-- [ ] **LC 134** — [[LeetCode/Greedy/Gas Station|Gas Station]]
-	Greedy · Medium
-- [ ] **LC 136** — [[LeetCode/Bit Manipulation/Single Number|Single Number]]
-	Bit Manipulation · Easy
-- [ ] **LC 138** — [[LeetCode/Linked List/Copy List With Random Pointer|Copy List With Random Pointer]]
-	Linked List · Medium
-- [ ] **LC 139** — [[LeetCode/1-D Dynamic Programming/Word Break|Word Break]]
-	1-D Dynamic Programming · Medium
-- [ ] **LC 141** — [[LeetCode/Linked List/Linked List Cycle|Linked List Cycle]]
-	Linked List · Easy
-- [ ] **LC 143** — [[LeetCode/Linked List/Reorder List|Reorder List]]
-	Linked List · Medium
-- [ ] **LC 1448** — [[LeetCode/Trees/Count Good Nodes In Binary Tree|Count Good Nodes In Binary Tree]]
-	Trees · Medium
-- [ ] **LC 146** — [[LeetCode/Linked List/LRU Cache|LRU Cache]]
-	Linked List · Medium
-- [ ] **LC 15** — [[LeetCode/Two Pointers/3Sum|3Sum]]
-	Two Pointers · Medium
-- [ ] **LC 150** — [[LeetCode/Stack/Evaluate Reverse Polish Notation|Evaluate Reverse Polish Notation]]
-	Stack · Medium
-- [ ] **LC 152** — [[LeetCode/1-D Dynamic Programming/Maximum Product Subarray|Maximum Product Subarray]]
-	1-D Dynamic Programming · Medium
-- [ ] **LC 153** — [[LeetCode/Binary Search/Find Minimum In Rotated Sorted Array|Find Minimum In Rotated Sorted Array]]
-	Binary Search · Medium
-- [ ] **LC 155** — [[LeetCode/Stack/Min Stack|Min Stack]]
-	Stack · Medium
-- [ ] **LC 1584** — [[LeetCode/Advanced Graphs/Min Cost to Connect All Points|Min Cost to Connect All Points]]
-	Advanced Graphs · Medium
-- [ ] **LC 167** — [[LeetCode/Two Pointers/Two Sum II Input Array Is Sorted|Two Sum II Input Array Is Sorted]]
-	Two Pointers · Medium
-- [ ] **LC 17** — [[LeetCode/Backtracking/Letter Combinations of a Phone Number|Letter Combinations of a Phone Number]]
-	Backtracking · Medium
-- [ ] **LC 1851** — [[LeetCode/Intervals/Minimum Interval to Include Each Query|Minimum Interval to Include Each Query]]
-	Intervals · Hard
-- [ ] **LC 1899** — [[LeetCode/Greedy/Merge Triplets to Form Target Triplet|Merge Triplets to Form Target Triplet]]
-	Greedy · Medium
-- [ ] **LC 19** — [[LeetCode/Linked List/Remove Nth Node From End of List|Remove Nth Node From End of List]]
-	Linked List · Medium
-- [ ] **LC 190** — [[LeetCode/Bit Manipulation/Reverse Bits|Reverse Bits]]
-	Bit Manipulation · Easy
-- [ ] **LC 191** — [[LeetCode/Bit Manipulation/Number of 1 Bits|Number of 1 Bits]]
-	Bit Manipulation · Easy
-- [ ] **LC 198** — [[LeetCode/1-D Dynamic Programming/House Robber|House Robber]]
-	1-D Dynamic Programming · Medium
-- [ ] **LC 199** — [[LeetCode/Trees/Binary Tree Right Side View|Binary Tree Right Side View]]
-	Trees · Medium
-- [ ] **LC 2** — [[LeetCode/Linked List/Add Two Numbers|Add Two Numbers]]
-	Linked List · Medium
-- [ ] **LC 20** — [[LeetCode/Stack/Valid Parentheses|Valid Parentheses]]
-	Stack · Easy
-- [ ] **LC 200** — [[LeetCode/Graphs/Number of Islands|Number of Islands]]
-	Graphs · Medium
-- [ ] **LC 2013** — [[LeetCode/Math & Geometry/Detect Squares|Detect Squares]]
-	Math & Geometry · Medium
-- [ ] **LC 202** — [[LeetCode/Math & Geometry/Happy Number|Happy Number]]
-	Math & Geometry · Easy
-- [ ] **LC 206** — [[LeetCode/Linked List/Reverse Linked List|Reverse Linked List]]
-	Linked List · Easy
-- [ ] **LC 207** — [[LeetCode/Graphs/Course Schedule|Course Schedule]]
-	Graphs · Medium
-- [ ] **LC 208** — [[LeetCode/Tries/Implement Trie Prefix Tree|Implement Trie Prefix Tree]]
-	Tries · Medium
-- [ ] **LC 21** — [[LeetCode/Linked List/Merge Two Sorted Lists|Merge Two Sorted Lists]]
-	Linked List · Easy
-- [ ] **LC 210** — [[LeetCode/Graphs/Course Schedule II|Course Schedule II]]
-	Graphs · Medium
-- [ ] **LC 211** — [[LeetCode/Tries/Design Add And Search Words Data Structure|Design Add And Search Words Data Structure]]
-	Tries · Medium
-- [ ] **LC 212** — [[LeetCode/Tries/Word Search II|Word Search II]]
-	Tries · Hard
-- [ ] **LC 213** — [[LeetCode/1-D Dynamic Programming/House Robber II|House Robber II]]
-	1-D Dynamic Programming · Medium
-- [ ] **LC 215** — [[LeetCode/Heap and Priority Queue/Kth Largest Element In An Array|Kth Largest Element In An Array]]
-	Heap / Priority Queue · Medium
-- [ ] **LC 217** — [[LeetCode/Arrays & Hashing/Contains Duplicate|Contains Duplicate]]
-	Arrays & Hashing · Easy
-- [ ] **LC 22** — [[LeetCode/Stack/Generate Parentheses|Generate Parentheses]]
-	Stack · Medium
-- [ ] **LC 226** — [[LeetCode/Trees/Invert Binary Tree|Invert Binary Tree]]
-	Trees · Easy
-- [ ] **LC 23** — [[LeetCode/Linked List/Merge K Sorted Lists|Merge K Sorted Lists]]
-	Linked List · Hard
-- [ ] **LC 230** — [[LeetCode/Trees/Kth Smallest Element In a Bst|Kth Smallest Element In a Bst]]
-	Trees · Medium
-- [ ] **LC 235** — [[LeetCode/Trees/Lowest Common Ancestor of a Binary Search Tree|Lowest Common Ancestor of a Binary Search Tree]]
-	Trees · Medium
-- [ ] **LC 238** — [[LeetCode/Arrays & Hashing/Product of Array Except Self|Product of Array Except Self]]
-	Arrays & Hashing · Medium
-- [ ] **LC 239** — [[LeetCode/Sliding Window/Sliding Window Maximum|Sliding Window Maximum]]
-	Sliding Window · Hard
-- [ ] **LC 242** — [[LeetCode/Arrays & Hashing/Valid Anagram|Valid Anagram]]
-	Arrays & Hashing · Easy
-- [ ] **LC 25** — [[LeetCode/Linked List/Reverse Nodes In K Group|Reverse Nodes In K Group]]
-	Linked List · Hard
-- [ ] **LC 252** — [[LeetCode/Intervals/Meeting Rooms|Meeting Rooms]]
-	Intervals · Easy
-- [ ] **LC 253** — [[LeetCode/Intervals/Meeting Rooms II|Meeting Rooms II]]
-	Intervals · Medium
-- [ ] **LC 261** — [[LeetCode/Graphs/Graph Valid Tree|Graph Valid Tree]]
-	Graphs · Medium
-- [ ] **LC 268** — [[LeetCode/Bit Manipulation/Missing Number|Missing Number]]
-	Bit Manipulation · Easy
-- [ ] **LC 269** — [[LeetCode/Advanced Graphs/Alien Dictionary|Alien Dictionary]]
-	Advanced Graphs · Hard
-- [ ] **LC 271** — [[LeetCode/Arrays & Hashing/Encode and Decode Strings|Encode and Decode Strings]]
-	Arrays & Hashing · Medium
-- [ ] **LC 286** — [[LeetCode/Graphs/Walls And Gates|Walls And Gates]]
-	Graphs · Medium
-- [ ] **LC 287** — [[LeetCode/Linked List/Find The Duplicate Number|Find The Duplicate Number]]
-	Linked List · Medium
-- [ ] **LC 295** — [[LeetCode/Heap and Priority Queue/Find Median From Data Stream|Find Median From Data Stream]]
-	Heap / Priority Queue · Hard
-- [ ] **LC 297** — [[LeetCode/Trees/Serialize And Deserialize Binary Tree|Serialize And Deserialize Binary Tree]]
-	Trees · Hard
-- [ ] **LC 3** — [[LeetCode/Sliding Window/Longest Substring Without Repeating Characters|Longest Substring Without Repeating Characters]]
-	Sliding Window · Medium
-- [ ] **LC 300** — [[LeetCode/1-D Dynamic Programming/Longest Increasing Subsequence|Longest Increasing Subsequence]]
-	1-D Dynamic Programming · Medium
-- [ ] **LC 309** — [[LeetCode/2-D Dynamic Programming/Best Time to Buy And Sell Stock With Cooldown|Best Time to Buy And Sell Stock With Cooldown]]
-	2-D Dynamic Programming · Medium
-- [ ] **LC 312** — [[LeetCode/2-D Dynamic Programming/Burst Balloons|Burst Balloons]]
-	2-D Dynamic Programming · Hard
-- [ ] **LC 322** — [[LeetCode/1-D Dynamic Programming/Coin Change|Coin Change]]
-	1-D Dynamic Programming · Medium
-- [ ] **LC 323** — [[LeetCode/Graphs/Number of Connected Components In An Undirected Graph|Number of Connected Components In An Undirected Graph]]
-	Graphs · Medium
-- [ ] **LC 329** — [[LeetCode/2-D Dynamic Programming/Longest Increasing Path In a Matrix|Longest Increasing Path In a Matrix]]
-	2-D Dynamic Programming · Hard
-- [ ] **LC 33** — [[LeetCode/Binary Search/Search In Rotated Sorted Array|Search In Rotated Sorted Array]]
-	Binary Search · Medium
-- [ ] **LC 332** — [[LeetCode/Advanced Graphs/Reconstruct Itinerary|Reconstruct Itinerary]]
-	Advanced Graphs · Hard
-- [ ] **LC 338** — [[LeetCode/Bit Manipulation/Counting Bits|Counting Bits]]
-	Bit Manipulation · Easy
-- [ ] **LC 347** — [[LeetCode/Arrays & Hashing/Top K Frequent Elements|Top K Frequent Elements]]
-	Arrays & Hashing · Medium
-- [ ] **LC 355** — [[LeetCode/Heap and Priority Queue/Design Twitter|Design Twitter]]
-	Heap / Priority Queue · Medium
-- [ ] **LC 36** — [[LeetCode/Arrays & Hashing/Valid Sudoku|Valid Sudoku]]
-	Arrays & Hashing · Medium
-- [ ] **LC 371** — [[LeetCode/Bit Manipulation/Sum of Two Integers|Sum of Two Integers]]
-	Bit Manipulation · Medium
-- [ ] **LC 39** — [[LeetCode/Backtracking/Combination Sum|Combination Sum]]
-	Backtracking · Medium
-- [ ] **LC 4** — [[LeetCode/Binary Search/Median of Two Sorted Arrays|Median of Two Sorted Arrays]]
-	Binary Search · Hard
-- [ ] **LC 40** — [[LeetCode/Backtracking/Combination Sum II|Combination Sum II]]
-	Backtracking · Medium
-- [ ] **LC 416** — [[LeetCode/1-D Dynamic Programming/Partition Equal Subset Sum|Partition Equal Subset Sum]]
-	1-D Dynamic Programming · Medium
-- [ ] **LC 417** — [[LeetCode/Graphs/Pacific Atlantic Water Flow|Pacific Atlantic Water Flow]]
-	Graphs · Medium
-- [ ] **LC 42** — [[LeetCode/Two Pointers/Trapping Rain Water|Trapping Rain Water]]
-	Two Pointers · Hard
-- [ ] **LC 424** — [[LeetCode/Sliding Window/Longest Repeating Character Replacement|Longest Repeating Character Replacement]]
-	Sliding Window · Medium
-- [ ] **LC 43** — [[LeetCode/Math & Geometry/Multiply Strings|Multiply Strings]]
-	Math & Geometry · Medium
-- [ ] **LC 435** — [[LeetCode/Intervals/Non Overlapping Intervals|Non Overlapping Intervals]]
-	Intervals · Medium
-- [ ] **LC 45** — [[LeetCode/Greedy/Jump Game II|Jump Game II]]
-	Greedy · Medium
-- [ ] **LC 46** — [[LeetCode/Backtracking/Permutations|Permutations]]
-	Backtracking · Medium
-- [ ] **LC 48** — [[LeetCode/Math & Geometry/Rotate Image|Rotate Image]]
-	Math & Geometry · Medium
-- [ ] **LC 49** — [[LeetCode/Arrays & Hashing/Group Anagrams|Group Anagrams]]
-	Arrays & Hashing · Medium
-- [ ] **LC 494** — [[LeetCode/2-D Dynamic Programming/Target Sum|Target Sum]]
-	2-D Dynamic Programming · Medium
-- [ ] **LC 5** — [[LeetCode/1-D Dynamic Programming/Longest Palindromic Substring|Longest Palindromic Substring]]
-	1-D Dynamic Programming · Medium
-- [ ] **LC 50** — [[LeetCode/Math & Geometry/Pow(x, n)|Pow(x, n)]]
-	Math & Geometry · Medium
-- [ ] **LC 51** — [[LeetCode/Backtracking/N Queens|N Queens]]
-	Backtracking · Hard
-- [ ] **LC 518** — [[LeetCode/2-D Dynamic Programming/Coin Change II|Coin Change II]]
-	2-D Dynamic Programming · Medium
-- [ ] **LC 53** — [[LeetCode/Greedy/Maximum Subarray|Maximum Subarray]]
-	Greedy · Medium
-- [ ] **LC 54** — [[LeetCode/Math & Geometry/Spiral Matrix|Spiral Matrix]]
-	Math & Geometry · Medium
-- [ ] **LC 543** — [[LeetCode/Trees/Diameter of Binary Tree|Diameter of Binary Tree]]
-	Trees · Easy
-- [ ] **LC 55** — [[LeetCode/Greedy/Jump Game|Jump Game]]
-	Greedy · Medium
-- [ ] **LC 56** — [[LeetCode/Intervals/Merge Intervals|Merge Intervals]]
-	Intervals · Medium
-- [ ] **LC 567** — [[LeetCode/Sliding Window/Permutation In String|Permutation In String]]
-	Sliding Window · Medium
-- [ ] **LC 57** — [[LeetCode/Intervals/Insert Interval|Insert Interval]]
-	Intervals · Medium
-- [ ] **LC 572** — [[LeetCode/Trees/Subtree of Another Tree|Subtree of Another Tree]]
-	Trees · Easy
-- [ ] **LC 62** — [[LeetCode/2-D Dynamic Programming/Unique Paths|Unique Paths]]
-	2-D Dynamic Programming · Medium
-- [ ] **LC 621** — [[LeetCode/Heap and Priority Queue/Task Scheduler|Task Scheduler]]
-	Heap / Priority Queue · Medium
-- [ ] **LC 647** — [[LeetCode/1-D Dynamic Programming/Palindromic Substrings|Palindromic Substrings]]
-	1-D Dynamic Programming · Medium
-- [ ] **LC 66** — [[LeetCode/Math & Geometry/Plus One|Plus One]]
-	Math & Geometry · Easy
-- [ ] **LC 678** — [[LeetCode/Greedy/Valid Parenthesis String|Valid Parenthesis String]]
-	Greedy · Medium
-- [ ] **LC 684** — [[LeetCode/Graphs/Redundant Connection|Redundant Connection]]
-	Graphs · Medium
-- [ ] **LC 695** — [[LeetCode/Graphs/Max Area of Island|Max Area of Island]]
-	Graphs · Medium
-- [ ] **LC 7** — [[LeetCode/Bit Manipulation/Reverse Integer|Reverse Integer]]
-	Bit Manipulation · Medium
-- [ ] **LC 70** — [[LeetCode/1-D Dynamic Programming/Climbing Stairs|Climbing Stairs]]
-	1-D Dynamic Programming · Easy
-- [ ] **LC 703** — [[LeetCode/Heap and Priority Queue/Kth Largest Element In a Stream|Kth Largest Element In a Stream]]
-	Heap / Priority Queue · Easy
-- [ ] **LC 704** — [[LeetCode/Binary Search/Binary Search|Binary Search]]
-	Binary Search · Easy
+- [ ] **Arrays & Hashing** — [[LeetCode/Arrays & Hashing/Contains Duplicate|Contains Duplicate]]
+	Easy
+- [ ] **Arrays & Hashing** — [[LeetCode/Arrays & Hashing/Two Sum|Two Sum]]
+	Easy
+- [ ] **Arrays & Hashing** — [[LeetCode/Arrays & Hashing/Valid Anagram|Valid Anagram]]
+	Easy
+- [ ] **Arrays & Hashing** — [[LeetCode/Arrays & Hashing/Encode and Decode Strings|Encode and Decode Strings]]
+	Medium
+- [ ] **Arrays & Hashing** — [[LeetCode/Arrays & Hashing/Group Anagrams|Group Anagrams]]
+	Medium
+- [ ] **Arrays & Hashing** — [[LeetCode/Arrays & Hashing/Longest Consecutive Sequence|Longest Consecutive Sequence]]
+	Medium
+- [ ] **Arrays & Hashing** — [[LeetCode/Arrays & Hashing/Product of Array Except Self|Product of Array Except Self]]
+	Medium
+- [ ] **Arrays & Hashing** — [[LeetCode/Arrays & Hashing/Top K Frequent Elements|Top K Frequent Elements]]
+	Medium
+- [ ] **Arrays & Hashing** — [[LeetCode/Arrays & Hashing/Valid Sudoku|Valid Sudoku]]
+	Medium
+- [ ] **Two Pointers** — [[LeetCode/Two Pointers/Valid Palindrome|Valid Palindrome]]
+	Easy
+- [ ] **Two Pointers** — [[LeetCode/Two Pointers/3Sum|3Sum]]
+	Medium
+- [ ] **Two Pointers** — [[LeetCode/Two Pointers/Container With Most Water|Container With Most Water]]
+	Medium
+- [ ] **Two Pointers** — [[LeetCode/Two Pointers/Two Sum II Input Array Is Sorted|Two Sum II Input Array Is Sorted]]
+	Medium
+- [ ] **Two Pointers** — [[LeetCode/Two Pointers/Trapping Rain Water|Trapping Rain Water]]
+	Hard
+- [ ] **Sliding Window** — [[LeetCode/Sliding Window/Best Time to Buy And Sell Stock|Best Time to Buy And Sell Stock]]
+	Easy
+- [ ] **Sliding Window** — [[LeetCode/Sliding Window/Longest Repeating Character Replacement|Longest Repeating Character Replacement]]
+	Medium
+- [ ] **Sliding Window** — [[LeetCode/Sliding Window/Longest Substring Without Repeating Characters|Longest Substring Without Repeating Characters]]
+	Medium
+- [ ] **Sliding Window** — [[LeetCode/Sliding Window/Permutation In String|Permutation In String]]
+	Medium
+- [ ] **Sliding Window** — [[LeetCode/Sliding Window/Minimum Window Substring|Minimum Window Substring]]
+	Hard
+- [ ] **Sliding Window** — [[LeetCode/Sliding Window/Sliding Window Maximum|Sliding Window Maximum]]
+	Hard
+- [ ] **Stack** — [[LeetCode/Stack/Valid Parentheses|Valid Parentheses]]
+	Easy
+- [ ] **Stack** — [[LeetCode/Stack/Car Fleet|Car Fleet]]
+	Medium
+- [ ] **Stack** — [[LeetCode/Stack/Daily Temperatures|Daily Temperatures]]
+	Medium
+- [ ] **Stack** — [[LeetCode/Stack/Evaluate Reverse Polish Notation|Evaluate Reverse Polish Notation]]
+	Medium
+- [ ] **Stack** — [[LeetCode/Stack/Generate Parentheses|Generate Parentheses]]
+	Medium
+- [ ] **Stack** — [[LeetCode/Stack/Min Stack|Min Stack]]
+	Medium
+- [ ] **Stack** — [[LeetCode/Stack/Largest Rectangle In Histogram|Largest Rectangle In Histogram]]
+	Hard
+- [ ] **Binary Search** — [[LeetCode/Binary Search/Binary Search|Binary Search]]
+	Easy
 	Pattern guide: [[LeetCode/Binary Search/Binary Search|Binary Search]]
-- [ ] **LC 72** — [[LeetCode/2-D Dynamic Programming/Edit Distance|Edit Distance]]
-	2-D Dynamic Programming · Medium
-- [ ] **LC 73** — [[LeetCode/Math & Geometry/Set Matrix Zeroes|Set Matrix Zeroes]]
-	Math & Geometry · Medium
-- [ ] **LC 739** — [[LeetCode/Stack/Daily Temperatures|Daily Temperatures]]
-	Stack · Medium
-- [ ] **LC 74** — [[LeetCode/Binary Search/Search a 2D Matrix|Search a 2D Matrix]]
-	Binary Search · Medium
-- [ ] **LC 743** — [[LeetCode/Advanced Graphs/Network Delay Time|Network Delay Time]]
-	Advanced Graphs · Medium
-- [ ] **LC 746** — [[LeetCode/1-D Dynamic Programming/Min Cost Climbing Stairs|Min Cost Climbing Stairs]]
-	1-D Dynamic Programming · Easy
-- [ ] **LC 76** — [[LeetCode/Sliding Window/Minimum Window Substring|Minimum Window Substring]]
-	Sliding Window · Hard
-- [ ] **LC 763** — [[LeetCode/Greedy/Partition Labels|Partition Labels]]
-	Greedy · Medium
-- [ ] **LC 778** — [[LeetCode/Advanced Graphs/Swim In Rising Water|Swim In Rising Water]]
-	Advanced Graphs · Hard
-- [ ] **LC 78** — [[LeetCode/Backtracking/Subsets|Subsets]]
-	Backtracking · Medium
-- [ ] **LC 787** — [[LeetCode/Advanced Graphs/Cheapest Flights Within K Stops|Cheapest Flights Within K Stops]]
-	Advanced Graphs · Medium
-- [ ] **LC 79** — [[LeetCode/Backtracking/Word Search|Word Search]]
-	Backtracking · Medium
-- [ ] **LC 84** — [[LeetCode/Stack/Largest Rectangle In Histogram|Largest Rectangle In Histogram]]
-	Stack · Hard
-- [ ] **LC 846** — [[LeetCode/Greedy/Hand of Straights|Hand of Straights]]
-	Greedy · Medium
-- [ ] **LC 853** — [[LeetCode/Stack/Car Fleet|Car Fleet]]
-	Stack · Medium
-- [x] **LC 875** — [[LeetCode/Binary Search/Koko Eating Bananas|Koko Eating Bananas]]
-	Binary Search · Medium
-- [ ] **LC 90** — [[LeetCode/Backtracking/Subsets II|Subsets II]]
-	Backtracking · Medium
-- [ ] **LC 91** — [[LeetCode/1-D Dynamic Programming/Decode Ways|Decode Ways]]
-	1-D Dynamic Programming · Medium
-- [ ] **LC 97** — [[LeetCode/2-D Dynamic Programming/Interleaving String|Interleaving String]]
-	2-D Dynamic Programming · Medium
-- [ ] **LC 973** — [[LeetCode/Heap and Priority Queue/K Closest Points to Origin|K Closest Points to Origin]]
-	Heap / Priority Queue · Medium
-- [ ] **LC 98** — [[LeetCode/Trees/Validate Binary Search Tree|Validate Binary Search Tree]]
-	Trees · Medium
-- [ ] **LC 981** — [[LeetCode/Binary Search/Time Based Key Value Store|Time Based Key Value Store]]
-	Binary Search · Medium
-- [ ] **LC 994** — [[LeetCode/Graphs/Rotting Oranges|Rotting Oranges]]
-	Graphs · Medium
+- [ ] **Binary Search** — [[LeetCode/Binary Search/Find Minimum In Rotated Sorted Array|Find Minimum In Rotated Sorted Array]]
+	Medium
+- [x] **Binary Search** — [[LeetCode/Binary Search/Koko Eating Bananas|Koko Eating Bananas]]
+	Medium
+- [ ] **Binary Search** — [[LeetCode/Binary Search/Search a 2D Matrix|Search a 2D Matrix]]
+	Medium
+- [ ] **Binary Search** — [[LeetCode/Binary Search/Search In Rotated Sorted Array|Search In Rotated Sorted Array]]
+	Medium
+- [ ] **Binary Search** — [[LeetCode/Binary Search/Time Based Key Value Store|Time Based Key Value Store]]
+	Medium
+- [ ] **Binary Search** — [[LeetCode/Binary Search/Median of Two Sorted Arrays|Median of Two Sorted Arrays]]
+	Hard
+- [ ] **Linked List** — [[LeetCode/Linked List/Linked List Cycle|Linked List Cycle]]
+	Easy
+- [ ] **Linked List** — [[LeetCode/Linked List/Merge Two Sorted Lists|Merge Two Sorted Lists]]
+	Easy
+- [ ] **Linked List** — [[LeetCode/Linked List/Reverse Linked List|Reverse Linked List]]
+	Easy
+- [ ] **Linked List** — [[LeetCode/Linked List/Add Two Numbers|Add Two Numbers]]
+	Medium
+- [ ] **Linked List** — [[LeetCode/Linked List/Copy List With Random Pointer|Copy List With Random Pointer]]
+	Medium
+- [ ] **Linked List** — [[LeetCode/Linked List/Find The Duplicate Number|Find The Duplicate Number]]
+	Medium
+- [ ] **Linked List** — [[LeetCode/Linked List/LRU Cache|LRU Cache]]
+	Medium
+- [ ] **Linked List** — [[LeetCode/Linked List/Remove Nth Node From End of List|Remove Nth Node From End of List]]
+	Medium
+- [ ] **Linked List** — [[LeetCode/Linked List/Reorder List|Reorder List]]
+	Medium
+- [ ] **Linked List** — [[LeetCode/Linked List/Merge K Sorted Lists|Merge K Sorted Lists]]
+	Hard
+- [ ] **Linked List** — [[LeetCode/Linked List/Reverse Nodes In K Group|Reverse Nodes In K Group]]
+	Hard
+- [ ] **Trees** — [[LeetCode/Trees/Balanced Binary Tree|Balanced Binary Tree]]
+	Easy
+- [ ] **Trees** — [[LeetCode/Trees/Diameter of Binary Tree|Diameter of Binary Tree]]
+	Easy
+- [ ] **Trees** — [[LeetCode/Trees/Invert Binary Tree|Invert Binary Tree]]
+	Easy
+- [ ] **Trees** — [[LeetCode/Trees/Maximum Depth of Binary Tree|Maximum Depth of Binary Tree]]
+	Easy
+- [ ] **Trees** — [[LeetCode/Trees/Same Tree|Same Tree]]
+	Easy
+- [ ] **Trees** — [[LeetCode/Trees/Subtree of Another Tree|Subtree of Another Tree]]
+	Easy
+- [ ] **Trees** — [[LeetCode/Trees/Binary Tree Level Order Traversal|Binary Tree Level Order Traversal]]
+	Medium
+- [ ] **Trees** — [[LeetCode/Trees/Binary Tree Right Side View|Binary Tree Right Side View]]
+	Medium
+- [ ] **Trees** — [[LeetCode/Trees/Construct Binary Tree From Preorder And Inorder Traversal|Construct Binary Tree From Preorder And Inorder Traversal]]
+	Medium
+- [ ] **Trees** — [[LeetCode/Trees/Count Good Nodes In Binary Tree|Count Good Nodes In Binary Tree]]
+	Medium
+- [ ] **Trees** — [[LeetCode/Trees/Kth Smallest Element In a Bst|Kth Smallest Element In a Bst]]
+	Medium
+- [ ] **Trees** — [[LeetCode/Trees/Lowest Common Ancestor of a Binary Search Tree|Lowest Common Ancestor of a Binary Search Tree]]
+	Medium
+- [ ] **Trees** — [[LeetCode/Trees/Validate Binary Search Tree|Validate Binary Search Tree]]
+	Medium
+- [ ] **Trees** — [[LeetCode/Trees/Binary Tree Maximum Path Sum|Binary Tree Maximum Path Sum]]
+	Hard
+- [ ] **Trees** — [[LeetCode/Trees/Serialize And Deserialize Binary Tree|Serialize And Deserialize Binary Tree]]
+	Hard
+- [ ] **Tries** — [[LeetCode/Tries/Design Add And Search Words Data Structure|Design Add And Search Words Data Structure]]
+	Medium
+- [ ] **Tries** — [[LeetCode/Tries/Implement Trie Prefix Tree|Implement Trie Prefix Tree]]
+	Medium
+- [ ] **Tries** — [[LeetCode/Tries/Word Search II|Word Search II]]
+	Hard
+- [ ] **Heap / Priority Queue** — [[LeetCode/Heap and Priority Queue/Kth Largest Element In a Stream|Kth Largest Element In a Stream]]
+	Easy
+- [ ] **Heap / Priority Queue** — [[LeetCode/Heap and Priority Queue/Last Stone Weight|Last Stone Weight]]
+	Easy
+- [ ] **Heap / Priority Queue** — [[LeetCode/Heap and Priority Queue/Design Twitter|Design Twitter]]
+	Medium
+- [ ] **Heap / Priority Queue** — [[LeetCode/Heap and Priority Queue/K Closest Points to Origin|K Closest Points to Origin]]
+	Medium
+- [ ] **Heap / Priority Queue** — [[LeetCode/Heap and Priority Queue/Kth Largest Element In An Array|Kth Largest Element In An Array]]
+	Medium
+- [ ] **Heap / Priority Queue** — [[LeetCode/Heap and Priority Queue/Task Scheduler|Task Scheduler]]
+	Medium
+- [ ] **Heap / Priority Queue** — [[LeetCode/Heap and Priority Queue/Find Median From Data Stream|Find Median From Data Stream]]
+	Hard
+- [ ] **Backtracking** — [[LeetCode/Backtracking/Combination Sum|Combination Sum]]
+	Medium
+- [ ] **Backtracking** — [[LeetCode/Backtracking/Combination Sum II|Combination Sum II]]
+	Medium
+- [ ] **Backtracking** — [[LeetCode/Backtracking/Letter Combinations of a Phone Number|Letter Combinations of a Phone Number]]
+	Medium
+- [ ] **Backtracking** — [[LeetCode/Backtracking/Palindrome Partitioning|Palindrome Partitioning]]
+	Medium
+- [ ] **Backtracking** — [[LeetCode/Backtracking/Permutations|Permutations]]
+	Medium
+- [ ] **Backtracking** — [[LeetCode/Backtracking/Subsets|Subsets]]
+	Medium
+- [ ] **Backtracking** — [[LeetCode/Backtracking/Subsets II|Subsets II]]
+	Medium
+- [ ] **Backtracking** — [[LeetCode/Backtracking/Word Search|Word Search]]
+	Medium
+- [ ] **Backtracking** — [[LeetCode/Backtracking/N Queens|N Queens]]
+	Hard
+- [ ] **Graphs** — [[LeetCode/Graphs/Clone Graph|Clone Graph]]
+	Medium
+- [ ] **Graphs** — [[LeetCode/Graphs/Course Schedule|Course Schedule]]
+	Medium
+- [ ] **Graphs** — [[LeetCode/Graphs/Course Schedule II|Course Schedule II]]
+	Medium
+- [ ] **Graphs** — [[LeetCode/Graphs/Graph Valid Tree|Graph Valid Tree]]
+	Medium
+- [ ] **Graphs** — [[LeetCode/Graphs/Max Area of Island|Max Area of Island]]
+	Medium
+- [ ] **Graphs** — [[LeetCode/Graphs/Number of Connected Components In An Undirected Graph|Number of Connected Components In An Undirected Graph]]
+	Medium
+- [ ] **Graphs** — [[LeetCode/Graphs/Number of Islands|Number of Islands]]
+	Medium
+- [ ] **Graphs** — [[LeetCode/Graphs/Pacific Atlantic Water Flow|Pacific Atlantic Water Flow]]
+	Medium
+- [ ] **Graphs** — [[LeetCode/Graphs/Redundant Connection|Redundant Connection]]
+	Medium
+- [ ] **Graphs** — [[LeetCode/Graphs/Rotting Oranges|Rotting Oranges]]
+	Medium
+- [ ] **Graphs** — [[LeetCode/Graphs/Surrounded Regions|Surrounded Regions]]
+	Medium
+- [ ] **Graphs** — [[LeetCode/Graphs/Walls And Gates|Walls And Gates]]
+	Medium
+- [ ] **Graphs** — [[LeetCode/Graphs/Word Ladder|Word Ladder]]
+	Hard
+- [ ] **Advanced Graphs** — [[LeetCode/Advanced Graphs/Cheapest Flights Within K Stops|Cheapest Flights Within K Stops]]
+	Medium
+- [ ] **Advanced Graphs** — [[LeetCode/Advanced Graphs/Min Cost to Connect All Points|Min Cost to Connect All Points]]
+	Medium
+- [ ] **Advanced Graphs** — [[LeetCode/Advanced Graphs/Network Delay Time|Network Delay Time]]
+	Medium
+- [ ] **Advanced Graphs** — [[LeetCode/Advanced Graphs/Alien Dictionary|Alien Dictionary]]
+	Hard
+- [ ] **Advanced Graphs** — [[LeetCode/Advanced Graphs/Reconstruct Itinerary|Reconstruct Itinerary]]
+	Hard
+- [ ] **Advanced Graphs** — [[LeetCode/Advanced Graphs/Swim In Rising Water|Swim In Rising Water]]
+	Hard
+- [ ] **1-D Dynamic Programming** — [[LeetCode/1-D Dynamic Programming/Climbing Stairs|Climbing Stairs]]
+	Easy
+- [ ] **1-D Dynamic Programming** — [[LeetCode/1-D Dynamic Programming/Min Cost Climbing Stairs|Min Cost Climbing Stairs]]
+	Easy
+- [ ] **1-D Dynamic Programming** — [[LeetCode/1-D Dynamic Programming/Coin Change|Coin Change]]
+	Medium
+- [ ] **1-D Dynamic Programming** — [[LeetCode/1-D Dynamic Programming/Decode Ways|Decode Ways]]
+	Medium
+- [ ] **1-D Dynamic Programming** — [[LeetCode/1-D Dynamic Programming/House Robber|House Robber]]
+	Medium
+- [ ] **1-D Dynamic Programming** — [[LeetCode/1-D Dynamic Programming/House Robber II|House Robber II]]
+	Medium
+- [ ] **1-D Dynamic Programming** — [[LeetCode/1-D Dynamic Programming/Longest Increasing Subsequence|Longest Increasing Subsequence]]
+	Medium
+- [ ] **1-D Dynamic Programming** — [[LeetCode/1-D Dynamic Programming/Longest Palindromic Substring|Longest Palindromic Substring]]
+	Medium
+- [ ] **1-D Dynamic Programming** — [[LeetCode/1-D Dynamic Programming/Maximum Product Subarray|Maximum Product Subarray]]
+	Medium
+- [ ] **1-D Dynamic Programming** — [[LeetCode/1-D Dynamic Programming/Palindromic Substrings|Palindromic Substrings]]
+	Medium
+- [ ] **1-D Dynamic Programming** — [[LeetCode/1-D Dynamic Programming/Partition Equal Subset Sum|Partition Equal Subset Sum]]
+	Medium
+- [ ] **1-D Dynamic Programming** — [[LeetCode/1-D Dynamic Programming/Word Break|Word Break]]
+	Medium
+- [ ] **2-D Dynamic Programming** — [[LeetCode/2-D Dynamic Programming/Best Time to Buy And Sell Stock With Cooldown|Best Time to Buy And Sell Stock With Cooldown]]
+	Medium
+- [ ] **2-D Dynamic Programming** — [[LeetCode/2-D Dynamic Programming/Coin Change II|Coin Change II]]
+	Medium
+- [ ] **2-D Dynamic Programming** — [[LeetCode/2-D Dynamic Programming/Edit Distance|Edit Distance]]
+	Medium
+- [ ] **2-D Dynamic Programming** — [[LeetCode/2-D Dynamic Programming/Interleaving String|Interleaving String]]
+	Medium
+- [ ] **2-D Dynamic Programming** — [[LeetCode/2-D Dynamic Programming/Longest Common Subsequence|Longest Common Subsequence]]
+	Medium
+- [ ] **2-D Dynamic Programming** — [[LeetCode/2-D Dynamic Programming/Target Sum|Target Sum]]
+	Medium
+- [ ] **2-D Dynamic Programming** — [[LeetCode/2-D Dynamic Programming/Unique Paths|Unique Paths]]
+	Medium
+- [ ] **2-D Dynamic Programming** — [[LeetCode/2-D Dynamic Programming/Burst Balloons|Burst Balloons]]
+	Hard
+- [ ] **2-D Dynamic Programming** — [[LeetCode/2-D Dynamic Programming/Distinct Subsequences|Distinct Subsequences]]
+	Hard
+- [ ] **2-D Dynamic Programming** — [[LeetCode/2-D Dynamic Programming/Longest Increasing Path In a Matrix|Longest Increasing Path In a Matrix]]
+	Hard
+- [ ] **2-D Dynamic Programming** — [[LeetCode/2-D Dynamic Programming/Regular Expression Matching|Regular Expression Matching]]
+	Hard
+- [ ] **Greedy** — [[LeetCode/Greedy/Gas Station|Gas Station]]
+	Medium
+- [ ] **Greedy** — [[LeetCode/Greedy/Hand of Straights|Hand of Straights]]
+	Medium
+- [ ] **Greedy** — [[LeetCode/Greedy/Jump Game|Jump Game]]
+	Medium
+- [ ] **Greedy** — [[LeetCode/Greedy/Jump Game II|Jump Game II]]
+	Medium
+- [ ] **Greedy** — [[LeetCode/Greedy/Maximum Subarray|Maximum Subarray]]
+	Medium
+- [ ] **Greedy** — [[LeetCode/Greedy/Merge Triplets to Form Target Triplet|Merge Triplets to Form Target Triplet]]
+	Medium
+- [ ] **Greedy** — [[LeetCode/Greedy/Partition Labels|Partition Labels]]
+	Medium
+- [ ] **Greedy** — [[LeetCode/Greedy/Valid Parenthesis String|Valid Parenthesis String]]
+	Medium
+- [ ] **Intervals** — [[LeetCode/Intervals/Meeting Rooms|Meeting Rooms]]
+	Easy
+- [ ] **Intervals** — [[LeetCode/Intervals/Insert Interval|Insert Interval]]
+	Medium
+- [ ] **Intervals** — [[LeetCode/Intervals/Meeting Rooms II|Meeting Rooms II]]
+	Medium
+- [ ] **Intervals** — [[LeetCode/Intervals/Merge Intervals|Merge Intervals]]
+	Medium
+- [ ] **Intervals** — [[LeetCode/Intervals/Non Overlapping Intervals|Non Overlapping Intervals]]
+	Medium
+- [ ] **Intervals** — [[LeetCode/Intervals/Minimum Interval to Include Each Query|Minimum Interval to Include Each Query]]
+	Hard
+- [ ] **Math & Geometry** — [[LeetCode/Math & Geometry/Happy Number|Happy Number]]
+	Easy
+- [ ] **Math & Geometry** — [[LeetCode/Math & Geometry/Plus One|Plus One]]
+	Easy
+- [ ] **Math & Geometry** — [[LeetCode/Math & Geometry/Detect Squares|Detect Squares]]
+	Medium
+- [ ] **Math & Geometry** — [[LeetCode/Math & Geometry/Multiply Strings|Multiply Strings]]
+	Medium
+- [ ] **Math & Geometry** — [[LeetCode/Math & Geometry/Pow(x, n)|Pow(x, n)]]
+	Medium
+- [ ] **Math & Geometry** — [[LeetCode/Math & Geometry/Rotate Image|Rotate Image]]
+	Medium
+- [ ] **Math & Geometry** — [[LeetCode/Math & Geometry/Set Matrix Zeroes|Set Matrix Zeroes]]
+	Medium
+- [ ] **Math & Geometry** — [[LeetCode/Math & Geometry/Spiral Matrix|Spiral Matrix]]
+	Medium
+- [ ] **Bit Manipulation** — [[LeetCode/Bit Manipulation/Counting Bits|Counting Bits]]
+	Easy
+- [ ] **Bit Manipulation** — [[LeetCode/Bit Manipulation/Missing Number|Missing Number]]
+	Easy
+- [ ] **Bit Manipulation** — [[LeetCode/Bit Manipulation/Number of 1 Bits|Number of 1 Bits]]
+	Easy
+- [ ] **Bit Manipulation** — [[LeetCode/Bit Manipulation/Reverse Bits|Reverse Bits]]
+	Easy
+- [ ] **Bit Manipulation** — [[LeetCode/Bit Manipulation/Single Number|Single Number]]
+	Easy
+- [ ] **Bit Manipulation** — [[LeetCode/Bit Manipulation/Reverse Integer|Reverse Integer]]
+	Medium
+- [ ] **Bit Manipulation** — [[LeetCode/Bit Manipulation/Sum of Two Integers|Sum of Two Integers]]
+	Medium
 
 
 ## HLD
@@ -319,9 +319,9 @@ related:
 - [x] **V1 · Ch 02** — Capacity estimation
 - [x] **V1 · Ch 03** — Interview structure
 - [x] **V1 · Ch 04** — [[System_Design - HLD/Rate Limiter|Rate limiting]]
-- [ ] **V1 · Ch 05** — [[System_Design - HLD/Consistent Hashing|Consistent hashing]]
+- [x] **V1 · Ch 05** — [[System_Design - HLD/Consistent Hashing|Consistent hashing]]
 	Related: [[Database Sharding]]
-- [ ] **V1 · Ch 06** — [[System_Design - HLD/Key-Value Store|Key-value storage]]
+- [x] **V1 · Ch 06** — [[System_Design - HLD/Key-Value Store|Key-value storage]]
 	Related: [[CAP Theorem]], [[System_Design - HLD/Consistent Hashing|Consistent Hashing]]
 - [ ] **V1 · Ch 07** — [[System_Design - HLD/Distributed Unique ID Generator|Distributed unique identifiers]]
 - [ ] **V1 · Ch 08** — Short URLs

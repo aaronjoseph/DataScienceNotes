@@ -103,12 +103,14 @@ $$
 
 Notice that $W$ and $R$ control *latency* as well as consistency: the coordinator only waits for the fastest $W$ (or $R$) nodes and replicates to the rest asynchronously.
 
-| Configuration ($N = 3$) | Effect | Tradeoff |
-|---|---|---|
-| $W = 1, R = 1$ | Ultra-fast reads and writes | Eventual consistency ($1 + 1 \le 3$); reads may see stale data |
-| $W = 3, R = 1$ | **Fast reads** ($R = 1$), strong consistency | Slow writes (all $3$ replicas must ACK) |
-| $W = 1, R = 3$ | **Fast writes** ($W = 1$), strong consistency | Slow reads (must query and reconcile all $3$ replicas) |
-| $W = 2, R = 2$ | **Balanced strong consistency** ($2 + 2 > 3$) | Tolerates 1 down node for both reads and writes |
+| Configuration ($N = 3$) | Effect                                        | Tradeoff                                                       |
+| ----------------------- | --------------------------------------------- | -------------------------------------------------------------- |
+| $W = 1, R = 1$          | Ultra-fast reads and writes                   | Eventual consistency ($1 + 1 \le 3$); reads may see stale data |
+| $W = 3, R = 1$          | **Fast reads** ($R = 1$), strong consistency  | Slow writes (all $3$ replicas must ACK)                        |
+| $W = 1, R = 3$          | **Fast writes** ($W = 1$), strong consistency | Slow reads (must query and reconcile all $3$ replicas)         |
+| $W = 2, R = 2$          | **Balanced strong consistency** ($2 + 2 > 3$) | Tolerates 1 down node for both reads and writes                |
+
+![[Excalidraw/Key-Value Store - Quorum Configurations.excalidraw|700]]
 
 ### Consistency Models
 

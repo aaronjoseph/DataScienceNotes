@@ -48,54 +48,6 @@
         ]
       },
       {
-        "id": "bf5f241efe352663",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "c9d9b306bcb719dd",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Data Engineering/CAP Theorem.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "CAP Theorem"
-            }
-          },
-          {
-            "id": "1523fb93005931b0",
-            "type": "leaf",
-            "state": {
-              "type": "webviewer",
-              "state": {
-                "url": "https://www.infoq.com/articles/cap-twelve-years-later-how-the-rules-have-changed/",
-                "title": "CAP Twelve Years Later: How the \"Rules\" Have Changed - InfoQ",
-                "mode": "webview"
-              },
-              "icon": "globe-2",
-              "title": "CAP Twelve Years Later: How the \"Rules\" Have Changed - InfoQ"
-            }
-          },
-          {
-            "id": "21e89e0f6ba8cdec",
-            "type": "leaf",
-            "state": {
-              "type": "webviewer",
-              "state": {
-                "url": "https://paperswelove.org/file/pwl-nyc/the-distributed-consensus-collection/Gilbert2002.pdf",
-                "title": "Page not found · GitHub Pages",
-                "mode": "webview"
-              },
-              "icon": "globe-2",
-              "title": "Page not found · GitHub Pages"
-            }
-          }
-        ]
-      },
-      {
         "id": "062a75ad8cc2b67b",
         "type": "tabs",
         "children": [
@@ -105,22 +57,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "System_Design - HLD/Key-Value Store.md",
-                "mode": "preview",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
+                "file": "Science/Exact IDs vs Semantic Search in RAG.md",
+                "mode": "source",
+                "source": false
               },
               "icon": "lucide-file",
-              "title": "Key-Value Store"
+              "title": "Exact IDs vs Semantic Search in RAG"
             }
           }
         ]
@@ -182,8 +124,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       },
       {
         "id": "19e45c36a4f97aeb",
@@ -196,7 +137,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "System_Design - HLD/Key-Value Store.md",
+                "file": "Science/Exact IDs vs Semantic Search in RAG.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -231,8 +172,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 313.5,
-    "collapsed": true
+    "width": 313.5
   },
   "right": {
     "id": "a0444c96ed4a9f15",
@@ -248,7 +188,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "System_Design - HLD/Key-Value Store.md",
+                "file": "Science/Exact IDs vs Semantic Search in RAG.md",
                 "collapseAll": false,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -297,7 +237,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "System_Design - HLD/Key-Value Store.md",
+                "file": "Science/Exact IDs vs Semantic Search in RAG.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -380,14 +320,16 @@
       "copilot:Open Copilot Agent Chat": false
     }
   },
-  "active": "fa313b72b518f7cb",
+  "active": "7e2d860bf472bcc0",
   "lastOpenFiles": [
-    "Data Engineering/CAP Theorem.md",
+    "Action-Plan Kanban.md",
+    "Action Plan.base",
     "System_Design - HLD/Key-Value Store.md",
+    "Excalidraw/Key-Value Store - Quorum Configurations.excalidraw.md",
+    "Data Engineering/CAP Theorem.md",
     "Excalidraw/CAP Theorem - Partition Tradeoffs.excalidraw.md",
     "System_Design - HLD/Consistent Hashing.md",
     "Home.md",
-    "Action-Plan Kanban.md",
     "System_Design - HLD/Distributed Unique ID Generator.md",
     "Excalidraw/Unique ID Generator - Snowflake 64-Bit Layout.excalidraw.md",
     "Excalidraw/Unique ID Generator - Approach Comparison.excalidraw.md",
@@ -406,12 +348,9 @@
     "agent_instructions",
     "LeetCode/Arrays & Hashing/Two Sum.md",
     "Science/Exact IDs vs Semantic Search in RAG.md",
-    "Action Plan.base",
     "LLD/Ecommerce Cart Stock and Orders.md",
     "AGENTS.md",
     "System_Design - HLD/Action-Plan HLD.md",
-    "Action-Plan.md",
-    "LLD/Action-Plan LLD.md",
     "Job Interviews/1740746010494.pdf",
     "Job Interviews/Data_Science_Question.pdf",
     "Job Interviews/Company_Interviews/Attachements/Pasted image 1.png",
