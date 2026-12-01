@@ -89,7 +89,7 @@ These connections identify useful prerequisites and follow-on topics. Unless lis
 
 ### LLM Applications
 
-[[Retrieval-Augmented Generation]], [[LLM Evaluation]], [[Prompt Injection]], [[Tool Calling]], [[Model Context Protocol]], [[Structured Outputs]], and [[Multi-Agent Systems]]. These support the portfolio project in [[Action-Plan]].
+[[Retrieval-Augmented Generation]], [[LLM Evaluation]], [[Prompt Injection]], [[Tool Calling]], [[Model Context Protocol]], [[Structured Outputs]], and [[Multi-Agent Systems]]. These support the portfolio project in [[Action-Plan Kanban]].
 
 ### Learning to Rank
 
@@ -240,7 +240,7 @@ This was a documentation review with primary sources, not a cloud deployment or 
 
 ## Transformer and LLM Track: 27 September 2026
 
-Expanded the transformer notes from short summaries into study notes, and added four notes that close gaps identified in [[Action-Plan]].
+Expanded the transformer notes from short summaries into study notes, and added four notes that close gaps identified in [[Action-Plan Kanban]].
 
 - **Substantively rewritten (13):** [[Transformers]], [[Encoder-Only Model (Transformers)]], [[Decoder-Only Model (Transformers)]], [[Encoder-Decoder Model (Transformers)]], [[BERT]], [[RoBERTa]], [[Language Model]], [[Layer Normalization]], [[Sequence Models]], [[Machine Translation]], [[Transformer Papers]], [[Research_Paper/Attention is not all you need]], and the new subword section of [[Tokenization]].
 - **Corrected:** [[Layer Normalization]] previously described batch-wise, per-feature statistics, which is batch normalization, and presented internal covariate shift as settled. [[Tokenization - NLP]] now points to [[Tokenization]] and no longer calls tokenization mandatory.
@@ -276,7 +276,7 @@ Expanded the transformer notes from short summaries into study notes, and added 
 ## Decision Models and Agents: 29 September 2026
 
 - **New notes (4):** [[Structured Outputs]] and [[Multi-Agent Systems]] (search-tagged, in the LLM Applications group), [[System One Models]] (TypeSafe's Jev; tagged `ai-engineering` only), and [[Discriminative and Generative Models]] (`ds-foundations`).
-- **Links added** from [[Tool Calling]], [[Probability Calibration]], [[Logistic Regression]], [[Naive Bayes]], and [[Action-Plan]].
+- **Links added** from [[Tool Calling]], [[Probability Calibration]], [[Logistic Regression]], [[Naive Bayes]], and [[Action-Plan Kanban]].
 - **Sources opened:** the TypeSafe announcement blog and documentation pages (introduction, System One, AI primer, confidence, Noul); OpenAI's Structured Outputs guide; Anthropic's "Building effective agents" and multi-agent research-system posts; the scikit-learn naive Bayes and LDA/QDA guides; and the JEM paper (HTML). Only abstracts were read for Ng and Jordan (2001), Willard and Louf, Grammar-Aligned Decoding, MAST, InstructGPT, and Tulu 3.
 - **Checked:** worked-example arithmetic was recalculated in Python. Obsidian rendered layout was not checked.
 - **Open:** TypeSafe's speed, cost, and calibration claims are vendor-reported and unverified; the blog's FAQ answers did not load.

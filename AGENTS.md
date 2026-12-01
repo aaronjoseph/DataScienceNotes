@@ -16,7 +16,7 @@ Stay within the requested scope: improving one note does not authorise reorganis
 
 ## Vault layout
 
-- **Vault root** holds dashboards, maps, and agent instructions only: `Home.md`, `Reading List.md`, `Search Engineering.md`, `Action-Plan.md`, `Action-Plan Kanban.md`, `Action Plan.base`, `AGENTS.md`, and `CLAUDE.md`. Place new topic notes in their matching topic folder rather than leaving them at root.
+- **Vault root** holds dashboards, maps, and agent instructions only: `Home.md`, `Reading List.md`, `Search Engineering.md`, `Action-Plan Kanban.md`, `Action Plan.base`, `AGENTS.md`, and `CLAUDE.md`. Place new topic notes in their matching topic folder rather than leaving them at root.
 - **Core engineering and science folders:**
   - `Science/` — data science, machine learning, deep learning, NLP/LLMs, search & IR theory, statistics, probability, mathematics, experimentation, and MLOps.
   - `Data Engineering/` — data engineering, distributed systems, databases, messaging, networking/APIs, backend correctness, DevOps/infrastructure, and programming/shell foundations referenced from HLD and LLD notes.
@@ -203,6 +203,7 @@ Adapt the body to the material:
   - `LLD/` — standalone, company-agnostic Low-Level Design problem notes combining object-oriented class design (interfaces, design patterns, concurrency/locking), relational database schema (tables, keys, indexes, constraints), Mermaid `classDiagram` and `erDiagram`, and runnable code where appropriate.
   - `Data Engineering/` — reusable distributed-systems, database, messaging, networking, backend-correctness, and infrastructure deep dives (such as `Saga Pattern.md`, `Two-Phase Commit.md`, `Kafka.md`, `RabbitMQ.md`, `Transaction Boundaries.md`, `Money and Currency Representation.md`, and `API Authorization Patterns.md`) referenced from `System_Design - HLD/` and `LLD/` notes.
   - Tag system design notes with `system-design` in YAML `tags` (and `lld` on `LLD/` notes, or `data-engineering` where appropriate).
+- **LLD naming and disambiguation:** Do not append `LLD` to filenames inside `LLD/` (the folder already conveys it); use explicit folder paths (`[[LLD/Notification Service|Notification Service]]` vs `[[System_Design - HLD/Notification Service|Notification Service]]`) when a matching HLD note exists.
 - **Recommended structure for `System_Design - HLD/` problem notes:** Organise substantive problem notes with clear sections (omitting sections only when they do not apply):
   1. **Problem Statement** — company-agnostic scope and goals.
   2. **Functional & Non-Functional Requirements** — include back-of-the-envelope capacity estimates in `$$...$$` display math where helpful.

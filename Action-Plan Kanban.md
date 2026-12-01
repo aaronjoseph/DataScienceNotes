@@ -353,8 +353,6 @@ related:
 
 ## HLD
 
-- [ ] [[System_Design - HLD/Action-Plan HLD|Action-Plan HLD (45-Question Bank)]]
-	Master HLD question bank
 - [ ] [[System_Design - HLD/Notification Service|Notification Service]]
 	Messaging · Delivery semantics, retries, DLQ, Saga vs 2PC
 - [ ] [[System_Design - HLD/Kafka Consumer Lag Debugging|Kafka Consumer Lag Debugging]]
@@ -397,10 +395,46 @@ related:
 	ML Systems · Real-time session signals, cold start, serving
 
 
+## LLD
+
+- [ ] [[LLD/Unix Find Command|Unix Find Command]]
+	Patterns · Composite tree, Strategy & Specification boolean predicates
+- [ ] [[LLD/Parking Lot|Parking Lot]]
+	OOP · Multi-floor grid, vehicle types, pluggable spot-assignment Strategy
+- [ ] [[LLD/Thread-Safe Cache|Thread-Safe Cache]]
+	Concurrency · Pluggable LRU/LFU/FIFO Strategy, lock striping, tested Python
+- [ ] [[LLD/Notification Service|Notification Service]]
+	Patterns · Strategy/Factory/Observer channels + delivery schema
+- [ ] [[LLD/Meeting Room Scheduler|Meeting Room Scheduler]]
+	Scheduling · Inclusive interval overlap, free rooms, atomic recurrent bookings
+- [ ] [[LLD/Vending Machine|Vending Machine]]
+	State Machine · Exact payment without change, cancel/refund, restock
+- [ ] [[LLD/Ecommerce Cart Stock and Orders|E-Commerce Cart, Stock & Orders]]
+	Commerce · Stock-bounded carts, atomic checkout, cancellation restock
+- [ ] [[LLD/Music Streaming and Search|Music Streaming & Search]]
+	Search & State · Multi-index song catalogue + per-user playback session
+- [ ] [[LLD/Logging Framework|Logging Framework]]
+	Infrastructure · Sequence validation, FILE/TOOL sinks, ACK/REJECTED, range queries
+- [ ] [[LLD/Pizza Pricing System|Pizza Pricing System]]
+	Patterns · Decorator pricing, rule validator, size-based caps & tax modifiers
+- [ ] [[LLD/Voting System|Voting System]]
+	DB & AuthZ · Multi-tenant polls, single/multi-select constraints, ACLs, archival
+- [ ] [[LLD/Train Search and Booking System|Train Search & Booking System]]
+	DB Schema · Ordered intermediate stops, segment seats, quotas, coupons
+- [ ] [[LLD/Social Media Feed|Social Media Feed]]
+	API & DB · Social graph schema, fan-out strategies, cursor-pagination API
+
+
+## Science
+
+- [ ] [[Science/Exact IDs vs Semantic Search in RAG|RAG Exact ID vs. Semantic Search]]
+	RAG · Match "Order #1234" without returning "Order #1235"
+
+
 
 
 %% kanban:settings
 ```
-{"kanban-plugin":"board","list-collapse":[false,false,false],"show-checkboxes":true}
+{"kanban-plugin":"board","list-collapse":[false,false,false,false,false],"show-checkboxes":true}
 ```
 %%

@@ -159,7 +159,7 @@ Use it only when most of these hold:
 - Each answer is valuable enough to pay roughly an order of magnitude more in tokens.
 - You can evaluate final outcomes and trace intermediate steps.
 
-Otherwise, prefer a single call, a fixed workflow, or one agent. [[Action-Plan]] applies the same rule to the portfolio project: avoid multi-agent orchestration unless the problem genuinely needs multiple independent roles.
+Otherwise, prefer a single call, a fixed workflow, or one agent. [[Action-Plan Kanban]] applies the same rule to the portfolio project: avoid multi-agent orchestration unless the problem genuinely needs multiple independent roles.
 
 Fast typed classifiers can sit inside these designs as cheap gates, for example to route, check guardrails, or decide when to escalate. [[System One Models]] are marketed for this role; evaluate them like any other component.
 

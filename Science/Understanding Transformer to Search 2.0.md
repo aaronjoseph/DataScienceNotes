@@ -563,7 +563,7 @@ These are the direct model/input readings identified above; `Language Model` pro
 
 ### Supporting and contextual matches
 
-- [[Action-Plan]] — Existing broader preparation plan; use this document for the focused sequence.
+- [[Action-Plan Kanban]] — Existing broader preparation plan; use this document for the focused sequence.
 - [[Active Learning]] — Choosing examples for the offline annotation/retraining loop.
 - [[Annotation Agreement]] — Agreement and ambiguous relevance-label boundaries.
 - [[Candidate Generation]] — Retrieval sources, budgets, and candidate assembly.

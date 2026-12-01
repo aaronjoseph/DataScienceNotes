@@ -150,7 +150,7 @@ A support assistant answers "What is the refund window for opened electronics?" 
 - [[Hybrid Retrieval]], [[Cross-Encoder]], and [[Search Ranking]] — The retrieval and ranking stages.
 - [[LLM Evaluation]] — Measuring answer quality.
 - [[Prompt Injection]] and [[Tool Calling]] — Safety and tool workflows.
-- [[Action-Plan]] — The portfolio project that builds this pipeline.
+- [[Action-Plan Kanban]] — The portfolio project that builds this pipeline.
 
 ## References & Useful Links
 

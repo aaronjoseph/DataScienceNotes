@@ -5,7 +5,7 @@ tags:
   - ds-foundations
 ---
 
-Back to [[Science/Action-Plan Science|Action-Plan Science]] · [[Action-Plan]] · [[Home]].
+Back to [[Action-Plan Kanban#Science|Action-Plan Kanban]] · [[Home]].
 
 ## Problem
 

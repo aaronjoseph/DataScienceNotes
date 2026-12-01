@@ -8,8 +8,7 @@ Central directory and Map of Content for this knowledge vault. The vault root ho
 
 ## Dashboards & Maps
 
-- [[Action-Plan]] — Concise Senior/Staff ML & Search engineering career plan and 12-week roadmap.
-- [[Action-Plan Kanban]] — Active interview pipeline, coding backlog, system design backlog, and study checklists.
+- [[Action-Plan Kanban]] — Active coding, HLD, LLD, and Science study board.
 - [[Reading List]] — Saved external links, interview write-ups, articles, and papers with concise summaries.
 - [[Action Plan.base]] — Obsidian Base table views for search notes by stage, track, and classification.
 - [[Search Engineering]] — Structured learning map for query understanding, indexing, retrieval, ranking, evaluation, and serving.
@@ -18,7 +17,7 @@ Central directory and Map of Content for this knowledge vault. The vault root ho
 
 ### High-Level System Design (`System_Design - HLD/`)
 
-Standalone, company-agnostic end-to-end architecture designs (plus [[System_Design - HLD/Action-Plan HLD|Action-Plan HLD]]):
+Standalone, company-agnostic end-to-end architecture designs (tracked on [[Action-Plan Kanban#HLD|Action-Plan Kanban]]):
 
 - **Messaging, Orders & Real-Time:** [[System_Design - HLD/Notification Service|Notification Service]], [[System_Design - HLD/Kafka Consumer Lag Debugging|Kafka Consumer Lag Debugging]], [[System_Design - HLD/Order Management System|Order Management System]], [[System_Design - HLD/Order State Orchestration and Live Tracking|Order State Orchestration and Live Tracking]], [[System_Design - HLD/Collaborative Document Editor|Collaborative Document Editor]]
 - **Scale, Scheduling & Feeds:** [[System_Design - HLD/Rate Limiter|Rate Limiter]], [[System_Design - HLD/Distributed Job Scheduler|Distributed Job Scheduler]], [[System_Design - HLD/Metrics Logging and Monitoring System|Metrics Logging and Monitoring System]], [[System_Design - HLD/Quick-Commerce Surge Architecture|Quick-Commerce Surge Architecture]], [[System_Design - HLD/Social Media Feed|Social Media Feed]]
@@ -26,13 +25,21 @@ Standalone, company-agnostic end-to-end architecture designs (plus [[System_Desi
 
 ### Low-Level Design (`LLD/`)
 
-Class design, relational database schemas, concurrency, and runnable implementations:
+Class design, relational database schemas, concurrency, and runnable implementations (tracked on [[Action-Plan Kanban#LLD|Action-Plan Kanban]]):
 
-- [[LLD/Notification Service LLD|Notification Service LLD]] — Pluggable channel Strategy, Factory/Observer patterns, and delivery schema.
+- [[LLD/Unix Find Command|Unix Find Command]] — In-memory file search with Strategy & Specification boolean predicates.
+- [[LLD/Parking Lot|Parking Lot]] — Multi-floor grid, vehicle types, pluggable spot-assignment Strategy, and park/unpark flows.
+- [[LLD/Thread-Safe Cache|Thread-Safe Cache]] — Pluggable eviction policies (LRU/LFU/FIFO), concurrency control, and tested Python code.
+- [[LLD/Notification Service|Notification Service]] — Pluggable channel Strategy, Factory/Observer patterns, and delivery schema.
+- [[LLD/Meeting Room Scheduler|Meeting Room Scheduler]] — Inclusive interval overlap, free-room search, and atomic recurrent bookings.
+- [[LLD/Vending Machine|Vending Machine]] — State pattern lifecycle, exact payment without change, cancel/refund, and restock.
+- [[LLD/Ecommerce Cart Stock and Orders|E-Commerce Cart, Stock & Orders]] — Stock-bounded carts, atomic checkout, and cancellation restock.
+- [[LLD/Music Streaming and Search|Music Streaming & Search]] — Multi-index song catalogue and per-user playback session state machine.
+- [[LLD/Logging Framework|Logging Framework]] — Multi-module sequence validation, FILE/TOOL sinks, ACK/REJECTED, and log queries.
+- [[LLD/Pizza Pricing System|Pizza Pricing System]] — Decorator pattern for base/toppings/tax, serving tiers, and size-based rules.
 - [[LLD/Voting System|Voting System]] — Multi-tenant polling, access control, time windows, and archival schema.
 - [[LLD/Train Search and Booking System|Train Search and Booking System]] — Stop-order modelling, segment seat allocation, quotas, and coupons.
-- [[LLD/Thread-Safe Cache|Thread-Safe Cache]] — Pluggable eviction policies (LRU/LFU/FIFO), concurrency control, and tested Python code.
-- [[LLD/Social Media Feed LLD|Social Media Feed LLD]] — Cursor pagination API, fan-out strategies, and relational schema.
+- [[LLD/Social Media Feed|Social Media Feed]] — Cursor pagination API, fan-out strategies, and relational schema.
 
 ### Data Engineering & Distributed Systems (`Data Engineering/`)
 
