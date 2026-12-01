@@ -100,15 +100,21 @@ Assign YAML `tags` based on **what a note teaches** rather than strictly its fol
 - Link meaningful prerequisites, related methods, contrasting ideas, and applications, usually at the first useful occurrence rather than every repetition. Do not add generic hub links that serve no purpose in this vault.
 - Prefer existing notes. Prospective links to useful missing topics are allowed when listed under a TODO or open question; do not create empty files solely to resolve links.
 - Preserve `![[...]]` embeds, block identifiers, and headings that other notes link to.
+- **Avoid duplicating existing vault notes — embed in a collapsed callout:** When a section builds on a concept that already has a dedicated note in the vault (such as `CAP Theorem`, `Consistent Hashing`, or `Two-Phase Commit`), write a brief 1–2 line framing specific to the current note and transclude the existing note inside a collapsed callout instead of repeating its definitions:
+  ```markdown
+  > [!note]- CAP Theorem (click to expand full note)
+  > ![[CAP Theorem]]
+  ```
+  Use a section embed (`![[Note Title#Heading]]`) when only one subsection is relevant.
 - Add `## Related Notes` only when useful connections are not already clear from the body.
 
 ### 5. Curate references
 
-- Put all external resource links in a final section titled exactly `## References & Useful Links`.
-- When refining a note, consolidate bare URLs, inline web citations, HTML resource links, and scattered resource lists into that section, keeping their context and attribution.
-- Use descriptive Markdown links, each followed by a short explanation of what it supports or teaches. Prefer a few relevant sources to a long undifferentiated list.
-- For claim-level attribution, use Obsidian footnotes: `[^1]` in the body and `[^1]: [Source title](https://example.com) — Supporting context.` in the references section. Reuse an identifier for the same source and give each marker exactly one definition. Plain `[1]` markers are not footnotes.
-- Keep local attachment embeds beside the explanation they illustrate; move links to externally hosted illustrations into the references section.
+- Embed external resources as **direct clickable inline Markdown links** (`[Descriptive Source Title](https://example.com)`) right where the concept or claim is discussed, so the reader can click straight through while reading without scrolling to the bottom of the page.
+- **Do not hide clickable web links behind footnote indirection** (`[^1]`, `[^source]`) that forces the reader to jump to the bottom of the note to follow the link.
+- You may also include an optional `## References & Useful Links` section at the bottom of a note as a concise bulleted further-reading list (each item a descriptive clickable Markdown link followed by a short explanation of what it supports or teaches).
+- Never use raw bare URLs, redirect/tracking wrapper URLs, or unverified/fabricated URLs. Always link to verified canonical URLs.
+- Keep local attachment embeds beside the explanation they illustrate; move links to externally hosted illustrations into clickable links rather than raw image URLs.
 - URLs that are literal inputs in a code example are code data, not citations; leave them in place.
 - Do not fabricate references to fill a template. If research is incomplete, record the gap explicitly.
 
@@ -126,7 +132,7 @@ Assign YAML `tags` based on **what a note teaches** rather than strictly its fol
 
 - A callout is a blockquote that begins with a typed marker, for example `> [!warning] Check the assumption`. Use `note` or `info` for context, `tip` for practical guidance, `warning` for material caveats, `question` for a genuine open question, and `example` for exercises. Types are case-insensitive; `+` or `-` immediately after the type makes the callout foldable (expanded or collapsed).
 - Reserve callouts for brief asides: normally one short paragraph with a short, descriptive title. Keep multi-paragraph explanations, worked examples, and comparison tables in the ordinary body under headings.
-- Collapse callouts only for optional detail such as a supplementary derivation or exercise solution, never for the only explanation of a core concept. Avoid adjacent or nested callouts used as decoration.
+- Collapse callouts only for optional detail such as a supplementary derivation, exercise solution, or a transcluded existing vault note (`> ![[Note Title]]`), never for the only explanation of a core concept that has no standalone note. Avoid adjacent or nested callouts used as decoration.
 - Reserve blockquotes for quotations and callouts; do not use a plain `>` block as decorative indentation.
 
 ### Layout and readability
@@ -173,7 +179,7 @@ Use this starting point for substantive concept notes. Omit unnecessary sections
 
 ```markdown
 ## Overview
-Explain what the topic is, why it matters, and when it is useful.[^1]
+Explain what the topic is, why it matters, and when it is useful, using direct clickable links such as [Source title](https://example.com) where helpful.
 
 ## Key Concepts
 - **Concept:** Explain the idea and link to an existing related note where useful.
@@ -194,7 +200,7 @@ Explain important caveats, failure modes, or common misconceptions.
 - TODO: Record a specific unresolved question, if any.
 
 ## References & Useful Links
-[^1]: [Source title](https://example.com) — Describe the supporting material.
+- [Source title](https://example.com) — Optional further-reading summary of the supporting material.
 ```
 
 Adapt the body to the material:
@@ -202,7 +208,7 @@ Adapt the body to the material:
 - **Research papers:** Problem, contribution, method, experimental evidence, limitations, and connections. Separate the paper's claims from your assessment; record title, authors, and year when verified.
 - **Practical guides:** Purpose, prerequisites, commands or steps, expected outcome, and pitfalls.
 - **Interview notes:** Question, reasoning, answer, and follow-up questions. Preserve unanswered exercises as such.
-- **Study plans:** Learning goals, sequence, exercises, and completion criteria. Keep resource URLs in the final references section.
+- **Study plans:** Learning goals, sequence, exercises, and completion criteria. Use direct clickable inline links where resources are referenced, plus a summary list under `## References & Useful Links` if helpful.
 - **Comparison notes:** Shared purpose, meaningful differences, tradeoffs, and when to choose each option.
 
 ## System Design & architecture notes
@@ -221,7 +227,7 @@ Adapt the body to the material:
   5. **Data Model & Scaling Tradeoffs** — schemas, storage engine choices, indexing, partitioning/sharding, and caching.
   6. **Failure Modes & Bottlenecks** — single points of failure, retries, backpressure, and degraded behaviour.
   7. **Worked Example** — trace a concrete request, traffic spike, or failure scenario step by step.
-  8. **Related Notes** and **References & Useful Links** — keep all external citations in the final `## References & Useful Links` section.
+  8. **Related Notes** and **References & Useful Links** — embed direct clickable external links inline where referenced, and optionally summarise further reading under `## References & Useful Links`.
 - **Excalidraw diagrams:** For custom visual diagrams that the user should be able to edit inside Obsidian, prefer creating native Excalidraw drawings in `Excalidraw/<Topic> - <Title>.excalidraw.md` (following `agent_instructions/excalidraw.md`) and embedding them via `![[Excalidraw/<Topic> - <Title>.excalidraw|700]]` instead of generating static PNG images. **Before presenting or pushing any Excalidraw diagram**, strictly enforce 8-character alphanumeric element IDs (`^[A-Za-z0-9]{8}$` with `\n\n` separators in `## Text Elements` so Obsidian Excalidraw's parser never merges text blocks), run a zero-overlap bounding-box check, and visually inspect a full rendered preview of the diagram for spacing and readability.
 - **Mermaid diagram conventions:** Use Mermaid diagrams liberally to make architectures, request/failure flows, schemas, class structures, and state machines scannable.
   - Use Obsidian-supported diagram types: `flowchart TD` / `flowchart LR`, `sequenceDiagram`, `stateDiagram-v2`, `classDiagram`, and `erDiagram`.
@@ -235,13 +241,13 @@ Adapt the body to the material:
 - Immediately after YAML frontmatter, start the body with `## Template`, followed directly by `## Complexity`, before the problem description, reasoning, and worked examples.
 - Put the existing reusable algorithm template or primary solution implementation in the template section. Use language-labelled code fences and language subheadings where useful. If no standalone template exists, use the existing primary implementation rather than inventing a second version.
 - State both time and auxiliary-space complexity beside the template, define the size variables, and preserve distinctions between approaches, expected or worst-case bounds, and output-space accounting. Keep the complexity explanation with its section.
-- Keep detailed walkthroughs, alternative implementations, pitfalls, links, embeds, metadata, and unfinished work below these two sections. Move existing content rather than duplicating it, preserve heading targets, and keep external references in the final `## References & Useful Links` section.
+- Keep detailed walkthroughs, alternative implementations, pitfalls, links, embeds, metadata, and unfinished work below these two sections. Move existing content rather than duplicating it, preserve heading targets, and use direct clickable Markdown links for problem URLs and external references (and list further reading under `## References & Useful Links` where helpful).
 
 ## Before finishing
 
 - Review the diff (for example `git diff -- <file>`) for scope, accidental deletions, and lost context, including local PDFs, images, and embeds.
 - Check newly added internal links against actual files and headings; distinguish intentional prospective links from typos. Check affected embeds and anchors.
-- Confirm external references are in the final `## References & Useful Links` section and support the associated claims.
+- Confirm external references use verified, direct clickable inline Markdown links (not footnote-only indirection or redirect URLs) and support the associated claims.
 - Check Markdown fences, heading hierarchy, tables, math delimiters, callout `>` prefixes, and preserved metadata.
 - For layout changes, inspect the affected section in Obsidian reading view at normal note width when available (wrapping, table width, hierarchy, callout size). Otherwise state that the rendered layout remains unverified.
 - Summarise the files changed, substantive improvements, and unresolved factual or source-access gaps. Report only checks actually performed, and do not claim the whole vault was reviewed after a targeted edit.

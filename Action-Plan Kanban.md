@@ -321,8 +321,9 @@ related:
 - [x] **V1 · Ch 04** — [[System_Design - HLD/Rate Limiter|Rate limiting]]
 - [ ] **V1 · Ch 05** — [[System_Design - HLD/Consistent Hashing|Consistent hashing]]
 	Related: [[Database Sharding]]
-- [ ] **V1 · Ch 06** — Key-value storage
-- [ ] **V1 · Ch 07** — Distributed unique identifiers
+- [ ] **V1 · Ch 06** — [[System_Design - HLD/Key-Value Store|Key-value storage]]
+	Related: [[CAP Theorem]], [[System_Design - HLD/Consistent Hashing|Consistent Hashing]]
+- [ ] **V1 · Ch 07** — [[System_Design - HLD/Distributed Unique ID Generator|Distributed unique identifiers]]
 - [ ] **V1 · Ch 08** — Short URLs
 - [ ] **V1 · Ch 09** — Web crawling
 - [ ] **V1 · Ch 10** — [[System_Design - HLD/Notification Service|Notifications]]
