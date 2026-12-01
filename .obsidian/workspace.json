@@ -55,14 +55,14 @@
             "id": "7e2d860bf472bcc0",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "split-diff-view",
               "state": {
-                "file": "Science/Exact IDs vs Semantic Search in RAG.md",
-                "mode": "source",
-                "source": false
+                "aFile": "Science/Exact IDs vs Semantic Search in RAG.md",
+                "bFile": "Science/Exact IDs vs Semantic Search in RAG.md",
+                "aRef": ""
               },
-              "icon": "lucide-file",
-              "title": "Exact IDs vs Semantic Search in RAG"
+              "icon": "diff",
+              "title": "Diff: Exact IDs vs Semantic Search in RAG  (Working Tree)"
             }
           }
         ]
@@ -137,7 +137,6 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Science/Exact IDs vs Semantic Search in RAG.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -188,7 +187,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Science/Exact IDs vs Semantic Search in RAG.md",
                 "collapseAll": false,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -237,7 +235,6 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Science/Exact IDs vs Semantic Search in RAG.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -322,6 +319,9 @@
   },
   "active": "7e2d860bf472bcc0",
   "lastOpenFiles": [
+    "Data Engineering/API Authorization Patterns.md",
+    "Science/Query Understanding.md",
+    "Science/Exact IDs vs Semantic Search in RAG.md",
     "Action-Plan Kanban.md",
     "Action Plan.base",
     "System_Design - HLD/Key-Value Store.md",
@@ -347,10 +347,8 @@
     "agent_instructions/excalidraw.md",
     "agent_instructions",
     "LeetCode/Arrays & Hashing/Two Sum.md",
-    "Science/Exact IDs vs Semantic Search in RAG.md",
     "LLD/Ecommerce Cart Stock and Orders.md",
     "AGENTS.md",
-    "System_Design - HLD/Action-Plan HLD.md",
     "Job Interviews/1740746010494.pdf",
     "Job Interviews/Data_Science_Question.pdf",
     "Job Interviews/Company_Interviews/Attachements/Pasted image 1.png",

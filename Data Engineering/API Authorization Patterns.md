@@ -67,7 +67,7 @@ WHERE order_id = :order_id
 ```
 
 > [!warning] UUIDs Are Not Authorization
-> Switching sequential integer IDs (`/orders/999`) to UUIDv4 (`/orders/3f8a...`) reduces blind enumeration, **but does not fix BOLA**. UUIDs still leak via browser history, server logs, referer headers, shared screenshots, and support tickets. Always enforce server-side ownership checks regardless of ID format.
+> Switching sequential integer IDs (`/orders/999`) to UUIDv4 (`/orders/3f8a...`) reduces blind enumeration, **but does not fix BOLA**. UUIDs still leak via browser history, server logs, `Referer` headers, shared screenshots, and support tickets. Always enforce server-side ownership checks regardless of ID format.
 
 ### `403 Forbidden` vs `404 Not Found`: The Information-Disclosure Tradeoff
 
@@ -101,7 +101,7 @@ sequenceDiagram
     participant DB as Database (Tenant Scoped)
 
     Client->>GW: GET /orders/999 (Authorization: Bearer JWT, spoofed X-Tenant-Id: B)
-    GW->>GW: Verify JWT signature & exp; STRIP spoofed headers
+    GW->>GW: Verify JWT signature & exp, STRIP spoofed headers
     GW->>Ctrl: Forward request + verified Principal (user=101, tenant=A, role=USER)
     Ctrl->>Svc: getOrder(orderId=999, principal)
     Svc->>DB: SELECT * FROM orders WHERE id=999 AND tenant_id='A'
@@ -177,6 +177,7 @@ public class VulnerableController {
 ```java
 // Explicit allowlisted DTOs prevent Mass Assignment & Excessive Data Exposure
 public record UpdateProfileRequest(String displayName, String timezone) {}
+public record UserProfileResponse(Long id, String displayName, String timezone) {}
 public record OrderResponse(Long id, String status, long totalMinor, String currency) {}
 
 @Service
