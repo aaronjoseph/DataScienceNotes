@@ -407,6 +407,28 @@ related:
 
 ## Science
 
+- [ ] [[Science/ML and LLM Interview Questions|ML & LLM Interview Questions (35-Topic Hub)]]
+	Hub · 35 ML, MLOps & LLM interview topics mapped to concept notes
+- [ ] [[Science/AI vs ML vs LLM|AI vs. ML vs. LLM]]
+	Foundations · Nested hierarchy, scope, and when rules/tabular ML beat LLMs
+- [ ] [[Science/LLM Hallucination and Grounding|LLM Hallucination & Grounding]]
+	LLMs · Next-token causes, RAG/tool grounding, and abstention rules
+- [ ] [[Science/LLM Context Windows|LLM Context Windows]]
+	LLMs · Lost in the Middle, cost/latency tradeoffs, and overflow fixes
+- [ ] [[Science/Prompting and Decoding|Prompting & Decoding (Temperature)]]
+	LLMs · System vs. user prompt, shot counts, and temperature sampling
+- [ ] [[Science/LLM Post-Training (SFT vs RLHF)|LLM Post-Training (SFT vs. RLHF)]]
+	LLMs · Pretraining -> SFT -> RLHF/DPO alignment vs. RAG for facts
+- [ ] [[Science/LLM Caching|LLM Caching]]
+	LLM Systems · Exact, semantic, provider prefix, and tool caching
+- [ ] [[Science/LLM Guardrails and Privacy|LLM Guardrails & Privacy]]
+	Security · PII/DPA risks, input/output guardrails, and prompt injection
+- [ ] [[Science/LLM Production Reliability|LLM Production Reliability]]
+	LLMOps · Drift, unpinned models, debugging playbook, latency/throughput
+- [ ] [[Science/Scoping AI Products|Scoping AI Products]]
+	Product & Systems · 5-gate checklist before adding AI to a product
+- [ ] [[Science/LLM-as-a-Judge|LLM-as-a-Judge]]
+	Evaluation · Pointwise/pairwise judges, 5 biases, Cohen's kappa & Rogan–Gladen calibration
 - [ ] [[Science/Exact IDs vs Semantic Search in RAG|RAG Exact ID vs. Semantic Search]]
 	RAG · Match "Order #1234" without returning "Order #1235"
 

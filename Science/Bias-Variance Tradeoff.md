@@ -21,3 +21,20 @@ Theoretical results of statistics and Machine Learning is the fact that a model'
 Increasing model complexity will increase variance and reduce bias.
 Decreasing model complexity will increase bias and reduce variance.
 Hence called Bias-Variance Tradeoff
+
+## Diagnosing High Bias vs. High Variance
+
+- **Why higher complexity can hurt test accuracy**
+	- More flexible models fit training points — *including random noise* — driving training error near zero while degrading generalization on unseen test data (overfitting / high variance).
+
+| Symptom | Training Error | Test Error | Diagnosis & Next Fix |
+|---|---|---|---|
+| **High Bias (Underfitting)** | High | High | Model is too simple — add capacity, engineer better features ([[Feature Engineering]]), or reduce regularization |
+| **High Variance (Overfitting)** | Low | High | Model memorizes training noise — add data, apply [[L1 and L2 Regularization|regularization]], prune depth, or use ensembles ([[Random Forest]]) |
+| **Good Fit** | Low | Low (close gap) | Captures underlying signal without fitting noise |
+
+## Related Notes
+
+- [[L1 and L2 Regularization]] — Constraining weights to curb high variance.
+- [[Random Forest]] — Averaging bootstrapped trees on random feature subsets to reduce variance.
+- [[Feature Engineering]] — Adding domain features instead of needlessly increasing model complexity.

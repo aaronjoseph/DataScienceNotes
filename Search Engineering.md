@@ -9,6 +9,10 @@ tags:
 
 Use this map to build search fundamentals from the existing vault. Follow the main path first, then use supporting notes when you need more depth. The `#search-eng` tag means a note is relevant to this learning path; it does not certify factual review.
 
+> [!tip] Printable Study Booklets & Worksheets (PDF)
+> - [[Attachements/Search Engineering and Transformers Booklet.pdf|Search Engineering & Transformers Study Booklet (PDF)]] — Transformers from scratch (Encoder vs. Decoder), NER, BM25/SPLADE/Hybrid retrieval, ESCI/NDCG, and Search System Design.
+> - [[Attachements/AI Engineering - RAG, MCP, Agents and LLM-as-a-Judge Booklet.pdf|AI Engineering — RAG, MCP, Agents & LLM-as-a-Judge Study Booklet (PDF)]] — Production & Agentic RAG, Tool Calling/Constrained Decoding, MCP, LLM-as-a-Judge calibration math, and Multi-Agent E2E Evaluation.
+
 ## Page Properties and Callouts
 
 Central search pages use two text properties to make the map easier to filter without repeating note content:

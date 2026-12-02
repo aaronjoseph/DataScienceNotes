@@ -91,6 +91,14 @@ It is now the most frequent pair, so the second merge creates `un`. The pair `p 
 - **The tokenizer belongs to the model.** Token IDs from one model's vocabulary are meaningless to another; [[RoBERTa]] cannot reuse BERT's IDs.
 - **Spaces can matter.** Byte-level BPE tokenizers may treat a leading space as part of a word, so `boots` and ` boots` can receive different IDs.
 
+## Why Tokens Matter for LLM APIs
+
+For developers integrating LLM APIs, a token is the fundamental chunk of text (roughly 3/4 of an English word on average):
+
+- **API billing:** Providers charge separately per input token and per generated output token (often including system prompts and retrieved RAG chunks).
+- **Rate limits:** Quotas are enforced in **tokens per minute (TPM)** as well as requests per minute (RPM).
+- **Context window limits:** Model limits (e.g., 128K tokens) measure total tokens — not characters or words — across prompts, history, retrieved passages, and completion reserve (see [[LLM Context Windows]]).
+
 ## Related Notes
 
 - [[Inverted Index]] — Consumes analysed terms.

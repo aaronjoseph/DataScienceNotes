@@ -112,7 +112,7 @@ $$
 
 ## Model-Graded Evaluation
 
-Using a strong model as a judge scales evaluation, but it is a measurement instrument with known biases. Zheng et al. studied LLM-as-a-judge and identified **position**, **verbosity**, and **self-enhancement** biases, as well as limited reasoning ability. In their benchmarks, strong judges such as GPT-4 agreed with human preferences over 80% of the time, about the same level as agreement between humans.[^judge] That result is for their tasks and judges, not a guarantee for yours.
+Using a strong model as a judge scales evaluation, but it is a measurement instrument with known biases. Zheng et al. studied [[LLM-as-a-Judge|LLM-as-a-judge]] and identified **position**, **verbosity**, and **self-enhancement** biases, as well as limited reasoning ability. In their benchmarks, strong judges such as GPT-4 agreed with human preferences over 80% of the time, about the same level as agreement between humans.[^judge] That result is for their tasks and judges, not a guarantee for yours.
 
 Practical safeguards:
 

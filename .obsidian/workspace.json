@@ -13,59 +13,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "System_Design - HLD/Key-Value Store.md",
+                "file": "LeetCode/Arrays & Hashing/Contains Duplicate.md",
                 "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
+                "source": false
               },
               "icon": "lucide-file",
-              "title": "Key-Value Store"
+              "title": "Contains Duplicate"
             }
           },
           {
-            "id": "72e30d32dffc1aaf",
+            "id": "daefe9417b769ca5",
             "type": "leaf",
             "state": {
-              "type": "webviewer",
+              "type": "markdown",
               "state": {
-                "url": "https://theory.stanford.edu/~tim/s16/l/l1.pdf",
-                "title": "l1.pdf",
-                "mode": "webview"
+                "file": "Science/LLM Post-Training (SFT vs RLHF).md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "globe-2",
-              "title": "l1.pdf"
+              "icon": "lucide-file",
+              "title": "LLM Post-Training (SFT vs RLHF)"
             }
           }
-        ]
-      },
-      {
-        "id": "062a75ad8cc2b67b",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "7e2d860bf472bcc0",
-            "type": "leaf",
-            "state": {
-              "type": "split-diff-view",
-              "state": {
-                "aFile": "Science/Exact IDs vs Semantic Search in RAG.md",
-                "bFile": "Science/Exact IDs vs Semantic Search in RAG.md",
-                "aRef": ""
-              },
-              "icon": "diff",
-              "title": "Diff: Exact IDs vs Semantic Search in RAG  (Working Tree)"
-            }
-          }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -137,6 +108,7 @@
             "state": {
               "type": "localgraph",
               "state": {
+                "file": "Science/LLM Post-Training (SFT vs RLHF).md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -187,6 +159,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "System_Design - HLD/Key-Value Store.md",
                 "collapseAll": false,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -235,6 +208,7 @@
             "state": {
               "type": "localgraph",
               "state": {
+                "file": "System_Design - HLD/Key-Value Store.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -313,42 +287,42 @@
       "zk-prefixer:Create new unique note": false,
       "random-note:Open random note": false,
       "obsidian-git:Open Git source control": false,
-      "obsidian-excalidraw-plugin:New drawing": false,
-      "copilot:Open Copilot Agent Chat": false
+      "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "7e2d860bf472bcc0",
+  "active": "daefe9417b769ca5",
   "lastOpenFiles": [
-    "Data Engineering/API Authorization Patterns.md",
-    "Science/Query Understanding.md",
-    "Science/Exact IDs vs Semantic Search in RAG.md",
-    "Action-Plan Kanban.md",
-    "Action Plan.base",
-    "System_Design - HLD/Key-Value Store.md",
-    "Excalidraw/Key-Value Store - Quorum Configurations.excalidraw.md",
-    "Data Engineering/CAP Theorem.md",
-    "Excalidraw/CAP Theorem - Partition Tradeoffs.excalidraw.md",
-    "System_Design - HLD/Consistent Hashing.md",
-    "Home.md",
-    "System_Design - HLD/Distributed Unique ID Generator.md",
-    "Excalidraw/Unique ID Generator - Snowflake 64-Bit Layout.excalidraw.md",
-    "Excalidraw/Unique ID Generator - Approach Comparison.excalidraw.md",
-    "Excalidraw/Key-Value Store - Write and Read Path.excalidraw.md",
     "Excalidraw/Key-Value Store - Architecture and Replication.excalidraw.md",
+    "Excalidraw/Consistent Hashing - Virtual Nodes.excalidraw.md",
+    "Excalidraw/Consistent Hashing - Server Changes.excalidraw.md",
+    "Excalidraw/Consistent Hashing - Ring Routing.excalidraw.md",
+    "Excalidraw/CAP Theorem - Partition Tradeoffs.excalidraw.md",
+    "Excalidraw/AI vs ML vs LLM - Hierarchy.excalidraw.md",
+    "LeetCode/Arrays & Hashing/Contains Duplicate.md",
+    "Action-Plan Kanban.md",
+    "LeetCode/Arrays & Hashing/Two Sum.md",
+    "Science/ML and LLM Interview Questions.md",
+    "Science/LLM-as-a-Judge.md",
+    "Excalidraw/LLM-as-a-Judge - Pipeline and Biases.excalidraw.md",
+    "Attachements/AI Engineering - RAG, MCP, Agents and LLM-as-a-Judge Booklet.pdf",
+    "Science/LLM Caching.md",
+    "System_Design - HLD/Key-Value Store.md",
+    "Science/Scoping AI Products.md",
+    "Science/LLM Production Reliability.md",
+    "Science/LLM Guardrails and Privacy.md",
+    "Science/LLM Post-Training (SFT vs RLHF).md",
+    "Science/Prompting and Decoding.md",
+    "Science/LLM Context Windows.md",
+    "Science/LLM Hallucination and Grounding.md",
+    "Science/AI vs ML vs LLM.md",
+    "Excalidraw/AI Product Scoping - Decision Flow.excalidraw.md",
+    "Excalidraw/LLM - Production Drift and Debugging.excalidraw.md",
+    "Excalidraw/LLM - Guardrails and Privacy Pipeline.excalidraw.md",
+    "Excalidraw/LLM - Caching Architecture.excalidraw.md",
+    "Action Plan.base",
     "Attachements/Pasted image 1.png",
     "Attachements/Pasted image 2.png",
-    "Data Engineering/7 Database Paradigms.md",
-    "Data Engineering/Database Sharding.md",
-    "Excalidraw/Consistent Hashing - Ring Routing.excalidraw.md",
-    "Excalidraw/Consistent Hashing - Server Changes.excalidraw.md",
-    "Excalidraw/Consistent Hashing - Virtual Nodes.excalidraw.md",
-    "Excalidraw/Project.md",
-    "Excalidraw/Relation Between Cash Flow, Income Statement & Balance Sheet.md",
-    "agent_instructions/excalidraw.md",
     "agent_instructions",
-    "LeetCode/Arrays & Hashing/Two Sum.md",
-    "LLD/Ecommerce Cart Stock and Orders.md",
-    "AGENTS.md",
     "Job Interviews/1740746010494.pdf",
     "Job Interviews/Data_Science_Question.pdf",
     "Job Interviews/Company_Interviews/Attachements/Pasted image 1.png",
@@ -358,7 +332,6 @@
     "System_Design - HLD",
     "LLD",
     "Science",
-    "Data Engineering",
     "Job Interviews/Company_Interviews/Attachements/Pasted image 2.png",
     "Attachements/Attention - Worked Example.svg",
     "Attachements/Transformers - Text to Context.svg",
